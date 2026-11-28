@@ -39,7 +39,9 @@
 "台湾統一地方選与党民進党が勢力拡大台北では野党の蔣氏が勝利": 1795884328.2559733,
 "ラグビー日本ウェールズに敗れるネーションズ選手権1勝6敗": 1795884328.2562451,
 "台湾与野党28年総統選へ始動民進は党勢回復で頼氏再選へ弾み": 1795884328.2564719,
-"bbylchi": 1795884328.2566226
+"bbylchi": 1795884328.2566226,
+"消息称高市早苗从同一集团下属多家公司收受捐款": 1795885280.1379755,
+"aszstockprice&latestnews": 1795885280.1382334
 },
 "recent": [
 {
@@ -147,6 +149,18 @@
 "ko": "럭비 일본, 웨일스에 패해 네이션스 선수권 1승 6패",
 "gist": "럭비 국제대회 네이션스 선수권 최종전에서 일본 대표팀이 웨일스 대표팀에 10대 40으로 패하며 1승 6패로 대회를 마쳤다.",
 "ts": 1795884330.553555
+},
+{
+"id": "n885280_1",
+"ko": "AS.Z 주가 및 최신 뉴스",
+"gist": "AS.Z 관련 주가 및 최신 뉴스 페이지의 빈 본문 데이터이다.",
+"ts": 1795885282.1106646
+},
+{
+"id": "n885280_0",
+"ko": "소식통 \"다카이치 사나에, 동일 그룹 산하 여러 기업에서 정치헌금 수수\"",
+"gist": "주간문춘은 다카이치 사나에 일본 총리가 동일 그룹 산하 4개 기업으로부터 총 3000만 엔의 정치헌금을 받아 정치자금규제법 회피 의혹이 있다고 보도했다.",
+"ts": 1795885282.110668
 }
 ],
 "digest": [],
@@ -220,12 +234,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

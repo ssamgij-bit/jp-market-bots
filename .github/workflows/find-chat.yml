@@ -1,0 +1,35 @@
+name: find-chat
+
+# 채널 ID 찾기(한 번만 쓰는 도구): 봇이 관리자로 있는 채널에 아무 글이나 올린 뒤 이 작업을 직접 실행하면,
+# 봇이 받은 최근 메시지의 채팅방 이름과 ID를 로그에 보여 줌. 토큰은 시크릿으로만 쓰고 로그에 찍지 않음.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  find:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: 최근 메시지의 채팅방 목록
+        env:
+          TOK: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          tok = os.environ.get("TOK", "")
+          if not tok:
+              print("TELEGRAM_BOT_TOKEN 시크릿이 없음"); raise SystemExit(1)
+          me = json.load(urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/getMe", timeout=20))
+          print("봇:", (me.get("result") or {}).get("username"))
+          r = json.load(urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/getUpdates?timeout=0&limit=100", timeout=30))
+          seen = {}
+          for u in r.get("result") or []:
+              for k in ("channel_post", "message", "my_chat_member", "edited_channel_post"):
+                  m = u.get(k)
+                  if m and m.get("chat"):
+                      c = m["chat"]; seen[c["id"]] = (c.get("type"), c.get("title") or c.get("username") or c.get("first_name"))
+          if not seen:
+              print("받은 메시지가 없음 → 채널에 아무 글이나 올린 뒤 다시 실행")
+          for cid, (typ, title) in seen.items():
+              print(f"{typ}\t{title}\t{cid}")
+          PY

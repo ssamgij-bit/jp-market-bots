@@ -1,0 +1,89 @@
+name: morning-brief
+
+on:
+  schedule:
+    - cron: "10 23 * * 0-4"   # 평일 08:10 KST에 만들기 시작 → 08:30 발송
+    - cron: "5 0,1 * * 1-5"   # 09:05·10:05 놓친 날 다시(이미 보냈으면 그냥 끝남)
+  workflow_dispatch:
+    inputs:
+      now:
+        description: "지금 바로 만들어 보내기(테스트용, 기간 기준은 바꾸지 않음)"
+        type: boolean
+        default: true
+      relay:
+        description: "이어 달리기 실행(자동으로 띄우는 용도, 직접 실행할 때는 끄기)"
+        type: boolean
+        default: false
+      fallback:
+        description: "시험: 신고가·상승률·신저가·하락률을 대체 표(원자료·카부탄 순위)로 만들어 보기"
+        type: boolean
+        default: false
+
+concurrency:
+  group: morning-brief-${{ (github.event_name == 'schedule' || inputs.relay) && 'relay' || 'manual' }}   # '' 은 거짓으로 취급돼 예전 식은 항상 -manual이었음
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  RELAY: '0'   # 2026-11-29 새 저장소: 이어 달리기 없이 예약 실행 때 한 번만 돌고 끝냄
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt yfinance weasyprint matplotlib koreanize-matplotlib openpyxl
+      - name: PDF 도구 확인(pango)
+        run: python -c "import weasyprint" || (sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0)
+      - name: Morning brief
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NEWS_GEMINI_KEY: ${{ secrets.NEWS_GEMINI_KEY }}   # 공용 키 한도 소진 시 예비(2026-11-24)
+          TRENDS_GEMINI_KEY: ${{ secrets.TRENDS_GEMINI_KEY }}
+          WATCH_KEY: ${{ secrets.WATCH_KEY }}   # 관심 종목 = japan stock 봇 구독 목록(jpall 저장소와 같은 값)
+          MORNING_NOW: ${{ (github.event.inputs.relay != 'true' && github.event.inputs.now == 'true') && '1' || '0' }}
+          MORNING_FALLBACK: ${{ (github.event.inputs.relay != 'true' && github.event.inputs.fallback == 'true') && '1' || '0' }}
+        run: |
+          git config user.name "morning-bot"
+          git config user.email "actions@users.noreply.github.com"
+          save_state() {  # 상태는 state 브랜치에 저장(main 이력과 분리)
+            [ -f morning_state.json ] || return 0
+            STATE_MSG="morning state" bash state.sh push morning_state.json
+          }
+          bash state.sh pull
+          if [ "$RELAY" != "1" ]; then  # 직접 실행: 한 번만
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+              if [ "$(date -u +%H)" = "23" ]; then mode=--wait; else mode=--catchup; fi
+              rc=0; timeout 60m python morning.py $mode || rc=$?; save_state; exit $rc
+            fi
+            rc=0; timeout 30m python morning.py || rc=$?; save_state; exit $rc
+          fi
+          # 오늘 분을 놓쳤으면(08:00~11:00, 아직 안 보냄) 먼저 만들어 보냄
+          rc=0; timeout 60m python morning.py --catchup || rc=$?; save_state || true
+          # 다음 평일 08:10 JST까지(최대 5시간 20분) 기다렸다가, 만들고 08:30에 발송
+          python relay_wait.py "08:10" "0-4" 19200 || exit 0
+          bash state.sh pull; git checkout -q origin/main -- '*.py' state.sh 2>/dev/null || true; bash state.sh pull   # 최신 코드(상태 스크립트 포함)로 다른 봇이 쌓아 둔 최신 자료(커뮤니티·신고가·뉴스)를 다시 가져옴
+          rc=0; timeout 60m python morning.py --wait || rc=$?
+          save_state
+          exit $rc
+      - name: Notify crash
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${CHAT}" \
+            --data-urlencode "text=[봇 경고] 아침 브리핑 PDF 실행이 실패했습니다. 로그: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null

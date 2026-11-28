@@ -1,0 +1,82 @@
+name: new-highs-bot
+
+on:
+  schedule:
+    - cron: "40 7 * * 1-5"   # 16:40 KST
+    - cron: "10 8 * * 1-5"   # 17:10 재시도
+    - cron: "40 8 * * 1-5"   # 17:40
+    - cron: "40 9 * * 1-5"   # 18:40
+    - cron: "0 11 * * 1-5"   # 20:00
+    - cron: "30 12 * * 1-5"   # 21:30
+  workflow_dispatch:
+    inputs:
+      market:
+        description: "시장(JP. 한국 KR·미국 US는 정기 발송 안 함)"
+        type: string
+        default: "JP"
+      force:
+        description: "오늘 이미 보냈어도·마감 전이어도 지금 보내기(테스트용)"
+        type: boolean
+        default: true
+      relay:
+        description: "이어 달리기 실행(자동으로 띄우는 용도, 직접 실행할 때는 끄기)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: new-highs-bot${{ (github.event_name == 'schedule' || github.event.inputs.relay == 'true') && '' || '-manual' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  RELAY: '0'   # 2026-11-29 새 저장소: 이어 달리기 없이 예약 실행 때 한 번만 돌고 끝냄
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt yfinance   # yfinance: 12MF PER 컨센서스(없으면 회사 예상으로 대체됨)
+      - name: Run new-highs bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NEWS_GEMINI_KEY: ${{ secrets.NEWS_GEMINI_KEY }}   # 공용 키 한도 소진 시 예비(2026-11-24)
+          TRENDS_GEMINI_KEY: ${{ secrets.TRENDS_GEMINI_KEY }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          HIGHS_TOP_N: ${{ vars.HIGHS_TOP_N || '30' }}
+          HIGHS_NOW: ${{ (github.event.inputs.relay != 'true' && github.event.inputs.force == 'true') && '1' || '0' }}
+        run: |
+          if [ "$RELAY" = "1" ]; then
+            # 다음 평일 16:40·17:10·17:40·18:40·20:00·21:30 JST까지(최대 5시간 20분) 기다림. 시각이 아직이면 대기만 하고 다음 실행에 넘김
+            # (한 번에 다 못 끝내도 만든 부분은 저장되고, 남은 부분은 다음 회차가 이어서 함)
+            python relay_wait.py "16:40,17:10,17:40,18:40,20:00,21:30" "0-4" 19200 || exit 0
+          fi
+          # 기다리는 동안(최대 5시간) 코드가 고쳐졌을 수 있음 → 실행 직전 최신 코드로(예전엔 대기 시작 때 코드로 돌았음)
+          git fetch -q --depth=1 origin +refs/heads/main:refs/remotes/origin/main && git checkout -q origin/main -- '*.py' state.sh relay_wait.py 2>/dev/null || true
+          bash state.sh pull && touch .pulled
+          timeout 48m python highs.py "${{ github.event.inputs.market || 'auto' }}"
+      - name: Save state
+        if: always()
+        run: |
+          [ -f highs_state.json ] || exit 0
+          [ -f .own_highs_state.json ] || [ -f .pulled ] || exit 0   # 상태를 가져오기 전에 끝난 실행(대기만 하다 종료)은 저장하지 않음
+          STATE_MSG="highs state update" bash state.sh push highs_state.json
+      - name: Notify crash
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${CHAT}" \
+            --data-urlencode "text=[봇 경고] 52주 신고가 봇 실행이 중단됐습니다. 로그: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null

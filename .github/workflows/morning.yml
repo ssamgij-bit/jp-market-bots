@@ -53,6 +53,7 @@ jobs:
           NEWS_GEMINI_KEY: ${{ secrets.NEWS_GEMINI_KEY }}   # 공용 키 한도 소진 시 예비(2026-11-24)
           TRENDS_GEMINI_KEY: ${{ secrets.TRENDS_GEMINI_KEY }}
           WATCH_KEY: ${{ secrets.WATCH_KEY }}   # 관심 종목 = japan stock 봇 구독 목록(jpall 저장소와 같은 값)
+          KICK: ${{ github.event.inputs.relay }}
           MORNING_NOW: ${{ (github.event.inputs.relay != 'true' && github.event.inputs.now == 'true') && '1' || '0' }}
           MORNING_FALLBACK: ${{ (github.event.inputs.relay != 'true' && github.event.inputs.fallback == 'true') && '1' || '0' }}
         run: |
@@ -64,7 +65,7 @@ jobs:
           }
           bash state.sh pull
           if [ "$RELAY" != "1" ]; then  # 직접 실행: 한 번만
-            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ] || [ "$KICK" = "true" ]; then   # KICK: japan stock 봇 서버가 시간표대로 대신 띄운 실행(GitHub 예약 실행이 몇 시간씩 밀려서, 2026-11-29)
               if [ "$(date -u +%H)" = "23" ]; then mode=--wait; else mode=--catchup; fi
               rc=0; timeout 60m python morning.py $mode || rc=$?; save_state; exit $rc
             fi

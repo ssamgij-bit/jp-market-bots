@@ -369,7 +369,7 @@ def jpall_state():
 _WATCH = []
 WATCH_CHAT = os.environ.get("WATCH_CHAT") or "520"   # 관심 종목 = japan stock 봇에서 이 채팅(ID 끝자리)이 구독한 종목
 def watch_codes():
-    """관심 종목 = japan stock 봇(@JP_stock_yh_bot) 주인 구독 목록(한 곳에서 관리).
+    """관심 종목 = japan stock 봇(@JP_stock_yh_bot) 주인 구독 목록 + 도쿄 증시 보드 워치리스트(중복 제거).
     공시봇 state의 관심 종목은 암호화돼 있어 직접 못 읽음 → 워커 /watchlist 를 WATCH_KEY로 읽음"""
     if not _WATCH:
         key = os.environ.get("WATCH_KEY", "")
@@ -390,6 +390,17 @@ def watch_codes():
                 print(f"[info] 관심 종목 {len(_WATCH)}개({src}, 구독 채팅 {len(users)}개)", file=sys.stderr)
         except Exception as ex:
             print(f"[warn] 관심 종목 읽기 실패: {ex}", file=sys.stderr)
+        try:   # 도쿄 증시 보드 워치리스트(보드 마감 갱신 작업이 워커에 올려 둠)도 합침(2026-11-29)
+            if key:
+                b = requests.get("https://jp-disclosure-bot.ssamgij.workers.dev/boardwatch",
+                                 headers={"x-watch-key": key, "User-Agent": "Mozilla/5.0"}, timeout=30).json()
+                bw = [str(c)[:4].upper() for g in (b.get("groups") or []) for c in (g.get("codes") or [])]
+                n0 = len(_WATCH)
+                _WATCH.extend(c for c in dict.fromkeys(bw) if c not in _WATCH)
+                age = (time.time() * 1000 - (b.get("at") or 0)) / 86400000
+                print(f"[info] 보드 워치리스트 {len(set(bw))}개 중 {len(_WATCH) - n0}개 추가(갱신 {age:.1f}일 전)", file=sys.stderr)
+        except Exception as ex:
+            print(f"[warn] 보드 워치리스트 읽기 실패: {ex}", file=sys.stderr)
         if not _WATCH:   # 공시봇 상태의 관심 종목은 모든 사용자 구독이 섞여 있어 대신 쓰지 않음
             print("[warn] 관심 종목 없음(WATCH_KEY·TELEGRAM_ADMIN_CHAT_ID 비밀값 확인)", file=sys.stderr)
     return _WATCH

@@ -156,7 +156,8 @@
 "家具のオカムラが電子棚札参入食品減税の値札切り替え負担を軽減": 1795918881.9832208,
 "nvidia騒動で市場が国債見直しひつじ辛抱のシグナルか": 1795918881.9842453,
 "chaoticantigovernmentprotestsmarkalbaniasindependenceday": 1795918881.9856484,
-"統一は止められないと中国政府台湾選挙の結果受け": 1795918881.9865873
+"統一は止められないと中国政府台湾選挙の結果受け": 1795918881.9865873,
+"東京三軒茶屋駅通路で男性殴られ死亡肩ぶつかるトラブルか": 1795919481.8864489
 },
 "recent": [
 {
@@ -610,6 +611,12 @@
 "ko": "NVIDIA 소동으로 시장이 국채 재검토, '양의 인내' 시그널인가",
 "gist": "엔비디아 CEO 사임과 복귀 소동 속에서 안전자산인 국채가 리스크 오프의 피난처 역할을 했다는 증시 회고 및 전망 기사이다.",
 "ts": 1795918885.5851228
+},
+{
+"id": "n919481_0",
+"ko": "도쿄 산겐자야역 통로서 남성 폭행 당해 사망, 어깨 부딪힌 트러블인 듯",
+"gist": "28일 밤 도쿄 세타가야구 산겐자야역 통로에서 50대 남성이 머 등을 가격당해 사망하는 사건이 발생해 경시청이 수사 중이다.",
+"ts": 1795919482.9040477
 }
 ],
 "digest": [],
@@ -683,7 +690,7 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,

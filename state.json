@@ -257,7 +257,10 @@
 "ビーチボーイズのリードボーカルマイクラブさん死去": 1795948287.1039965,
 "千葉被災地で国の制度活用されず孤立する被災者の支援に課題": 1795948287.1062233,
 "秋サケ漁獲量10月末現在でほぼ半減北海道で困惑も": 1795948902.6739724,
-"日元利差交易退潮全球流动性迎转折": 1795948902.6751611
+"日元利差交易退潮全球流动性迎转折": 1795948902.6751611,
+"高市太太和渡边太太的日元角力": 1795949476.481661,
+"野村下调英伟达rubin今年出货预期19%spacex撑起明年增长": 1795949476.4829695,
+"イラン米軍攻撃にスターリンク利用かマスク氏激怒と米紙": 1795949476.4841175
 },
 "recent": [
 {
@@ -961,6 +964,12 @@
 "ts": 1795948906.921497,
 "mid": 4987,
 "sent": true
+},
+{
+"id": "n949476_0",
+"ko": "다카이치와 와타나베 부인의 엔화 각력",
+"gist": "일본 정부의 엔매수 외환시장 개입 속에서도 개인 투자자인 와타나베 부인은 여전히 달러 매수를 지속하고 있다.",
+"ts": 1795949478.2464511
 }
 ],
 "digest": [],
@@ -1036,8 +1045,8 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

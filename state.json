@@ -1393,15 +1393,14 @@
 "米国株よぎるクリスマスショックの記憶2018年株安と共通項多く": 1796077879.1977153,
 "アンソロピック次期モデル開発を延期株価は16%高": 1796077879.20144,
 "ブラックストーン出資のネオクラウドcruxai融資を最大290億ドルに増額打診": 1796077879.2058837,
-"ｋｋｒが壱番屋を買収ｔｏｂとハウス食品から取得": 1796077879.2093666
+"ｋｋｒが壱番屋を買収ｔｏｂとハウス食品から取得": 1796077879.2093666,
+"加州地震扰乱炼油生产雪佛龙两大核心装置关停118万桶日产能受影响": 1796078489.5355728,
+"周二重要财经信息提醒以下均为北京时间": 1796078489.5395308,
+"realestatebecomingdependentonthesuccessofaisectorsupclose": 1796078489.546135,
+"メキシコ南部でｍ68の地震ペメックスが製油所の一部設備停止": 1796078489.5511804,
+"日産メルセデスとの合弁メキシコ工場売却へベトナム新興ｅｖビンファストに590億円で": 1796078489.5550683
 },
 "recent": [
-{
-"id": "n976481_2",
-"ko": "마루코메 아오키 사장에게 듣는 된장과 경기, 쌀 사재기로 수요 증가",
-"gist": "마루코메 아오키 시로 사장이 최근 쌀 가격 변동과 시장 변화에 따른 된장 시장의 수요 동향에 대해 인터뷰했다.",
-"ts": 1795976496.8229408
-},
 {
 "id": "n976482_3",
 "ko": "다카이치 총리의 대중 외교 '부정 평가' 48%, 일·러 정상 대화는 75%가 '긍정 평가'",
@@ -4733,13 +4732,21 @@
 "ko": "오늘의 주가 재료: JR동일본의 인도 신칸센 E5 양도 및 하우스식품의 이치반야 KKR 매각 등",
 "gist": "JR동일본의 인도 신칸센 양도, 하우스식품의 이치반야 KKR 매각 등 주요 일본 기업 관련 뉴스가 보도되었다.",
 "ts": 1796077285.134651
+},
+{
+"id": "n78489_1",
+"ko": "화요일 주요 금융 및 경제 지표 일정 안내",
+"gist": "일본의 10월 실업률과 11월 제조업 PMI 등 핵심 경제지표가 발표될 예정이다.",
+"ts": 1796078491.4126215,
+"mid": 5174,
+"sent": true
 }
 ],
 "digest": [],
 "pending": [],
 "daily": {
 "date": "2026-12-01",
-"count": 19
+"count": 20
 },
 "last_digest": "2026-10-06 1545",
 "model": {
@@ -4819,10 +4826,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
@@ -7524,6 +7531,20 @@
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMElTMlN2T3VpdHVOdXdXUzZxUENEVEt3TjN1TFRkcnRwbURKZ1dvQUdfWkRpRG5oamYzeFVobTYzVTRYbjRTZFdodmJ1Rjl5MGY3VWRKa29KcVZsanFQU3hFWWE4MW1PVVNiZ1JWLWo4VDlHUl9kOWxfQkV0OVFhaXFTZnRRS2FQX0E?oc=5",
 "src": "로이터",
 "score": 4
+},
+{
+"ts": 1796078510.5560095,
+"ko": "화요일 주요 금융 및 경제 지표 일정 안내",
+"gist": "일본의 10월 실업률과 11월 제조업 PMI 등 핵심 경제지표가 발표될 예정이다.",
+"b": [
+"1) 아시아 지역에서는 일본 10월 실업률과 11월 제조업 PMI 최종치, 한국 11월 수출 및 제조업 PMI, 중국·베트남·인도 제조업 PMI가 발표될 예정임.",
+"2) 홍콩 증시 마감 후 니오(NIO)의 실적 발표와 함께 프랑스, 독일, 유로존의 11월 제조업 PMI 최종치 등 유럽 경제지표 발표가 이어짐."
+],
+"ins": "(추정) 아시아 및 유럽 주요국의 제조업 PMI 지표가 시장 예상치를 웃돌 경우 경기 회복 기대감으로 관련 제조업 업종에 긍정적 모멘텀이 될 수 있으나, 지표 악화 시 글로벌 경기 둔화 우려로 하방 압력이 커질 수 있음.",
+"cos": "",
+"url": "https://finance.sina.com.cn/7x24/?id=5248828",
+"src": "신랑재경",
+"score": 4
 }
 ],
 "ideas_date": "2026-10-31",
@@ -7539,7 +7560,7 @@
 "sent": 153
 },
 "20261201": {
-"sent": 19
+"sent": 20
 }
 }
 }

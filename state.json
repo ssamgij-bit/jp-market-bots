@@ -563,7 +563,14 @@
 "4434jsdstockprice&latestnews": 1796002290.0120625,
 "johnbrinsley": 1796002290.0145733,
 "北朝鮮の金正恩総書記が中国訪問へ新華社報道時期には触れず": 1796002290.0179813,
-"ギリシャクレタ島に移民数百人上陸沖合で約1000人救助": 1796002290.0212698
+"ギリシャクレタ島に移民数百人上陸沖合で約1000人救助": 1796002290.0212698,
+"北朝鮮キムジョンウン総書記が中国訪問へ中国国営メディア": 1796002597.2259896,
+"スペイン総選挙野党が勝利宣言8年ぶりの政権交代へ": 1796002597.2283168,
+"30年期日本国债收益率上升25个基点至3890%": 1796002597.231552,
+"小売販売10月は36%増8カ月連続プラス新車効果や食品値上がりで": 1796002597.23473,
+"ブラジル市場が急反発トラブッコ財務相起用で株通貨上昇ルラ政権の財政改革に期待": 1796002597.2386239,
+"金正恩氏が近く訪中朝鮮中央通信報道習近平主席の招待受け": 1796002597.2420673,
+"イエメン戦争フーシ派次第で明日にも終結可能サウジ連合軍": 1796002597.2454288
 },
 "recent": [
 {
@@ -2219,6 +2226,12 @@
 "ts": 1796002294.1571145,
 "mid": 5043,
 "sent": true
+},
+{
+"id": "n2597_1",
+"ko": "일본 30년물 국채 수익률 2.5bp 상승한 3.890% 기록",
+"gist": "일본 30년 만기 국채 수익률이 2.5bp 상승하여 3.890%를 기록했다.",
+"ts": 1796002601.0414336
 }
 ],
 "digest": [],
@@ -2304,10 +2317,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

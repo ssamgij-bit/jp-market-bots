@@ -1044,7 +1044,7 @@ X·note 트렌드(T번호, 최근 7일 중 며칠 순위에 올랐는지 포함)
   stocks: 일본 상장사 1~3개. 각 {{name(한국어), code(4자리 종목코드), bm, link}}.
     bm: 사업 모델 1문장 — 무엇을 누구에게 팔아 어떻게 돈을 버는지, 주력 사업·대략의 매출 구성(확실한 것만).
     link: 이 화제가 그 회사 매출·이익에 어떻게 이어지는지 1문장('(추정)').
-    화제와 주력 사업의 연결이 분명한 종목만. 확실하지 않으면 빈 배열.
+    화제와 주력 사업의 연결이 분명한 종목만. 확실하지 않으면 빈 배열. 지금 상장돼 있는 회사만(상장폐지·비상장 자회사 금지 — 예: NTT데이터는 2025년 상장폐지).
   refs: 근거 글 번호.
 - titles: reactions·insights·ideas의 refs에 쓴 글마다 {{ref, ko}} — ko는 그 글 제목을 한국어로 짧게(30자 이내) 옮긴 것.
 제목·요약에 있는 사실만 쓰고 숫자·평가를 지어내지 마라. 일본어를 쓰지 말고 고유명사도 한글로(일본어 발음대로 한글 표기, 예: 第一興商=다이이치코쇼).
@@ -1157,10 +1157,12 @@ def community_fallback(state, since_ts, digest=""):
     lines, dropped = [], 0
     ideas = [x for x in (o.get("ideas") or []) if isinstance(x, dict) and x.get("theme")][:4]
     codes = []
+    listed = set(jp_sector_of())   # 현재 JPX 상장 목록(이름표는 오래된 것이 남아 있어 상장폐지 종목도 통과했음 — 예: NTT데이터)
+    ok_code = lambda c: c in names and (not listed or c in listed)
     for x in ideas:
         for st in (x.get("stocks") or [])[:3]:
             st["code"] = re.sub(r"[^0-9A-Z]", "", str(st.get("code", "")).upper())
-            if st["code"] in names:
+            if ok_code(st["code"]):
                 codes.append(st["code"])
     qq = jp_quotes(codes) if codes else {}
     vals = {}
@@ -1175,7 +1177,7 @@ def community_fallback(state, since_ts, digest=""):
         stks = []
         for st in (x.get("stocks") or [])[:3]:
             code = st.get("code", "")
-            if code not in names:   # 상장 목록에 없는 코드(AI가 지어낸 것)는 뺌
+            if not ok_code(code):   # 현재 상장 목록에 없는 코드(AI가 지어낸 것·상장폐지)는 뺌
                 dropped += 1
                 continue
             nm = (names[code] or {}).get("ko") or st.get("name", "")

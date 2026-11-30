@@ -1518,7 +1518,8 @@ def fallback_ranks(jp_day, kinds, raw=None):
             order = "시총 큰 순" if k in ("highs", "lows") else ("상승률" if up else "하락률") + " 큰 순"
             head = (f"<b>&gt;&gt;[{title[k]}] 일본 {jp_day[5:]} 도쿄 마감 · {n_all}종목</b>\n"
                     f"(신고가 봇이 정리를 못 끝내 아침에 장 마감 원자료(없으면 카부탄 순위)로 다시 만든 표 — 이유 없음, 사업 칸은 업종. ETF·리츠·시총 300억 엔 미만 제외, {order})")
-            out.append({"ts": time.time(), "kind": k, "day": jp_day, "head": head, "blocks": blocks})
+            if blocks:   # 순위를 못 읽었으면(카부탄 날짜 불일치 등) 빈 표는 넣지 않음
+                out.append({"ts": time.time(), "kind": k, "day": jp_day, "head": head, "blocks": blocks})
             print(f"[info] {title[k]} 대체 표 {len(blocks)}종목(시총 300억 엔↑ {n_all})", file=sys.stderr)
         except Exception as ex:
             print(f"[warn] {title[k]} 대체 표 실패: {ex}", file=sys.stderr)
@@ -1913,8 +1914,9 @@ def build_pdf(state, since_ts):
                           + (f" — <span class='{'est' if why.startswith('(추정)') else ''}'>{esc(why)}</span>{usrc(w)}" if why else "") + "</li>")
                 return h + "</ul></div>"
             ups = [x for x in smv if x["pct"] >= 0]; dns = [x for x in smv if x["pct"] < 0]
-            if ul >= 7:   # 마지막 단계: 오른·내린 섹터 각 2개
-                ups, dns = ups[:2], dns[-2:]
+            if ul >= 6:   # 마지막 단계들: 오른·내린 섹터 각 3개 → 2개
+                k_ = 3 if ul == 6 else 2
+                ups, dns = ups[:k_], dns[-k_:]
             parts.append("<h3>섹터 등락과 이유</h3><div class='wrapg'><div><div class='lbl'>오른 섹터</div>" + "".join(ubox(x) for x in ups)
                          + "</div><div><div class='lbl'>내린 섹터</div>" + "".join(ubox(x) for x in dns) + "</div></div>")
         elif us.get("sectors"):

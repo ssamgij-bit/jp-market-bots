@@ -399,6 +399,8 @@ def watch_codes():
                 _WATCH.extend(c for c in dict.fromkeys(bw) if c not in _WATCH)
                 age = (time.time() * 1000 - (b.get("at") or 0)) / 86400000
                 print(f"[info] 보드 워치리스트 {len(set(bw))}개 중 {len(_WATCH) - n0}개 추가(갱신 {age:.1f}일 전)", file=sys.stderr)
+                if not bw or age > 4:   # 보드 쪽 갱신 작업이 안 돌고 있음(주말 포함 4일)
+                    DIAG["board_stale"] = "목록 없음" if not bw else f"{age:.0f}일 전 갱신"
         except Exception as ex:
             print(f"[warn] 보드 워치리스트 읽기 실패: {ex}", file=sys.stderr)
         if not _WATCH:   # 공시봇 상태의 관심 종목은 모든 사용자 구독이 섞여 있어 대신 쓰지 않음
@@ -1005,6 +1007,8 @@ def health_issues():
     if not d.get("us_ai"): out.append("미국 시황 AI 정리 실패")
     if not d.get("jp_ai"): out.append("일본 시황 AI 정리 실패")
     if not d.get("chart"): out.append("TOPIX·환율·금리 차트 실패")
+    if d.get("board_stale"): out.append(f"도쿄 증시 보드 워치리스트가 관심 종목에 안 들어옴({d['board_stale']}) — 보드 마감 갱신 작업 확인")
+    if d.get("wrap_fb"): out.append("마감 정리가 빠져 아침에 다시 만듦 — 신고가 봇 실행 기록 확인")
     if d.get("watch_src") == "bad": out.append("관심 종목: 내 채팅 구독 목록을 못 찾음(WATCH_CHAT 확인)")
     if not d.get("gain"): out.append("S&P500 상승·하락 상위 없음")
     if d.get("n_mf", 0) >= 10 and (d["n_mf"] - d.get("n_co", 0)) / d["n_mf"] < 0.3:
@@ -1044,6 +1048,14 @@ X·note 트렌드(T번호, 최근 7일 중 며칠 순위에 올랐는지 포함)
   refs: 근거 글 번호.
 - titles: reactions·insights·ideas의 refs에 쓴 글마다 {{ref, ko}} — ko는 그 글 제목을 한국어로 짧게(30자 이내) 옮긴 것.
 제목·요약에 있는 사실만 쓰고 숫자·평가를 지어내지 마라. 일본어를 쓰지 말고 고유명사도 한글로(일본어 발음대로 한글 표기, 예: 第一興商=다이이치코쇼).
+
+[근거 강도에 맞춰 쓰기 — overview·insights·ideas 모두]
+- 근거 글이 1개뿐이면 'OO라는 글이 화제였음(반응 n)' 수준의 관찰로만 써라. '흐름·확산·패러다임 변화·급증·가속·본격화' 같은 일반화·크기 표현 금지.
+- 서로 다른 사이트의 글 2개 이상이 같은 방향을 가리킬 때만 '흐름'이라고 쓸 수 있다. 며칠째 이어지는 트렌드(T의 '7일 중 n일')도 근거로 셀 수 있다.
+- 개인 경험담·에세이·블로그 글은 '개인 사례' '한 필자의 주장'처럼 성격을 밝혀라. 업계 데이터처럼 쓰지 마라.
+- 성격이 다른 글들을 하나의 큰 범주(예: '가치 중심적 소비', '방어적 소비')로 억지로 묶지 마라. 묶으려면 공통점이 제목·요약에 드러나야 한다.
+- 수요·매출 같은 크기 판단('수요 급증' 등)은 근거 글에 수치가 있을 때만. 없으면 '관심이 보임' 정도로.
+- 근거가 약한 인사이트를 억지로 채우지 마라. 확실한 것이 적으면 관찰 수준 문장으로 개수를 채워도 된다.
 
 [상위 글(오전 7시 발송분)]
 {picks}
@@ -1748,6 +1760,18 @@ def build_pdf(state, since_ts):
         jp_list = [("TOPIX", "TOPIX") if s_ == "1306.T" else (s_, n_) for s_, n_ in JP_IDX]
     jp_idx = ", ".join(filter(None, [fmt_q(q, s, n) for s, n in jp_list]))
     jp_day = (q.get("^N225") or {}).get("date", "")
+    if jp_day and jp_day >= since.strftime("%Y-%m-%d") and not any(x.get("day") == jp_day for x in wrap):
+        try:   # 신고가 봇이 마감 정리를 못 남겼으면 아침에 카부탄 마감 시황 기사로 다시 만듦(아침엔 아직 전 거래일 기사가 남아 있음)
+            import highs as _h
+            _h.JP_MOBILE = True
+            w_ = _h.jp_wrap(state, jp_day, final=True)
+            if w_:
+                wrap.append({"ts": time.time(), "kind": "wrap", "day": jp_day, "head": w_[0] + "\n(신고가 봇 대신 아침에 다시 만든 정리)", "blocks": w_[1]})
+                wraps.append(wrap[-1])
+                DIAG["wrap_fb"] = 1
+                print(f"[info] 마감 정리 대체 생성({jp_day})", file=sys.stderr)
+        except Exception as ex:
+            print(f"[warn] 마감 정리 대체 생성 실패: {ex}", file=sys.stderr)
     wrap_txt = "\n".join(strip_html(x["head"]) + "\n" + "\n".join(strip_html(b) for b in x["blocks"]) for x in wrap[-2:]) or "(없음)"
     news_txt = "\n".join(f"#{i + 1} {r.get('ko', '')} — {r.get('gist', '')}" for i, r in enumerate(news)) or "(없음)"
     disc_txt = "\n".join(f"#{i + 1} {x['name']}({x['code']}, 시총 {x.get('mct') or '?'}) [{x['sec']}] {x['txt']}"
@@ -1860,7 +1884,7 @@ def build_pdf(state, since_ts):
         parts.append("<div class='grid'><div><h3>지수</h3>" + q_table(q, US_IDX) + "</div><div><h3>금리·환율·원자재</h3>"
                      + q_table(q, MACRO) + "</div></div>")
         if us.get("summary"):
-            parts.append("<h3>시장 흐름</h3>" + li(us["summary"][:(9, 9, 7, 6, 5, 4)[ul]]))
+            parts.append("<h3>시장 흐름</h3>" + li(us["summary"][:(9, 9, 7, 6, 5, 4, 4, 3)[ul]]))
         sec_rows = [(n, q[s]["chg"]) for s, n in SECTORS if s in q and q[s]["chg"] is not None]
         if sec_rows and ul < 4:
             try:
@@ -1881,14 +1905,16 @@ def build_pdf(state, since_ts):
                 a = sd.get(x["etf"], {})
                 aw = {re.sub(r"[^A-Z.]", "", str(t.get("ticker", "")).upper()).replace("-", "."): t for t in (a.get("stocks") or []) if isinstance(t, dict)}
                 h = (f"<div class='card'><div class='ct'>{esc(x['sector'])} <span class='note'>{x['etf']}</span> <span class='{cls(x['pct'])}'>{x['pct']:+.2f}%</span></div>"
-                     + (f"<p>{esc(a.get('why', ''))}{usrc(a)}</p>" if a.get("why") else "") + "<ul class='b'>")
-                for st in x["stocks"][:(3, 3, 2, 2, 2, 2)[ul]]:
+                     + (f"<p>{esc(short(a.get('why', ''), 400 if ul < 5 else 110))}{usrc(a)}</p>" if a.get("why") else "") + "<ul class='b'>")
+                for st in x["stocks"][:(3, 3, 2, 2, 2, 2, 1, 1)[ul]]:
                     w = aw.get(st["tk"].upper(), {})
-                    why = str(w.get("why", "") or "")
+                    why = short(str(w.get("why", "") or ""), 400 if ul < 5 else 80)
                     h += (f"<li><b>{esc(w.get('name') or st['name'])}</b> <span class='note'>{esc(st['tk'])}</span> <span class='{cls(st['pct'])}'>{st['pct']:+.2f}%</span>"
                           + (f" — <span class='{'est' if why.startswith('(추정)') else ''}'>{esc(why)}</span>{usrc(w)}" if why else "") + "</li>")
                 return h + "</ul></div>"
             ups = [x for x in smv if x["pct"] >= 0]; dns = [x for x in smv if x["pct"] < 0]
+            if ul >= 7:   # 마지막 단계: 오른·내린 섹터 각 2개
+                ups, dns = ups[:2], dns[-2:]
             parts.append("<h3>섹터 등락과 이유</h3><div class='wrapg'><div><div class='lbl'>오른 섹터</div>" + "".join(ubox(x) for x in ups)
                          + "</div><div><div class='lbl'>내린 섹터</div>" + "".join(ubox(x) for x in dns) + "</div></div>")
         elif us.get("sectors"):
@@ -1898,7 +1924,7 @@ def build_pdf(state, since_ts):
                 f"<tr><td>{esc(s.get('name', ''))} <span class='note'>{esc(s.get('ticker', ''))}</span></td>"
                 f"<td class='n {cls(-1 if str(s.get('move', '')).startswith('-') else 1)}'>{esc(s.get('move', ''))}</td><td>{esc(s.get('why', ''))}"
                 + (f"<div class='jpl'>🇯🇵 {esc(s['jp'].lstrip('→ '))}</div>" if (s.get('jp') or '').strip() else "") + "</td></tr>"
-                for s in us["stocks"][:(10, 8, 7, 6, 5, 4)[ul]]) + "</table>")
+                for s in us["stocks"][:(10, 8, 7, 6, 5, 4, 3, 3)[ul]]) + "</table>")
         if (gain or lose) and ul < 3:
             mk = lambda rows: "".join(f"<tr><td>{esc(r['tk'])} <span class='note'>{esc(r['name'][:28])}</span></td><td class='n {cls(r['pct'])}'>{r['pct']:+.2f}%</td></tr>"
                                       for r in rows[:(8, 6, 5)[ul]] if r.get("pct") is not None)
@@ -1909,9 +1935,9 @@ def build_pdf(state, since_ts):
             parts.append("<h3>오늘 밤 실적 발표(미국, 시총 100억 달러↑)</h3><div class='grid'><div><table><tr><th>장 전</th><th>시총($B)</th></tr>" + ek(ern_pre)
                          + "</table></div><div><table><tr><th>장 마감 후·시간 미정</th><th>시총($B)</th></tr>" + ek(ern_post) + "</table></div></div>")
         if us.get("macro"):
-            parts.append("<h3>매크로</h3>" + li(us["macro"][:(9, 9, 4, 3, 3, 2)[ul]]))
+            parts.append("<h3>매크로</h3>" + li(us["macro"][:(9, 9, 4, 3, 3, 2, 2, 2)[ul]]))
         if us.get("watch"):
-            parts.append("<h3>체크 포인트</h3>" + li(us["watch"][:(9, 9, 4, 3, 3, 2)[ul]]))
+            parts.append("<h3>체크 포인트</h3>" + li(us["watch"][:(9, 9, 4, 3, 3, 2, 2, 2)[ul]]))
         if not us:
             parts.append("<p class='note'>(AI 정리 실패: 시세 표만 싣습니다)</p>")
         # 2
@@ -2081,11 +2107,11 @@ def build_pdf(state, since_ts):
 
     from weasyprint import HTML
     ul = 0
-    for ul in range(6):   # 미국(1장)은 3쪽 안에: 넘치면 미국 부분만 단계별로 줄임
+    for ul in range(8):   # 미국(1장)은 3쪽 안에(앞쪽 3줄 요약·전일 대비 변화 1쪽 별도): 넘치면 미국 부분만 단계별로 줄임
         d0, _ = assemble(0, ul)
         n_us = len(HTML(string=d0.split("<!--JP-->")[0] + "</body></html>", base_url=DIR).render().pages)
         print(f"[info] 미국 단계 {ul}: {n_us}쪽", file=sys.stderr)
-        if n_us <= 3: break
+        if n_us <= 4: break
     for lv in range(6):
         doc, top3 = assemble(lv, ul)
         rd = HTML(string=doc, base_url=DIR).render()

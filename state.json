@@ -1239,7 +1239,11 @@
 "mirpstockprice&latestnews": 1796056286.9176743,
 "ガザに外国の平和維持部隊1月にも展開イスラエルが限定承認": 1796056286.9222484,
 "アンソロピック､次期aiモデル公開を先送り事前学習を最低6週間延期": 1796056885.0627244,
-"ヘッジファンド先週1カ月ぶりに米国株買い越しゴールドマン": 1796056885.0696468
+"ヘッジファンド先週1カ月ぶりに米国株買い越しゴールドマン": 1796056885.0696468,
+"市场消息日本计划将自动驾驶车辆召回责任延伸至ai开发方": 1796057489.4606645,
+"市场消息日本国土交通省预计于1月提交《道路运输车辆法》修订草案": 1796057489.4657857,
+"市场消息根据日本拟议新规自动驾驶系统开发企业将被依法要求快速处置软件及其他故障问题日本拟议的自动驾驶车辆召回新规": 1796057489.4726746,
+"ユーロ圏成長予想上振れ公算大企業はエネ高吸収ｅｃｂ総裁": 1796057489.477724
 },
 "recent": [
 {
@@ -4653,10 +4657,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

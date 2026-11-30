@@ -1204,7 +1204,9 @@
 "fultdg": 1796050287.6766233,
 "エヌビディア国家安全保障輸出規制のコンプライアンス体制強化へ": 1796050287.6822758,
 "参院自民児童手当の総額第3子は特区で最大1千万円を提言": 1796050896.1970778,
-"vinfast以37亿美元收购梅赛德斯奔驰与日产的墨西哥工厂": 1796050896.2021382
+"vinfast以37亿美元收购梅赛德斯奔驰与日产的墨西哥工厂": 1796050896.2021382,
+"木原官房長官2021年に議員会館内で勉強会内規違反せず": 1796051484.296885,
+"siamolbkstockprice&latestnews": 1796051484.2970862
 },
 "recent": [
 {
@@ -4597,9 +4599,10 @@
 "deep-research-max-preview-04-2026",
 "deep-research-preview-04-2026"
 ],
-"checked": 1796027490.7803352,
+"checked": 0,
 "dead": {
-"gemini-2.5-flash": 1795940770.8070273
+"gemini-2.5-flash": 1795940770.8070273,
+"gemini-2.5-flash-lite": 1796051501.4208531
 },
 "quota": {
 "15d41c6f|gemini-3.8-flash": "2026-11-30",
@@ -4616,8 +4619,8 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

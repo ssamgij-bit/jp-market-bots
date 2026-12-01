@@ -1606,15 +1606,15 @@
 "エヌビディアのジェンスンフアンceo下院証言情報特別委メンバーは突然除外に": 1796094684.1340246,
 "東京株式市場前引け続伸米ａｉ株高を好感フアン氏の議会聴取待ちも": 1796094684.1380649,
 "ｅｕ米に輸出規制法案の見直し要請オランダに同調": 1796094684.1415946,
-"バークレイズ香港の富裕層向け事業再開を検討シンガポールに続き": 1796094684.1455905
+"バークレイズ香港の富裕層向け事業再開を検討シンガポールに続き": 1796094684.1455905,
+"郵便局2万局維持最優先のひずみ資金面支えるゆうちょ銀行も難路": 1796095288.9464197,
+"アンソロピック豪州データセンター実現を確信審査延期受け": 1796095288.951231,
+"ngk半導体製造装置向け部材の新工場愛知やマレーシアに": 1796095288.9559357,
+"新規求人の業種格差拡大情報通信155%増生活サービス93%減": 1796095288.9610367,
+"300672taszstockprice&latestnews": 1796095288.9612153,
+"s&pダウ株主集中度高いインドネシア株を指数から除外msci格下げ警告で市場改革": 1796095288.9670708
 },
 "recent": [
-{
-"id": "n998686_1",
-"ko": "일본 시황: 주가 지속 상승, AI 매수세 유입으로 닛케이 평균 5만 9000엔대·엔화 159엔 중반",
-"gist": "도쿄 주식시장에서 AI 관련 주가 매수세에 힘입어 닛케이 평균주가가 5만 9000엔대에 진입하며 상승세를 지속했다.",
-"ts": 1795998688.7379682
-},
 {
 "id": "n999284_0",
 "ko": "루이비통, 중국 CEO 교체 추진 및 다니엘 디치코의 일본 내 적합한 직위 모색",
@@ -4954,6 +4954,12 @@
 "ts": 1796094687.6412637,
 "mid": 5201,
 "sent": true
+},
+{
+"id": "n95289_2",
+"ko": "일본 10월 신규 구인 업종별 격차 확대… 정보통신 15.5% 증가·생활서비스 9.3% 감소",
+"gist": "후생노동성이 발표한 10월 일반職業紹介 상황에서 디지털화 수혜를 입은 정보통신업은 증가한 반면 생활서비스업은 감소해 업종 간 격차가 벌어졌다.",
+"ts": 1796095291.8960388
 }
 ],
 "digest": [],
@@ -5043,10 +5049,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

@@ -2840,7 +2840,11 @@
 "フランス債券市場混乱の波及効果現時点では限定的ecbレーン理事": 1796235096.0715675,
 "次のバフェットを目指した投資家たちその成功と挫折本家には遠く及ばず": 1796235687.7394066,
 "ルビオ米国務長官が警告ウクライナでの戦争が欧州全域に拡大の恐れnatoが対応協議": 1796235687.7471645,
-"グッチのケリング､高級品需要の鈍化を警告中国不振･仏暴動響く": 1796236281.6574364
+"グッチのケリング､高級品需要の鈍化を警告中国不振･仏暴動響く": 1796236281.6574364,
+"欧州国債概況2日独10年債利回り低下ecb利上げ観測は重荷": 1796236887.2974122,
+"米フォードsuv2車種70万台をリコール一酸化炭素中毒起こす恐れ": 1796236887.3024874,
+"11時間に及んだエヌビディアceo聴取押さえておきたい5つのポイント": 1796236887.3077173,
+"ラトニック米商務長官17日に上院銀行委が聴取エヌビディア巡り": 1796236887.3125107
 },
 "recent": [
 {
@@ -6228,7 +6232,7 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 2,
+"로이터|https://news.google.com/rss/search": 3,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
@@ -6239,7 +6243,9 @@
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },
-"alerted": []
+"alerted": [
+"로이터|https://news.google.com/rss/search"
+]
 },
 "week": [
 {

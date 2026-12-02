@@ -2792,7 +2792,12 @@
 "内視鏡検査後に患者死亡2審は遺族の逆転敗訴東京高裁": 1796219485.1812918,
 "graceli": 1796219485.1858232,
 "日本财务大臣片山皋月与美国财政部长贝森特将于周四举行会谈": 1796220693.4326494,
-"日本财务大臣片山皋月将与美国财长贝森特讨论日元疲软问题": 1796220693.437328
+"日本财务大臣片山皋月将与美国财长贝森特讨论日元疲软问题": 1796220693.437328,
+"ラクスル顧客情報延べ511万件が漏洩か委託先に不正アクセス": 1796221297.9901195,
+"サウジアラビアとカタールが防衛協定過去には国交断絶": 1796221297.994543,
+"ロシア外務省拘束の日本人記者が取材目的に反する活動と主張": 1796221297.9993224,
+"日本财务大臣片山皋月将于周四与美国财长贝森特会谈朝日电视台": 1796221298.0041332,
+"テレ東外部サービス不正アクセスで最大62万件余漏えい可能性": 1796221298.0089839
 },
 "recent": [
 {
@@ -6103,7 +6108,56 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "nikkei",
+"label": "니케이",
+"gn": false,
+"title": "ラクスル、顧客情報延べ511万件が漏洩か　委託先に不正アクセス",
+"lead": "ネット印刷大手のラクスルは2日、延べ約511万件の顧客情報が漏洩した可能性があると発表した。業務委託先のプレイドなどが不正アクセスを受けたため。ラクスルはプレイドの分析サービス「KARTE（カルテ）」と、業務用クラウドツール「Notion（ノーション）」を利用していた。カルテ経由での対象は、ネット印刷サービスで顧客の会員IDや従業員規模、業種などと一部の顧客名など約4",
+"link": "https://www.nikkei.com/article/DGXZQOUC02BXL0S6A201C2000000/",
+"ts": 1796220021,
+"key": "ラクスル顧客情報延べ511万件が漏洩か委託先に不正アクセス",
+"id": "n221298_0",
+"first_try": 1796221334.1871989
+},
+{
+"source": "nikkei",
+"label": "니케이",
+"gn": false,
+"title": "サウジアラビアとカタールが防衛協定　過去には国交断絶",
+"lead": "【ドーハ=浜岳彦】サウジアラビアとカタールは1日、防衛分野の協定を結んだ。サウジのハリド国防相とカタールのサウド副首相兼防衛担当国務相が同日、サウジの首都リヤドで会談し署名した。協定の詳細は明らかにしていない。ハリド国防相は自身のX（旧ツイッター）に「両国の軍事、防衛について協議し、地域の安全を支えるために共同で行動することの重要性を確認した」と投稿した。サウジは2017年、アラブ首長国連邦",
+"link": "https://www.nikkei.com/article/DGXZQOGR02BZN0S6A201C2000000/",
+"ts": 1796220274,
+"key": "サウジアラビアとカタールが防衛協定過去には国交断絶",
+"id": "n221298_1",
+"first_try": 1796221334.1872041
+},
+{
+"source": "nikkei",
+"label": "니케이",
+"gn": false,
+"title": "ロシア外務省、拘束の日本人記者が「取材目的に反する活動」と主張",
+"lead": "ロシア外務省のザハロワ情報局長は2日、スパイ容疑で拘束された北海道新聞の今井裕紀記者が「目的や任務に反する活動をしていた」と主張した。捜査は継続中で「最終的な判断は裁判所が下す」と述べた。具体的にどのような行為があったかは明らかにしなかった。ロシアで活動する日本の報道機関に、ロシアの法令を厳格に守り、記者の身分と相いれない活動をしないよう求めた。日本政府はスパイ活動を否定し、今井氏の即時解放",
+"link": "https://www.nikkei.com/article/DGXZQOGR02ATU0S6A201C2000000/",
+"ts": 1796220335,
+"key": "ロシア外務省拘束の日本人記者が取材目的に反する活動と主張",
+"id": "n221298_2",
+"first_try": 1796221334.1872053
+},
+{
+"source": "nhk",
+"label": "NHK",
+"gn": false,
+"title": "テレ東 外部サービス 不正アクセスで最大62万件余漏えい可能性",
+"lead": "テレビ東京はメール配信業務などを委託していた外部のサービスが不正アクセスを受け、会員の氏名やメールアドレスなど最大で62万件余りが漏えいした可能性があると発表しました。",
+"link": "https://news.web.nhk/newsweb/na/nd-20261202de85339",
+"ts": 1796220931,
+"key": "テレ東外部サービス不正アクセスで最大62万件余漏えい可能性",
+"id": "n221298_3",
+"first_try": 1796221334.187206
+}
+],
 "daily": {
 "date": "2026-12-02",
 "count": 126
@@ -6174,19 +6228,19 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
@@ -12089,7 +12143,8 @@
 },
 "20261202": {
 "sent": 126,
-"nosum": 4
+"nosum": 4,
+"tri_fail": 1
 }
 }
 }

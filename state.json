@@ -1,6 +1,5 @@
 {
 "seen": {
-"日本拟重新定义老年人或将门槛提升至70岁": 1795956085.598547,
 "nhk文化センターで個人情報漏えい121万人分か": 1795957883.3412626,
 "ルイヴィトンが中国責任者交代へ販売低迷で就任2年足らず日本での役職検討": 1795957883.3439968,
 "ゴルフ鈴木愛衰えぬ闘争心ミラクル連発でリコー杯連覇": 1795958491.5155396,
@@ -2786,7 +2785,9 @@
 "高市首相減税定数削減法案の会期内成立を指示自民萩生田氏に": 1796214686.2525208,
 "維新藤田共同代表防衛財源捻出へ歳出改革に意欲増税は最後": 1796214686.2562993,
 "イーライリリーの肥満症飲み薬製造販売を了承厚労省部会": 1796214686.2599633,
-"扎哈罗娃日本修改南京大屠杀历史表述是公然操弄历史事实": 1796214686.2636206
+"扎哈罗娃日本修改南京大屠杀历史表述是公然操弄历史事实": 1796214686.2636206,
+"肯尼亚启动商业原油生产首批原油将运往蒙巴萨": 1796215288.495884,
+"warrenbuffettleavesbehindlegendaryinvestinglegacy": 1796215288.5019622
 },
 "recent": [
 {
@@ -6171,10 +6172,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

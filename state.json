@@ -2787,15 +2787,11 @@
 "イーライリリーの肥満症飲み薬製造販売を了承厚労省部会": 1796214686.2599633,
 "扎哈罗娃日本修改南京大屠杀历史表述是公然操弄历史事实": 1796214686.2636206,
 "肯尼亚启动商业原油生产首批原油将运往蒙巴萨": 1796215288.495884,
-"warrenbuffettleavesbehindlegendaryinvestinglegacy": 1796215288.5019622
+"warrenbuffettleavesbehindlegendaryinvestinglegacy": 1796215288.5019622,
+"盛德鑫泰盛德转债转股价格拟由5343元/股向下修正为271元/股": 1796215910.1439548,
+"美联储先加息再降息ai资本开支收缩日元升向140……机构列出2027年十大冷门交易": 1796215910.1496387
 },
 "recent": [
-{
-"id": "n116897_26",
-"ko": "후쿠오카 FG, 구마모토 중심부에 신규 본사 빌딩 건립… 반도체 특수 공략",
-"gist": "후쿠오카파이낸셜그룹이 구마모토에 지역 거점 빌딩을 신축해 반도체 관련 영업을 강화한다.",
-"ts": 1796116909.6156778
-},
 {
 "id": "n116897_27",
 "ko": "소고 요코하마점, 프로젝션 매핑으로 추억의 '가라쿠리 시계' 부활",
@@ -6089,13 +6085,21 @@
 "ko": "러시아 외무부 \"일본의 난징대학살 역사 표기 수정은 공공연한 역사 조작\"",
 "gist": "러시아 외무부 대변인이 일본 나가사키시가 전시 설명문에서 '난징대학살'을 '난징사건'으로 수정한 것에 대해 역사적 사실을 조작하려는 시도라고 비판했다.",
 "ts": 1796214692.6122582
+},
+{
+"id": "n215910_1",
+"ko": "Variant Perception, 2027년 10대 비주류 거래 전망 발표…엔화 140엔대 강세 및 AI 지출 축소 경고",
+"gist": "해외 기관이 2027년 전망에서 미·일 공동 환율 개입을 통한 엔고 전환 가능성을 주요 이색 거래 중 하나로 제시했다.",
+"ts": 1796215911.738713,
+"mid": 5400,
+"sent": true
 }
 ],
 "digest": [],
 "pending": [],
 "daily": {
 "date": "2026-12-02",
-"count": 120
+"count": 121
 },
 "last_digest": "2026-10-06 1545",
 "model": {
@@ -6172,10 +6176,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
@@ -11975,6 +11979,20 @@
 "url": "https://www.nikkei.com/article/DGXZQOUA0284J0S6A201C2000000/",
 "src": "니케이",
 "score": 4
+},
+{
+"ts": 1796216000.5501597,
+"ko": "Variant Perception, 2027년 10대 비주류 거래 전망 발표…엔화 140엔대 강세 및 AI 지출 축소 경고",
+"gist": "해외 기관이 2027년 전망에서 미·일 공동 환율 개입을 통한 엔고 전환 가능성을 주요 이색 거래 중 하나로 제시했다.",
+"b": [
+"연준이 인플레이션 고착화와 경기 하강 위험을 과소평가하고 있으며, 내년 중 금리 인상 후 인하로 선회하는 시나리오를 제시함.",
+"AI 자본 지출(CapEx) 축소 위험을 경고하며, 미일 양국의 '플라자 합의 2.0' 수준의 공동 개입을 통해 엔/달러 환율이 140엔까지 강세를 보일 것으로 전망함."
+],
+"ins": "(추정) 엔화 강세 압력과 AI 투자 위축 전망은 일본의 대형 수출주와 반도체 장비 업종에 부정적인 영향을 줄 수 있으나, 수입 물가 하락에 따른 내수 소비주 반등의 계기가 될 수 있음. 다만, 미일 공동 개입이 실현되지 않거나 인플레이션이 조기에 통제될 경우 엔화 약세가 지속될 리스크가 있음.",
+"cos": "",
+"url": "https://wallstreetcn.com/articles/3787200",
+"src": "월스트리트견문",
+"score": 4
 }
 ],
 "ideas_date": "2026-10-31",
@@ -11993,7 +12011,7 @@
 "sent": 118
 },
 "20261202": {
-"sent": 120,
+"sent": 121,
 "nosum": 4
 }
 }

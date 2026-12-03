@@ -1232,7 +1232,8 @@ US_PROMPT = """너는 한국 자산운용사 주식운용본부의 글로벌 시
 - 참고 글(텔레그램 채널)은 내용 파악용이다. 문장을 그대로 베끼지 말고 네 말로 다시 써라.
 - 사실과 해석을 구분하고, 근거 없는 해석은 '(추정)'을 붙여라.
 - headline: 오늘 시장을 한 줄(40자 이내).
-- summary: 시장 전체 흐름 4~6줄(지수·금리·달러·유가·주요 이벤트와 원인).
+- summary: 시장 전체 흐름을 짧은 문장 3~4개로(한 문단으로 이어 붙여 실음). 각 문장 60자 이내, 가장 중요한 원인·결과부터.
+  지수·금리·달러·유가 숫자는 표에 따로 있으니 반복하지 말고 '왜 움직였는지' 위주로. 세부 사항은 섹터·종목 칸에 맡겨라.
 - sectors: 섹터 흐름 2~4줄(강한/약한 섹터와 이유).
 - stocks: 주목할 종목 6~10개. ticker, name(한국어 통용명), move(예 "+6.6%"), why(무슨 일이 있었는지 1문장, 60자 이내).
   실적 발표·가이던스·M&A·규제 등 이벤트가 있는 종목 우선. 일본 기업(공급망·경쟁사·고객)과 연결되면 jp에 "→ 도쿄일렉트론·어드밴테스트(장비 수요)"처럼 짧게 적어라.
@@ -1658,6 +1659,8 @@ a{color:#2360c4;text-decoration:none}
 .t3h{font-weight:700;color:#9a6a12;margin-bottom:1mm}
 .jpl{color:#9a6a12;font-size:8.2pt;margin-top:0.5mm}
 table.watch td:last-child{font-size:8pt;color:#444}
+.usum{margin:2mm 0 3mm;padding:2mm 3mm;background:#f5f7fa;border-left:3px solid #9aa9bd;font-size:9.4pt;line-height:1.55}
+.usum b{margin-right:2mm}
 table.watch tr.wsec td{background:#eef2f7;border-top:1.5px solid #9aa9bd;font-size:9pt;color:#1f2d3d}
 p.earnl{font-size:8.6pt;line-height:1.75;margin:1mm 0 3mm}
 """
@@ -1887,7 +1890,8 @@ def build_pdf(state, since_ts):
         parts.append("<div class='grid'><div><h3>지수</h3>" + q_table(q, US_IDX) + "</div><div><h3>금리·환율·원자재</h3>"
                      + q_table(q, MACRO) + "</div></div>")
         if us.get("summary"):
-            parts.append("<h3>시장 흐름</h3>" + li(us["summary"][:(9, 9, 7, 6, 5, 4, 4, 3)[ul]]))
+            sm = " ".join(str(x).strip().lstrip("•·- ").rstrip() for x in us["summary"][:4] if str(x).strip())   # 한 문단으로 짧게(2026-12-03 요청)
+            parts.append(f"<div class='usum'><b>시장 흐름</b> {esc(short(sm, 320 if ul < 4 else 220))}</div>")
         sec_rows = [(n, q[s]["chg"]) for s, n in SECTORS if s in q and q[s]["chg"] is not None]
         if sec_rows and ul < 4:
             try:

@@ -1,7 +1,5 @@
 {
 "seen": {
-"アンソロピック､次期aiモデル公開を先送り事前学習を最低6週間延期": 1796056885.0627244,
-"ヘッジファンド先週1カ月ぶりに米国株買い越しゴールドマン": 1796056885.0696468,
 "市场消息日本计划将自动驾驶车辆召回责任延伸至ai开发方": 1796057489.4606645,
 "市场消息日本国土交通省预计于1月提交《道路运输车辆法》修订草案": 1796057489.4657857,
 "市场消息根据日本拟议新规自动驾驶系统开发企业将被依法要求快速处置软件及其他故障问题日本拟议的自动驾驶车辆召回新规": 1796057489.4726746,
@@ -2941,7 +2939,10 @@
 "edvardpettersson": 1796315507.2735405,
 "brianwomack": 1796315507.2761493,
 "日米財務相が会談為替で連携を確認片山氏果断な措置取る": 1796315507.279757,
-"米製造業新規受注10月は10％増と予想上回る機械の需要旺盛": 1796315507.283489
+"米製造業新規受注10月は10％増と予想上回る機械の需要旺盛": 1796315507.283489,
+"futuphstockprice&latestnews": 1796316087.51616,
+"1zumu": 1796316087.5188825,
+"6443tatwstockprice&latestnews": 1796316087.518956
 },
 "recent": [
 {
@@ -6337,7 +6338,7 @@
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
-"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 1,
+"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0

@@ -1,6 +1,5 @@
 {
 "seen": {
-"300337szstockprice&latestnews": 1796065881.141283,
 "魚皮を使った革製品でインテリア安定生産にも注力富山のシンクシー": 1796066481.958974,
 "核兵器禁止条約初の再検討会議日本はオブザーバー参加見送り": 1796066481.9672809,
 "フィリピンのドゥテルテ前大統領iccで初公判無罪主張": 1796066481.9743347,
@@ -2944,7 +2943,8 @@
 "evtcn": 1796322684.8632193,
 "6619odxstockprice&latestnews": 1796322684.8635664,
 "ロンドン株3日小幅続伸連日で最高値": 1796323287.7738464,
-"paulpanckhurst": 1796324492.9145255
+"paulpanckhurst": 1796324492.9145255,
+"欧州市況フランス国債が反落財政懸念消えず株は6日続伸": 1796325083.4872897
 },
 "recent": [
 {
@@ -6326,7 +6326,7 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,

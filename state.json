@@ -1,10 +1,5 @@
 {
 "seen": {
-"動画pickupnews12月1日": 1796076687.4133055,
-"北朝鮮キム総書記が中国入りアメリカめぐるやりとりが焦点": 1796076687.418077,
-"米中国事業巡るリスク拡大を警告米企業向け勧告発表": 1796076687.4226007,
-"仏ｌｖｍｈ主力ルイヴィトンのｃｅｏ交代販売不振長期化": 1796076687.4273057,
-"ｎｙ市場サマリー30日株続伸ドル上昇短期債利回り上昇": 1796076687.4315364,
 "ny商品原油続落需給の緩みを意識金反落": 1796077280.669122,
 "aiが変えた米年末商戦買い物額8割増小売株で最高値圏が続々": 1796077280.675919,
 "イラクopec脱退報道を否定盟主のサウジも結束協調": 1796077280.6823483,
@@ -2970,7 +2965,14 @@
 "フアン氏初の公開証言上院委が不倫問題や対中半導体流出疑惑で追及": 1796334688.0323129,
 "oliversuess": 1796334688.0356636,
 "米国株式市場まちまちサイバーセキュリティー関連は急伸": 1796334688.0403116,
-"アメリカでロシア人記者が拘束されるロシアは対抗措置を示唆": 1796335297.8842156
+"アメリカでロシア人記者が拘束されるロシアは対抗措置を示唆": 1796335297.8842156,
+"日本企业外币债券发行规模达1300亿美元创历史新高": 1796335883.9927986,
+"richardfan": 1796335883.9976275,
+"miaohan": 1796335884.0018926,
+"トランプ氏改めて利下げ要求ｆｒｂ議長と堅調な経済巡り協議": 1796335884.0082495,
+"ｎｙ市場サマリー3日ドル続伸株まちまち利回りほぼ横ばい": 1796335884.0144777,
+"日本企業の外債発行が最高金利高で円債優位に陰り27年も高水準へ": 1796335884.0215263,
+"バークレイズマネジングディレクターに106人昇進へ投資銀は65人": 1796335884.0286055
 },
 "recent": [
 {
@@ -6281,7 +6283,68 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "wscn",
+"label": "월스트리트견문",
+"gn": false,
+"title": "日本企业外币债券发行规模达1300亿美元创历史新高",
+"lead": "根据彭博社汇编的数据，截至12月3日，发行规模已达约1300亿美元，超过了去年986亿美元的纪录。金融机构是推动这一增长的主力，它们筹集外币资金用于海外贷款并满足监管要求。 这一纪录凸显出，日本央行2024年退出长达数十年的超低利率政策正在重塑企业融资格局，促使更多企业赴海外筹集巨额资金。这一转变正值央行本月面临再次加息的压力之际。",
+"link": "https://wallstreetcn.com/livenews/3210303",
+"ts": 1796335537,
+"key": "日本企业外币债券发行规模达1300亿美元创历史新高",
+"id": "n335884_0",
+"first_try": 1796335919.4507434
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "Richard Fan",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZaWhYVkpmRkZMckdnTkV5LWFZek8yOWpDMmFRMDJhQ29oN05FX3liUnNQdWl4NGFQMm83b3FrVm1ZdGdneUI0UERTNkU5Y1VXSU9hcktteEc4ejJUcHRtMzRyaHBnZ3I0RVlBdg?oc=5",
+"ts": 1796330495,
+"key": "richardfan",
+"id": "n335884_1",
+"first_try": 1796335919.4507484
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "Miao Han",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zVUF0TGdvTE5ib1A1aEdmS2ZSUzdZd24zN2t1SVVYZkpRRVZCZ1M0RnhDaktaWXptM2J6aFpMTGxsYlVRNlJwT19uS2NwaENaT09IZXR0TE10emtpZ0VkbjVQaEhzT2Rs?oc=5",
+"ts": 1796331199,
+"key": "miaohan",
+"id": "n335884_2",
+"first_try": 1796335919.45075
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "日本企業の外債発行が最高、金利高で円債優位に陰り－27年も高水準へ",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlJrY2Y1bGg4ZHI1T3hRRDJxUU9kLUZ3YkgxcEt4a25PaGpBTVFqWm1KUDNXQ1R6aS1oSk1VUldNN1lqVi1IR1dMTV9hN2pnQWNGUzM4M3NqVVJkOWFCdHJJLTFzQ1VrVU9vN25KNU5TNE44alJIQi1oWHA2dFBNamdnUHl0QmJpWHd2LW5B?oc=5",
+"ts": 1796335255,
+"key": "日本企業の外債発行が最高金利高で円債優位に陰り27年も高水準へ",
+"id": "n335884_3",
+"first_try": 1796335919.4507513
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "バークレイズ、マネジングディレクターに106人昇進へ－投資銀は65人",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjZ5cXlRa2NUTV9rUDdQcTFXT0tCb2wwZi14T0hoNTNtVnpnSGV3YnNlam9oWGk5VDNWTEM3NEprcjhEOU9aUzAzaF82cm1FQnRCbGVWZ1ZnVWRmUVBieldIYVFGVzZxXzBQN0Zsb19WSnJ2OFdIYW9zd2tHblpickJkdFUyN3NnSVU5YlhB?oc=5",
+"ts": 1796335440,
+"key": "バークレイズマネジングディレクターに106人昇進へ投資銀は65人",
+"id": "n335884_4",
+"first_try": 1796335919.450752
+}
+],
 "daily": {
 "date": "2026-12-04",
 "count": 23
@@ -6358,14 +6421,14 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
@@ -14265,7 +14328,7 @@
 },
 "20261204": {
 "sent": 23,
-"tri_fail": 1
+"tri_fail": 2
 }
 }
 }

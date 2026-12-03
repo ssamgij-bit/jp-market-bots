@@ -1,12 +1,5 @@
 {
 "seen": {
-"ny商品原油続落需給の緩みを意識金反落": 1796077280.669122,
-"aiが変えた米年末商戦買い物額8割増小売株で最高値圏が続々": 1796077280.675919,
-"イラクopec脱退報道を否定盟主のサウジも結束協調": 1796077280.6823483,
-"ny債券長期債続落10年債利回り495%米株高や利上げ観測": 1796077280.6892166,
-"周一11月30日纽约尾盘周二北京时间0559离岸人民币cnh兑美元报66523元较上周五纽约尾盘涨3": 1796077280.6981514,
-"今日の株価材料新聞など1日jr東日本インドに新幹線e5譲渡へ": 1796077280.7052221,
-"melaniatrumpunveilsamericainbloomwhitehousechristmasdecorations": 1796077280.715026,
 "米国株よぎるクリスマスショックの記憶2018年株安と共通項多く": 1796077879.1977153,
 "アンソロピック次期モデル開発を延期株価は16%高": 1796077879.20144,
 "ブラックストーン出資のネオクラウドcruxai融資を最大290億ドルに増額打診": 1796077879.2058837,
@@ -2972,29 +2965,13 @@
 "トランプ氏改めて利下げ要求ｆｒｂ議長と堅調な経済巡り協議": 1796335884.0082495,
 "ｎｙ市場サマリー3日ドル続伸株まちまち利回りほぼ横ばい": 1796335884.0144777,
 "日本企業の外債発行が最高金利高で円債優位に陰り27年も高水準へ": 1796335884.0215263,
-"バークレイズマネジングディレクターに106人昇進へ投資銀は65人": 1796335884.0286055
+"バークレイズマネジングディレクターに106人昇進へ投資銀は65人": 1796335884.0286055,
+"米政府電力インフラ建設の規制緩和トランプ氏中国に追い付く": 1796336484.551092,
+"小栗上野介記念館1月10日開館群馬･高崎市が急行バス": 1796336484.5576742,
+"国連総会で核廃絶決議採択33年連続日本提出": 1796336484.563733,
+"市场消息日本与韩国领导人计划于1月初在福井举行会晤": 1796336484.5702722
 },
 "recent": [
-{
-"id": "n210480_3",
-"ko": "도쿄증시 차익거래 매수 잔고, AI주 기대감 속 2개월 만에 최고치",
-"gist": "11월 27일 기준 도쿄증시의 차익거래 현물 주식 매수 잔고가 3조 1,814억 엔으로 약 2개월 만에 가장 높은 수준을 기록했다.",
-"ts": 1796210485.2914336
-},
-{
-"id": "n210480_4",
-"ko": "행동주의 펀드 에피시모, TOWA 및 야마이치 전기 지분 추가 매수",
-"gist": "싱가포르 행동주의 펀드 에피시모 캐피털 마이닝이 야마이케전기와 TOWA의 지분을 각각 확대했다.",
-"ts": 1796210485.291435,
-"mid": 5393,
-"sent": true
-},
-{
-"id": "n210480_5",
-"ko": "메르세데스벤츠 일본법인, 7인승 신형 'GLB' 전기차 출시… 899만 엔",
-"gist": "메르세데스벤츠 재팬이 7인승 SUV 전기차 신형 'GLB'를 899만 엔에 출시하며 전동화 라인업을 확대한다.",
-"ts": 1796210485.2914364
-},
 {
 "id": "n210480_6",
 "ko": "일 경산성, 2027년도 라피더스 융자에 최대 5500억 엔 정부 보증 방침",
@@ -6280,71 +6257,28 @@
 "ko": "일본 주식 ADR 3일 매도 우세… 소니G 및 오릭스 약세",
 "gist": "미국 증시에서 일본 기업의 ADR은 AI 보안 우려 등의 영향으로 매도가 우세한 흐름을 보였다.",
 "ts": 1796333495.1064475
+},
+{
+"id": "n336484_6",
+"ko": "군마현 다카사키시, 오구리 다다마사 기념관 1월 10일 개관",
+"gist": "군마현 다카사키시에 오구리 다다마사 기념관이 개관하며 접근성을 위한 교통편이 마련됩니다.",
+"ts": 1796336490.290698
+},
+{
+"id": "n336484_0",
+"ko": "일본 기업 외화 채권 발행액 1,300억 달러로 사상 최고치 경신",
+"gist": "일본은행의 금리 인상 기조 속에서 일본 기업들이 해외 자금 조달을 대폭 늘리며 외화 채권 발행 규모가 사상 최대를 기록했다.",
+"ts": 1796336490.2907124
+},
+{
+"id": "n336484_7",
+"ko": "유엔 총회, 일본 제출 핵무기 폐기 결의안 33년 연속 채택",
+"gist": "유엔 총회에서 일본이 제출한 핵무기 폐기 결의안이 148개국의 찬성으로 채택되었습니다.",
+"ts": 1796336490.2907138
 }
 ],
 "digest": [],
-"pending": [
-{
-"source": "wscn",
-"label": "월스트리트견문",
-"gn": false,
-"title": "日本企业外币债券发行规模达1300亿美元创历史新高",
-"lead": "根据彭博社汇编的数据，截至12月3日，发行规模已达约1300亿美元，超过了去年986亿美元的纪录。金融机构是推动这一增长的主力，它们筹集外币资金用于海外贷款并满足监管要求。 这一纪录凸显出，日本央行2024年退出长达数十年的超低利率政策正在重塑企业融资格局，促使更多企业赴海外筹集巨额资金。这一转变正值央行本月面临再次加息的压力之际。",
-"link": "https://wallstreetcn.com/livenews/3210303",
-"ts": 1796335537,
-"key": "日本企业外币债券发行规模达1300亿美元创历史新高",
-"id": "n335884_0",
-"first_try": 1796335919.4507434
-},
-{
-"source": "bloomberg",
-"label": "블룸버그",
-"gn": true,
-"title": "Richard Fan",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZaWhYVkpmRkZMckdnTkV5LWFZek8yOWpDMmFRMDJhQ29oN05FX3liUnNQdWl4NGFQMm83b3FrVm1ZdGdneUI0UERTNkU5Y1VXSU9hcktteEc4ejJUcHRtMzRyaHBnZ3I0RVlBdg?oc=5",
-"ts": 1796330495,
-"key": "richardfan",
-"id": "n335884_1",
-"first_try": 1796335919.4507484
-},
-{
-"source": "bloomberg",
-"label": "블룸버그",
-"gn": true,
-"title": "Miao Han",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zVUF0TGdvTE5ib1A1aEdmS2ZSUzdZd24zN2t1SVVYZkpRRVZCZ1M0RnhDaktaWXptM2J6aFpMTGxsYlVRNlJwT19uS2NwaENaT09IZXR0TE10emtpZ0VkbjVQaEhzT2Rs?oc=5",
-"ts": 1796331199,
-"key": "miaohan",
-"id": "n335884_2",
-"first_try": 1796335919.45075
-},
-{
-"source": "bloomberg",
-"label": "블룸버그",
-"gn": true,
-"title": "日本企業の外債発行が最高、金利高で円債優位に陰り－27年も高水準へ",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlJrY2Y1bGg4ZHI1T3hRRDJxUU9kLUZ3YkgxcEt4a25PaGpBTVFqWm1KUDNXQ1R6aS1oSk1VUldNN1lqVi1IR1dMTV9hN2pnQWNGUzM4M3NqVVJkOWFCdHJJLTFzQ1VrVU9vN25KNU5TNE44alJIQi1oWHA2dFBNamdnUHl0QmJpWHd2LW5B?oc=5",
-"ts": 1796335255,
-"key": "日本企業の外債発行が最高金利高で円債優位に陰り27年も高水準へ",
-"id": "n335884_3",
-"first_try": 1796335919.4507513
-},
-{
-"source": "bloomberg",
-"label": "블룸버그",
-"gn": true,
-"title": "バークレイズ、マネジングディレクターに106人昇進へ－投資銀は65人",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjZ5cXlRa2NUTV9rUDdQcTFXT0tCb2wwZi14T0hoNTNtVnpnSGV3YnNlam9oWGk5VDNWTEM3NEprcjhEOU9aUzAzaF82cm1FQnRCbGVWZ1ZnVWRmUVBieldIYVFGVzZxXzBQN0Zsb19WSnJ2OFdIYW9zd2tHblpickJkdFUyN3NnSVU5YlhB?oc=5",
-"ts": 1796335440,
-"key": "バークレイズマネジングディレクターに106人昇進へ投資銀は65人",
-"id": "n335884_4",
-"first_try": 1796335919.450752
-}
-],
+"pending": [],
 "daily": {
 "date": "2026-12-04",
 "count": 23
@@ -6421,7 +6355,7 @@
 },
 "version": 3,
 "health": {
-"llm": 1,
+"llm": 0,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,

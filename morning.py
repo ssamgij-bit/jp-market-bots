@@ -1199,7 +1199,7 @@ def community_fallback(state, since_ts, digest=""):
 # ───────────────────────── AI 정리 ─────────────────────────
 STR_ARR = {"type": "ARRAY", "items": {"type": "STRING"}}
 US_SCHEMA = {"type": "OBJECT", "properties": {
-    "headline": {"type": "STRING"}, "summary": STR_ARR, "sectors": STR_ARR, "macro": STR_ARR, "watch": STR_ARR,
+    "headline": {"type": "STRING"}, "summary": STR_ARR, "sectors": STR_ARR, "macro": STR_ARR, "watch": STR_ARR, "jp_check": {"type": "STRING"},
     "sec_detail": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
         "etf": {"type": "STRING"}, "why": {"type": "STRING"}, "src": {"type": "STRING"},
         "stocks": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
@@ -1234,6 +1234,9 @@ US_PROMPT = """너는 한국 자산운용사 주식운용본부의 글로벌 시
 - headline: 오늘 시장을 한 줄(40자 이내).
 - summary: 시장 전체 흐름을 짧은 문장 3~4개로(한 문단으로 이어 붙여 실음). 각 문장 60자 이내, 가장 중요한 원인·결과부터.
   지수·금리·달러·유가 숫자는 표에 따로 있으니 반복하지 말고 '왜 움직였는지' 위주로. 세부 사항은 섹터·종목 칸에 맡겨라.
+- jp_check: '일본 시장 체크포인트' 한 문단(3~4문장, 200자 안팎). 미국 흐름이 오늘 도쿄 시장에 줄 영향 —
+  엔화·금리 방향, 영향받을 일본 업종·대표 종목(반도체 장비·자동차·은행·수출주 등), 오늘·이번 주 미국 일정 중 일본에 중요한 것.
+  해석은 '(추정)'을 붙이고, 근거 없는 수치는 쓰지 마라.
 - sectors: 섹터 흐름 2~4줄(강한/약한 섹터와 이유).
 - stocks: 주목할 종목 6~10개. ticker, name(한국어 통용명), move(예 "+6.6%"), why(무슨 일이 있었는지 1문장, 60자 이내).
   실적 발표·가이던스·M&A·규제 등 이벤트가 있는 종목 우선. 일본 기업(공급망·경쟁사·고객)과 연결되면 jp에 "→ 도쿄일렉트론·어드밴테스트(장비 수요)"처럼 짧게 적어라.
@@ -1661,6 +1664,7 @@ a{color:#2360c4;text-decoration:none}
 table.watch td:last-child{font-size:8pt;color:#444}
 .usum{margin:2mm 0 3mm;padding:2mm 3mm;background:#f5f7fa;border-left:3px solid #9aa9bd;font-size:9.4pt;line-height:1.55}
 .usum b{margin-right:2mm}
+.usum.jpc{background:#fbf6ee;border-left-color:#c9a26b}
 table.watch tr.wsec td{background:#eef2f7;border-top:1.5px solid #9aa9bd;font-size:9pt;color:#1f2d3d}
 p.earnl{font-size:8.6pt;line-height:1.75;margin:1mm 0 3mm}
 """
@@ -1892,6 +1896,8 @@ def build_pdf(state, since_ts):
         if us.get("summary"):
             sm = " ".join(str(x).strip().lstrip("•·- ").rstrip() for x in us["summary"][:4] if str(x).strip())   # 한 문단으로 짧게(2026-12-03 요청)
             parts.append(f"<div class='usum'><b>시장 흐름</b> {esc(short(sm, 320 if ul < 4 else 220))}</div>")
+        if str(us.get("jp_check") or "").strip():   # 미국 → 일본 시장 체크포인트 한 문단(2026-12-03 요청)
+            parts.append(f"<div class='usum jpc'><b>일본 시장 체크포인트</b> {esc(short(str(us['jp_check']).strip(), 320 if ul < 4 else 220))}</div>")
         sec_rows = [(n, q[s]["chg"]) for s, n in SECTORS if s in q and q[s]["chg"] is not None]
         if sec_rows and ul < 4:
             try:
@@ -1942,10 +1948,11 @@ def build_pdf(state, since_ts):
             ek = lambda rows: "".join(f"<tr><td>{esc(r['tk'])} <span class='note'>{esc(r['name'][:26])}</span></td><td class='n'>{esc(r['cap'])}</td></tr>" for r in rows) or "<tr><td class='note'>없음</td><td></td></tr>"
             parts.append("<h3>오늘 밤 실적 발표(미국, 시총 100억 달러↑)</h3><div class='grid'><div><table><tr><th>장 전</th><th>시총($B)</th></tr>" + ek(ern_pre)
                          + "</table></div><div><table><tr><th>장 마감 후·시간 미정</th><th>시총($B)</th></tr>" + ek(ern_post) + "</table></div></div>")
-        if us.get("macro"):
-            parts.append("<h3>매크로</h3>" + li(us["macro"][:(9, 9, 4, 3, 3, 2, 2, 2)[ul]]))
-        if us.get("watch"):
-            parts.append("<h3>체크 포인트</h3>" + li(us["watch"][:(9, 9, 4, 3, 3, 2, 2, 2)[ul]]))
+        if not str(us.get("jp_check") or "").strip():   # 예전 형식 결과(일본 체크포인트 문단 없음)일 때만 목록으로
+            if us.get("macro"):
+                parts.append("<h3>매크로</h3>" + li(us["macro"][:(9, 9, 4, 3, 3, 2, 2, 2)[ul]]))
+            if us.get("watch"):
+                parts.append("<h3>체크 포인트</h3>" + li(us["watch"][:(9, 9, 4, 3, 3, 2, 2, 2)[ul]]))
         if not us:
             parts.append("<p class='note'>(AI 정리 실패: 시세 표만 싣습니다)</p>")
         # 2

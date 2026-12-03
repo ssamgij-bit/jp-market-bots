@@ -2935,7 +2935,15 @@
 "トランプ氏ヘグセス国防長官を支持後任検討との報道は虚偽": 1796311894.6348658,
 "暗号資産の時価総額2兆ドル割れ米it大手の暗号技術巡る警告受け": 1796311894.6398904,
 "gevernova首席执行官在高盛会议上表示预计明年总积压订单将增长至至少2500亿美元到2027年底预计在": 1796312502.6618028,
-"ｽﾊﾟﾆｯｼｭ･ﾌﾞﾛｰﾄﾞｷｬｽﾃｨﾝｸﾞ･ｼｽﾃﾑ": 1796312502.666425
+"ｽﾊﾟﾆｯｼｭ･ﾌﾞﾛｰﾄﾞｷｬｽﾃｨﾝｸﾞ･ｼｽﾃﾑ": 1796312502.666425,
+"日元暴跌之际日美财长重申外汇合作": 1796313091.388582,
+"gevernova首席执行官在高盛会议上表示预计明年总积压订单将增长至至少2500亿美元到2027年底预计在手": 1796313091.3952312,
+"瑞穗证券的分析师在研究报告中写道焦点在于华盛顿是否会要求日本央行加快加息步伐以及是否会出现新一轮日美联合干预我们": 1796313091.4018064,
+"立民民改代表ら幹部が会談今後の連携などめぐり意見交換": 1796313091.4064074,
+"metsohestockprice&latestnews": 1796313091.4066448,
+"jeffreybair": 1796313091.4099598,
+"フアン氏上院委で公開証言中国人実業家への機密提供を改めて否定": 1796313091.4148054,
+"トランプ氏ノーベル賞委員長再任見送りは政治的支配の証左": 1796313091.4194074
 },
 "recent": [
 {
@@ -6240,7 +6248,80 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "wscn",
+"label": "월스트리트견문",
+"gn": false,
+"title": "日元暴跌之际，日美财长重申外汇合作",
+"lead": "日本财务大臣片山皋月表示，她已与美国财政部长贝森特达成共识，将在外汇问题上（带着紧迫感）保持密切协调并保持警惕，这凸显了外界对日元兑美元汇率再度走低的担忧。 片山皋月与贝森特举行了25分钟的线上会议后，她在接受记者采访时表示，她已再次向贝森特表明，日本“将毫不犹豫地采取坚定果断的行动，并将继续保持密切协调”。这一立场已在7月下旬日美两国联合干预后各自发布的声明中明确阐述。 “今天的会谈旨在重申并进一步加强我们的共识，”她说，“两国领导人一致认为，日元被低估是不合意的。” “贝森特并没有谴责日本的财政政策。如果日本议会日程（diet schedule）允许，我将亲自参与达沃斯论坛。”",
+"link": "https://wallstreetcn.com/livenews/3210127",
+"ts": 1796308669,
+"key": "日元暴跌之际日美财长重申外汇合作",
+"id": "n313091_0",
+"first_try": 1796313133.0978627
+},
+{
+"source": "wscn",
+"label": "월스트리트견문",
+"gn": false,
+"title": "瑞穗证券的分析师在研究报告中写道：焦点在于华盛顿是否会要求日本央行加快加息步伐，以及是否会出现新一轮日美联合干预。 我们",
+"lead": "瑞穗证券的分析师在研究报告中写道：焦点在于华盛顿是否会要求日本央行加快加息步伐，以及是否会出现新一轮日美联合干预。 我们认为，尽管双方可能会释放联合干预的信号，但在美元兑日元汇率触及2026年新高之前，甚至不会出现单独干预。",
+"link": "https://wallstreetcn.com/livenews/3210170",
+"ts": 1796312526,
+"key": "瑞穗证券的分析师在研究报告中写道焦点在于华盛顿是否会要求日本央行加快加息步伐以及是否会出现新一轮日美联合干预我们",
+"id": "n313091_1",
+"first_try": 1796313133.097866
+},
+{
+"source": "nhk",
+"label": "NHK",
+"gn": false,
+"title": "立民 民改 代表ら幹部が会談 今後の連携などめぐり意見交換",
+"lead": "立憲民主党の水岡代表や民主改革の会の小川代表ら幹部が3日会談し、終盤国会をめぐる情勢や今後の連携のあり方などをめぐって意見を交わしました。",
+"link": "https://news.web.nhk/newsweb/na/nd-20261204de86012",
+"ts": 1796312713,
+"key": "立民民改代表ら幹部が会談今後の連携などめぐり意見交換",
+"id": "n313091_2",
+"first_try": 1796313133.0978675
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "Jeffrey Bair",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nMVI0aGRhRUVIYU9nT1RpLXNoOGNiZi1Cb0VNbnp4N0Q0QmVPZXV2NU81MGUwYlRkdUUwLUJDTGMtUHI3SG5BWmROal8yMF9FMm9QNWk0VTJEZ3BxUm9IVG5tSURmc2tjMzZPYklR?oc=5",
+"ts": 1796307843,
+"key": "jeffreybair",
+"id": "n313091_3",
+"first_try": 1796313133.0978682
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "フアン氏、上院委で公開証言 中国人実業家への機密提供を改めて否定",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnFmQUxkdmo0SXZsOEtrTkpwaFN3NjhnZUVhLVBBM3FJSGhHSnYweV9pclpSWmJ5OUFPbTZYa0hnUFEzd1R0dldUQlVTeHZPMkwyUEp1YWt2TjRNcm1YLUxTajQzYjdzRVNGM0NyaFpRQlo3ejFNZjJyZUYwelNUVlNSNGQwbEMxeFhLU1pR?oc=5",
+"ts": 1796312473,
+"key": "フアン氏上院委で公開証言中国人実業家への機密提供を改めて否定",
+"id": "n313091_4",
+"first_try": 1796313133.0978692
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "トランプ氏、ノーベル賞委員長再任見送りは「政治的支配の証左」",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE1JTFRHXy1vclF6SkhlRjJncWFNRXd1RUtsdVBkWFlCUVd5aE9lOGlHZlFEZHR6TFNtSVJ4ekU5Z2dFZjl1RzNCWHJkbm1ic29BR2JrM0dlN2ZaMWFkQnFEUTE2V0FEYUt3dlBZR2Q3NXlHS1JmZlJ4aDJrV1ZWajBFZGY?oc=5",
+"ts": 1796312587,
+"key": "トランプ氏ノーベル賞委員長再任見送りは政治的支配の証左",
+"id": "n313091_5",
+"first_try": 1796313133.0978696
+}
+],
 "daily": {
 "date": "2026-12-04",
 "count": 3
@@ -6312,7 +6393,7 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -13930,7 +14011,8 @@
 "sent": 116
 },
 "20261204": {
-"sent": 3
+"sent": 3,
+"tri_fail": 1
 }
 }
 }

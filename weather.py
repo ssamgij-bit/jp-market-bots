@@ -28,16 +28,24 @@ WET = set(range(51, 68)) | set(range(80, 83)) | {95, 96, 99}
 SNOW = set(range(71, 78)) | {85, 86}
 
 
+class SourceDown(RuntimeError):
+    """날씨 자료 서버가 응답하지 않음(일시 장애·요청 한도) — 코드 오류가 아니라서 Traceback 없이 끝냄"""
+
+
 def get(url, params):
-    for wait in (0, 5, 15):
+    last = ""
+    for wait in (0, 5, 15, 40):   # 2026-12-04: 요청 한도(429)·일시 장애에 대비해 한 번 더, 더 길게 기다림
         time.sleep(wait)
         try:
             r = requests.get(url, params=params, timeout=20)
             if r.status_code == 200:
                 return r.json()
+            last = f"HTTP {r.status_code}"
+            print(f"[warn] {url}: {last}", file=sys.stderr)
         except Exception as ex:
+            last = str(ex)[:120]
             print(f"[warn] {url}: {ex}", file=sys.stderr)
-    raise RuntimeError(f"{url} 실패")
+    raise SourceDown(f"{url} 실패({last})")
 
 
 def pm_grade(pm10, pm25):
@@ -258,7 +266,12 @@ def main():
     if st.get("sent") == today and not force:
         print(f"[info] 오늘({today}) 이미 보냄")
         return
-    if not send(build()):
+    try:
+        msg = build()
+    except SourceDown as ex:   # 외부 자료 서버 문제 → 오류 추적(Traceback) 없이 실패로만 끝냄(예비 예약 실행이 다시 시도)
+        print(f"[warn] 날씨 자료를 받지 못해 이번 실행은 건너뜀: {ex}", file=sys.stderr)
+        sys.exit(1)
+    if not send(msg):
         sys.exit(1)
     st["sent"] = today
     if not DRY_RUN:

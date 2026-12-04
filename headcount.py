@@ -6,6 +6,7 @@
 관심 종목: morning.watch_codes() = japan stock 봇 내 구독 + 도쿄 증시 보드 워치리스트.
 
 환경변수: TELEGRAM_BOT_TOKEN, TELEGRAM_ADMIN_CHAT_ID(없으면 TELEGRAM_CHAT_ID), WATCH_KEY
+선택: HEADCOUNT_CHAT_ID(받는 채널을 따로 지정), HEADCOUNT_BOT_TOKEN(그 채널에 올릴 봇이 다를 때)
 선택: HEADCOUNT_NOW=1(날짜·중복 확인 없이 지금 발송), DRY_RUN=1(보내지 않고 headcount.pdf 저장), HEADCOUNT_CODES="3697,6200"(시험용 종목 지정)
 실행: python headcount.py   → 이번 달 둘째 영업일이 됐고 아직 안 보냈으면 만들어 보냄(그 뒤 며칠은 놓친 날 보충)
 """
@@ -146,7 +147,7 @@ def summarize(code, h, names, secs, emp=None):
     nm = names.get(code) or {}
     return {"code": code, "ko": nm.get("ko") or nm.get("jp") or code, "sec": secs.get(code, "기타"),
             "last": last, "n": n, "base": s[0], "idx": [(k, v / s[0][1] * 100) for k, v in s],
-            "m1": chg(h, last, 1), "m3": chg(h, last, 3), "y1": chg(h, last, 12), "tot": (n / s[0][1] - 1) * 100,
+            "m1": chg(h, last, 1), "d1": (n - h[ym_add(last, -1)] if h.get(ym_add(last, -1)) else None), "y1": chg(h, last, 12), "tot": (n / s[0][1] - 1) * 100,
             "emp": emp, "cov": (n / emp * 100 if emp else None)}
 
 
@@ -274,6 +275,12 @@ def pct(v, d=1):
     return f"<td class='{'up' if v > 0 else 'dn' if v < 0 else ''}'>{v:+.{d}f}%</td>"
 
 
+def num(v):
+    if v is None:
+        return "<td class='na'>–</td>"
+    return f"<td class='{'up' if v > 0 else 'dn' if v < 0 else ''}'>{v:+,}</td>"
+
+
 def build_pdf(rows, miss, fail, stale, month):
     from weasyprint import HTML
     e = H.escape
@@ -293,12 +300,12 @@ def build_pdf(rows, miss, fail, stale, month):
     order = (clean + sorted([r for r in rows if r["y1"] is None and not caution(r)], key=lambda r: -r["tot"])
              + sorted([r for r in rows if caution(r)], key=lambda r: -(r["y1"] if r["y1"] is not None else r["tot"])))
     parts.append("<h2>한눈에 보기 <span>전년 대비 증가율 큰 순 · '주의' 종목은 아래쪽</span></h2><table class='sum'><tr><th>종목</th><th>업종</th><th>최신 월</th><th>인원</th>"
-                 "<th>전월 대비</th><th>3개월</th><th>전년 대비</th><th>지수</th><th>연결 대비</th></tr>")
+                 "<th>전월 대비(명)</th><th>전월 대비</th><th>전년 대비</th><th>지수</th><th>연결 대비</th></tr>")
     for r in order:
         old = (" <span class='old'>미갱신</span>" if r["code"] in stale else "") + (" <span class='old'>주의</span>" if caution(r) else "")
         cov = "<td class='na'>–</td>" if r["cov"] is None else f"<td>{r['cov']:.0f}%</td>"
         parts.append(f"<tr><td class='nm'>{e(r['ko'])} <span class='cd'>{r['code']}</span>{old}</td><td class='sc'>{e(r['sec'])}</td>"
-                     f"<td>{r['last'][2:].replace('-', '.')}</td><td>{r['n']:,}</td>{pct(r['m1'])}{pct(r['m3'])}{pct(r['y1'])}"
+                     f"<td>{r['last'][2:].replace('-', '.')}</td><td>{r['n']:,}</td>{num(r['d1'])}{pct(r['m1'])}{pct(r['y1'])}"
                      f"<td>{r['idx'][-1][1]:.0f}</td>{cov}</tr>")
     parts.append("</table>")
     # 업종별 개별 차트
@@ -318,7 +325,7 @@ def build_pdf(rows, miss, fail, stale, month):
         notes.append("이번에 받지 못함(일시 오류, 다음 달 다시 시도): " + ", ".join(fail))
     notes.append("출처: companydata.tsujigawa.com(일본연금기구 적용 사업소 검색 시스템 집계). 지수 기준월은 종목별로 자료가 시작되는 달에 따라 다를 수 있습니다. "
                  "'미갱신'은 최신 월 자료가 아직 올라오지 않은 종목입니다. "
-                 "'연결 대비'는 피보험자 수 ÷ 유가증권보고서 연결 직원 수이며, 낮을수록 자회사에 인력이 많아 이 지표가 회사 전체를 대표하지 못합니다. "
+                 "'연결 대비'는 이 피보험자 수가 회사 그룹 전체 직원(유가증권보고서 연결 직원 수)의 몇 %인지입니다. 낮을수록 자회사에 인력이 많아 이 지표가 회사 전체를 대표하지 못합니다. "
                  "'주의'는 연결 대비 30% 미만, 100명 미만, 전년 대비 ±80% 초과 종목입니다.")
     parts.append("<div class='note'>" + "<br>".join(e(n) for n in notes) + "</div>")
     css = font_css() + """
@@ -360,8 +367,9 @@ def send_pdf(pdf, cap, name):
         open(os.path.join(DIR, "headcount.pdf"), "wb").write(pdf)
         print("──── PDF 저장(DRY_RUN) ────\n" + cap)
         return True
-    tok = os.environ["TELEGRAM_BOT_TOKEN"]
-    chat = os.getenv("TELEGRAM_ADMIN_CHAT_ID") or os.environ["TELEGRAM_CHAT_ID"]   # 내 채팅(관리 채팅)으로. 없을 때만 채널
+    # 받는 곳: HEADCOUNT_CHAT_ID(예: '일본 섭스택 + 주주서한' 채널)가 있으면 그곳, 없으면 내 채팅(관리 채팅), 그것도 없으면 뉴스 채널
+    tok = os.getenv("HEADCOUNT_BOT_TOKEN") or os.environ["TELEGRAM_BOT_TOKEN"]   # 그 채널에 다른 봇으로 올릴 때만 HEADCOUNT_BOT_TOKEN
+    chat = os.getenv("HEADCOUNT_CHAT_ID") or os.getenv("TELEGRAM_ADMIN_CHAT_ID") or os.environ["TELEGRAM_CHAT_ID"]
     for _ in range(3):
         r = requests.post(f"https://api.telegram.org/bot{tok}/sendDocument",
                           data={"chat_id": chat, "caption": cap[:1000], "parse_mode": "HTML"},

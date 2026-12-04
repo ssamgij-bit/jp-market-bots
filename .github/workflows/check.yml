@@ -56,6 +56,7 @@ jobs:
           t news 240 python bot.py
           t community 240 python community.py
           t morning 300 env MORNING_NOW=1 python morning.py
+          t headcount 200 env HEADCOUNT_NOW=1 HEADCOUNT_CODES=3697,6200 python headcount.py
           wait
           fail=0
           for f in /tmp/log/*.txt; do

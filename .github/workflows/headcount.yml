@@ -40,6 +40,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
           WATCH_KEY: ${{ secrets.WATCH_KEY }}   # 관심 종목 = japan stock 봇 내 구독 + 도쿄 증시 보드 워치리스트
+          HEADCOUNT_CHAT_ID: ${{ secrets.HEADCOUNT_CHAT_ID || vars.HEADCOUNT_CHAT_ID }}   # 받는 채널을 따로 지정할 때(없으면 내 채팅)
+          HEADCOUNT_BOT_TOKEN: ${{ secrets.HEADCOUNT_BOT_TOKEN }}   # 그 채널에 올릴 봇이 뉴스 봇과 다를 때만
           HEADCOUNT_NOW: ${{ (github.event_name == 'workflow_dispatch' && inputs.now) && '1' || '0' }}
           HEADCOUNT_CODES: ${{ github.event.inputs.codes }}
         run: |

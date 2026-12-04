@@ -1,8 +1,5 @@
 {
 "seen": {
-"日元兑美元跌破160关口野村市场将开始更加担忧干预风险": 1796141490.7985692,
-"日本计划设定首个国防出口目标到2035年达到63亿美元": 1796141490.8032632,
-"米求人件数10月は214万件増の7739万件約2年半ぶり高水準": 1796141490.8083909,
 "nyダウ一進一退で始まる米長期金利の上昇が重荷": 1796142690.1070123,
 "円一時160円台に下落強い米景気指標で連続利上げ観測": 1796142690.1117008,
 "仏産業相日韓は欧州ではないev優遇の適用拡大案に反対": 1796142690.116564,
@@ -3025,12 +3022,6 @@
 "トランプ氏ｔｓｍｃ米拠点の起工式出席へ国内回帰アピール": 1796400098.8984745
 },
 "recent": [
-{
-"id": "n293295_16",
-"ko": "M&A 로열 상장, 하시바 사장 '동종 업계 이길 조직 만들 것'",
-"gist": "M&A 중개 기업 M&A 로열 어드바이저리가 도쿄증시 그로스 시장에 상장했다.",
-"ts": 1796293312.5646932
-},
 {
 "id": "n293296_18",
 "ko": "미 힐튼, 메구로 가조엔 도쿄 개업",
@@ -6310,62 +6301,21 @@
 "ts": 1796399529.816305,
 "mid": 5656,
 "sent": true
+},
+{
+"id": "n400685_2",
+"ko": "미국 증시 급락, AI 트레이드 반전으로 하이테크주 매도세…엔화는 160엔대 중반",
+"gist": "미국 증시가 AI 관련주 매도세로 급락한 가운데 달러 대비 엔화는 160엔대 중반을 기록했다.",
+"ts": 1796400697.877548,
+"mid": 5657,
+"sent": true
 }
 ],
 "digest": [],
-"pending": [
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "エヌビディア11％急落、ＳＥＣへの四半期報告提出延期見通し報道で",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlpuX0pmWlVlNXBpU1Q5OC10ODFEbzc0bG1tTndoYzljQUxlRzJ6NEhCWTBvS0haLWtOaHhtR3JjbEE5aTVKOUZOejRjYUs5T1VXUDRxNDA5b1pnSnNQMzdGZUZVMnhFeDNHTEZKM0Z1eHZFdG9hOVRubnJCZC1laU5kVllxWl9Qd2x0LWNiNUw?oc=5",
-"ts": 1796396079,
-"key": "エヌビディア11％急落ｓｅｃへの四半期報告提出延期見通し報道で",
-"id": "n400098_0",
-"first_try": 1796400134.9001138
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "最終判断はエヌビディア取締役会に、議会調査は判断の一助に＝ＮＥＣ委員長",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYW9XZ3FCVEljMm82VFNwZEZzZ1huZXZjblB5TVF0R0Yxcjc2WEVod0RTX21wblBValRDcWZBMUFHNERvRHpES1o5Tm1ySGZOcEtNdVpXaWZtMk9FVlpwOF9Jam45VWVBZk15bUhpOHlTZS1XVVdpOHJwbDB4ai02MFRTZkMyN0Jfd3FOM2dB?oc=5",
-"ts": 1796399146,
-"key": "最終判断はエヌビディア取締役会に議会調査は判断の一助にｎｅｃ委員長",
-"id": "n400098_1",
-"first_try": 1796400134.9001184
-},
-{
-"source": "bloomberg",
-"label": "블룸버그",
-"gn": true,
-"title": "米国株が急落、AIトレード反転でハイテク株に売り－円は160円台半ば",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQTNvdGNESkVIdDNGV253THd2UTg3Z3VBRzc2TWZra19STTJuRlNvLS1SaHlqektaXzVRM2xtMDhNd3YyTmYtamdMMXFOQmV5NXRjTlF5N3JvZ3A5RGE5ZEN0OTF4SHZKMWdsTGlRaE9wc2ctWm5HUEFOQlY4aUQySktPQVJJVjRqOGZncQ?oc=5",
-"ts": 1796399200,
-"key": "米国株が急落aiトレード反転でハイテク株に売り円は160円台半ば",
-"id": "n400098_2",
-"first_try": 1796400134.9001195
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "トランプ氏、ＴＳＭＣ米拠点の起工式出席へ 国内回帰アピール",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDNtdDlvZE9yVWFCTnlpaUU3eDN2UXZuMlJuU3dtRzg0WmdEdG9zUHR1QW9sX29NTTRPbUYxV2JXUHFUVFA5eVU1NmRpdTdNUWFSSmVRMmZSUmswSW5XYUVTZEltY2Q5UHRDUlRDeHhvQkJ0aHNvZmVmRERERlJSTFZ3Vjl2UkJZcHc?oc=5",
-"ts": 1796399592,
-"key": "トランプ氏ｔｓｍｃ米拠点の起工式出席へ国内回帰アピール",
-"id": "n400098_3",
-"first_try": 1796400134.90012
-}
-],
+"pending": [],
 "daily": {
 "date": "2026-12-05",
-"count": 3
+"count": 4
 },
 "last_digest": "2026-10-06 1545",
 "model": {
@@ -6432,7 +6382,7 @@
 },
 "version": 3,
 "health": {
-"llm": 1,
+"llm": 0,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -15703,6 +15653,20 @@
 "url": "https://finance.sina.com.cn/7x24/?id=5259913",
 "src": "신랑재경",
 "score": 5
+},
+{
+"ts": 1796400790.3121588,
+"ko": "미국 증시 급락, AI 트레이드 반전으로 하이테크주 매도세…엔화는 160엔대 중반",
+"gist": "미국 증시가 AI 관련주 매도세로 급락한 가운데 달러 대비 엔화는 160엔대 중반을 기록했다.",
+"b": [
+"1) AI 트레이드의 반전으로 하이테크 주식을 중심으로 매도세가 집중되며 미국 증시가 급락함.",
+"2) 엔/달러 환율은 160엔대 중반 수준을 기록함."
+],
+"ins": "(추정) AI 테마 투자심리 위축에 따른 글로벌 기술주 조정이 일본 반도체 및 IT 관련주에 단기 하방 압력으로 작용할 수 있으나, 160엔대의 엔저 지속이 수출 기업들의 실적 방어 요인으로 작용할지 여부도 함께 주시해야 함.",
+"cos": "",
+"url": "https://www.bloomberg.com/jp/news/articles/2026-12-04/TPIZDDT96OSJ00?srnd=jp-markets",
+"src": "블룸버그",
+"score": 4
 }
 ],
 "ideas_date": "2026-10-31",
@@ -15734,7 +15698,7 @@
 "nosum": 9
 },
 "20261205": {
-"sent": 3,
+"sent": 4,
 "tri_fail": 1
 }
 }

@@ -1,6 +1,5 @@
 {
 "seen": {
-"エヌビディア宇宙向けスパコン発表米議会がフアン氏追及の中": 1796140884.3359523,
 "日元兑美元跌破160关口野村市场将开始更加担忧干预风险": 1796141490.7985692,
 "日本计划设定首个国防出口目标到2035年达到63亿美元": 1796141490.8032632,
 "米求人件数10月は214万件増の7739万件約2年半ぶり高水準": 1796141490.8083909,
@@ -3019,7 +3018,11 @@
 "603628shstockprice&latestnews": 1796398885.328403,
 "ｅｃｂ利上げ必要となる可能性インフレなお高過ぎ独連銀総裁": 1796398885.3325934,
 "米雇用統計就業者数減少に転じる市場予想下回り円高ドル安に": 1796399488.4652033,
-"高市下周或就防卫费总额表明立场": 1796399488.4687736
+"高市下周或就防卫费总额表明立场": 1796399488.4687736,
+"エヌビディア11％急落ｓｅｃへの四半期報告提出延期見通し報道で": 1796400098.8836257,
+"最終判断はエヌビディア取締役会に議会調査は判断の一助にｎｅｃ委員長": 1796400098.888837,
+"米国株が急落aiトレード反転でハイテク株に売り円は160円台半ば": 1796400098.8938541,
+"トランプ氏ｔｓｍｃ米拠点の起工式出席へ国内回帰アピール": 1796400098.8984745
 },
 "recent": [
 {
@@ -6310,7 +6313,56 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "エヌビディア11％急落、ＳＥＣへの四半期報告提出延期見通し報道で",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlpuX0pmWlVlNXBpU1Q5OC10ODFEbzc0bG1tTndoYzljQUxlRzJ6NEhCWTBvS0haLWtOaHhtR3JjbEE5aTVKOUZOejRjYUs5T1VXUDRxNDA5b1pnSnNQMzdGZUZVMnhFeDNHTEZKM0Z1eHZFdG9hOVRubnJCZC1laU5kVllxWl9Qd2x0LWNiNUw?oc=5",
+"ts": 1796396079,
+"key": "エヌビディア11％急落ｓｅｃへの四半期報告提出延期見通し報道で",
+"id": "n400098_0",
+"first_try": 1796400134.9001138
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "最終判断はエヌビディア取締役会に、議会調査は判断の一助に＝ＮＥＣ委員長",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYW9XZ3FCVEljMm82VFNwZEZzZ1huZXZjblB5TVF0R0Yxcjc2WEVod0RTX21wblBValRDcWZBMUFHNERvRHpES1o5Tm1ySGZOcEtNdVpXaWZtMk9FVlpwOF9Jam45VWVBZk15bUhpOHlTZS1XVVdpOHJwbDB4ai02MFRTZkMyN0Jfd3FOM2dB?oc=5",
+"ts": 1796399146,
+"key": "最終判断はエヌビディア取締役会に議会調査は判断の一助にｎｅｃ委員長",
+"id": "n400098_1",
+"first_try": 1796400134.9001184
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "米国株が急落、AIトレード反転でハイテク株に売り－円は160円台半ば",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQTNvdGNESkVIdDNGV253THd2UTg3Z3VBRzc2TWZra19STTJuRlNvLS1SaHlqektaXzVRM2xtMDhNd3YyTmYtamdMMXFOQmV5NXRjTlF5N3JvZ3A5RGE5ZEN0OTF4SHZKMWdsTGlRaE9wc2ctWm5HUEFOQlY4aUQySktPQVJJVjRqOGZncQ?oc=5",
+"ts": 1796399200,
+"key": "米国株が急落aiトレード反転でハイテク株に売り円は160円台半ば",
+"id": "n400098_2",
+"first_try": 1796400134.9001195
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "トランプ氏、ＴＳＭＣ米拠点の起工式出席へ 国内回帰アピール",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDNtdDlvZE9yVWFCTnlpaUU3eDN2UXZuMlJuU3dtRzg0WmdEdG9zUHR1QW9sX29NTTRPbUYxV2JXUHFUVFA5eVU1NmRpdTdNUWFSSmVRMmZSUmswSW5XYUVTZEltY2Q5UHRDUlRDeHhvQkJ0aHNvZmVmRERERlJSTFZ3Vjl2UkJZcHc?oc=5",
+"ts": 1796399592,
+"key": "トランプ氏ｔｓｍｃ米拠点の起工式出席へ国内回帰アピール",
+"id": "n400098_3",
+"first_try": 1796400134.90012
+}
+],
 "daily": {
 "date": "2026-12-05",
 "count": 3
@@ -6380,7 +6432,7 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -15682,7 +15734,8 @@
 "nosum": 9
 },
 "20261205": {
-"sent": 3
+"sent": 3,
+"tri_fail": 1
 }
 }
 }

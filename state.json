@@ -1,12 +1,5 @@
 {
 "seen": {
-"日本味之素将于2月1日上调家庭冷冻食品价格6%至15%": 1796086904.5469458,
-"盐野义制药拟斥资8亿美元收购英国f2g公司": 1796086904.5512516,
-"akyivhospitaltriestokeepthelightsonasrussiastepsupstrikes": 1796086904.557724,
-"housingactivisthasnohopeafterrightwingvictoryinspain": 1796086904.5639095,
-"mexicos68magnitudequakerattlesgroceryshelvesinchiapas": 1796086904.570133,
-"中国台湾国民党代表団に統一訴え地方選大敗受け会談": 1796086904.5746987,
-"ビンファストメキシコ工場を37億ドルで買収中南米進出加速へ": 1796086904.5796227,
 "英首相ａｉが人間の制御上回る恐れと警告ｇ２０合意目指す": 1796087484.8647318,
 "ｍｌｂ広池がヤンキースとマイナー契約慶大の156キロ右腕": 1796087484.8703926,
 "ロシア5日から局地停戦提案ザポリージャ原発送電線修復で": 1796087484.87583,
@@ -2950,7 +2943,8 @@
 "日本经济产业大臣赤泽亮正rapidus正按计划推进实现量产目标": 1796345501.2559097,
 "フーシ派攻撃でシリア軍高官死亡サウジ海軍基地へ派遣中": 1796345501.2604861,
 "シティ3カ月後の金価格目標を3700ドルに引き下げ": 1796345501.2648346,
-"中国ミャンマー出身の米国籍学者を刑事勾留施設に移送": 1796345501.2692604
+"中国ミャンマー出身の米国籍学者を刑事勾留施設に移送": 1796345501.2692604,
+"日本经济产业大臣赤泽亮正日本芯片制造商rapidus正按计划实现量产目标": 1796346153.6116726
 },
 "recent": [
 {
@@ -6343,14 +6337,14 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },

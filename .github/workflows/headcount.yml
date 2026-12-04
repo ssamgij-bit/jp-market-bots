@@ -1,0 +1,60 @@
+name: headcount-index
+
+on:
+  schedule:
+    - cron: "0 9 2-9 * 1-5"   # 매월 2~9일 평일 18:00 KST에 확인 → 일본 기준 둘째 영업일이면 발송(놓쳤으면 그 뒤 며칠 안에 보충, 이미 보냈으면 그냥 끝남)
+  workflow_dispatch:
+    inputs:
+      now:
+        description: "지금 바로 만들어 보내기(날짜·중복 확인 없이, 이번 달 발송 기록은 남기지 않음)"
+        type: boolean
+        default: true
+      codes:
+        description: "시험용 종목코드(쉼표로 구분, 비우면 관심 종목 전체)"
+        required: false
+        default: ""
+
+concurrency:
+  group: headcount-index
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt weasyprint matplotlib koreanize-matplotlib openpyxl jpholiday
+      - name: PDF 도구 확인(pango)
+        run: python -c "import weasyprint" || (sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0)
+      - name: Headcount index
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          WATCH_KEY: ${{ secrets.WATCH_KEY }}   # 관심 종목 = japan stock 봇 내 구독 + 도쿄 증시 보드 워치리스트
+          HEADCOUNT_NOW: ${{ (github.event_name == 'workflow_dispatch' && inputs.now) && '1' || '0' }}
+          HEADCOUNT_CODES: ${{ github.event.inputs.codes }}
+        run: |
+          git config user.name "headcount-bot"
+          git config user.email "actions@users.noreply.github.com"
+          bash state.sh pull
+          rc=0; timeout 35m python headcount.py || rc=$?
+          [ -f headcount_state.json ] && STATE_MSG="headcount state" bash state.sh push headcount_state.json
+          exit $rc
+      - name: Notify crash
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${CHAT}" \
+            --data-urlencode "text=[봇 경고] 직원 수 지수(월간) 실행이 실패했습니다. 로그: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null

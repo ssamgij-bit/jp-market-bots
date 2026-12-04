@@ -103,3 +103,13 @@
 # 서울 아침 날씨 (weather.py)
 
 매일 07:30(KST) 같은 채널로 서울 오늘 날씨를 보냅니다(GitHub 예약 실행 지연에 대비해 06:40~07:25에 여러 번 시작해 두고 07:30까지 기다렸다 한 번만 발송, 11시 이후로 늦어지면 그날은 건너뜀). 하늘 상태, 최저·최고(체감) 기온과 어제 대비, 출근길(08시)·퇴근길(18~19시) 기온과 비, 비·눈 확률과 예상 시간대, 바람, 자외선, 미세먼지, 옷차림·우산 한 줄을 붙입니다. 데이터는 Open-Meteo(서울시청 기준)이고 Gemini를 쓰지 않습니다. 테스트는 Actions → seoul-weather → Run workflow입니다.
+
+# 관심 종목 직원 수 지수 (headcount.py)
+
+매월 둘째 영업일(일본 기준) 18:00 KST에 관심 종목의 후생연금 피보험자 수(상장 법인 단체 기준 직원 수 근사)를 지수화한 차트 PDF를 내 텔레그램(관리 채팅)으로 보냄.
+
+- 자료: `companydata.tsujigawa.com/financial/{코드}/` 의 월별 被保険者数(일본연금기구 적용 사업소 검색 시스템 집계, 최근 30개월). 받은 값은 `headcount_state.json`(state 브랜치)에 쌓임
+- 관심 종목: japan stock 봇 내 구독 + 도쿄 증시 보드 워치리스트(`morning.watch_codes()`와 같음)
+- 지수: 최신 월의 24개월 전 = 100. 연결 직원의 30% 미만만 잡히는 종목(지주회사 등)·100명 미만·전년 대비 ±80% 초과는 '주의'로 표시하고 비교 차트에서 뺌
+- 실행: `.github/workflows/headcount.yml` — 매월 2~9일 평일에 확인해 둘째 영업일이면 발송, 놓치면 6일 안에 보충. 직접 실행(Run workflow)하면 날짜와 무관하게 바로 발송
+- 시험: `DRY_RUN=1 HEADCOUNT_NOW=1 HEADCOUNT_CODES="3697,6200" python headcount.py` → `headcount.pdf`

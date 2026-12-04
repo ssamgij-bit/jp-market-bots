@@ -4,7 +4,7 @@
 #   bash state.sh push 파일...     → 그 파일들을 state 브랜치에 저장(다른 봇과 겹치면 재시도)
 # state 브랜치에 파일이 있으면 그것을, 없을 때만 main 사본을 씀
 set -u
-FILES="state.json highs_state.json community_state.json morning_state.json weather_state.json"
+FILES="state.json highs_state.json community_state.json morning_state.json weather_state.json headcount_state.json"
 BR=state
 
 pull() {

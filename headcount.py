@@ -278,7 +278,7 @@ def pct(v, d=1):
 def num(v):
     if v is None:
         return "<td class='na'>–</td>"
-    return f"<td class='{'up' if v > 0 else 'dn' if v < 0 else ''}'>{v:+,}</td>"
+    return f"<td class='{'up' if v > 0 else 'dn' if v < 0 else ''}'>{v:+,}</td>" if v else "<td>0</td>"
 
 
 def build_pdf(rows, miss, fail, stale, month):
@@ -341,7 +341,7 @@ table.sum{width:100%;border-collapse:collapse;font-size:9.4pt}
 table.sum th{background:#f1f3f6;text-align:right;padding:4pt 5pt;border-bottom:1pt solid #999}
 table.sum th:nth-child(1),table.sum th:nth-child(2){text-align:left}
 table.sum td{text-align:right;padding:3.4pt 5pt;border-bottom:.4pt solid #ddd}
-table.sum td.nm,table.sum td.sc{text-align:left}td.sc{color:#666;font-size:8.6pt}
+table.sum td.nm,table.sum td.sc{text-align:left}td.sc{color:#666;font-size:8.6pt;white-space:nowrap}
 .cd{color:#888;font-size:8.4pt}.old{color:#b36b00;font-size:8pt}
 td.up{color:#cf2f3f}td.dn{color:#2360c4}td.na{color:#aaa}
 tr{page-break-inside:avoid}

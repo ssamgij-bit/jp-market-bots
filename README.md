@@ -110,6 +110,6 @@
 
 - 자료: `companydata.tsujigawa.com/financial/{코드}/` 의 월별 被保険者数(일본연금기구 적용 사업소 검색 시스템 집계, 최근 30개월). 받은 값은 `headcount_state.json`(state 브랜치)에 쌓임
 - 관심 종목: japan stock 봇 내 구독 + 도쿄 증시 보드 워치리스트(`morning.watch_codes()`와 같음)
-- 지수: 최신 월의 24개월 전 = 100. 연결 직원의 30% 미만만 잡히는 종목(지주회사 등)·100명 미만·전년 대비 ±80% 초과는 '주의'로 표시하고 비교 차트에서 뺌
+- 지수: 최신 월의 12개월 전 = 100(최근 12개월만 표시). 연결 직원의 30% 미만만 잡히는 종목(지주회사 등)·100명 미만·전년 대비 ±80% 초과는 '주의'로 표시하고 비교 차트에서 뺌
 - 실행: `.github/workflows/headcount.yml` — 매월 2~9일 평일에 확인해 둘째 영업일이면 발송, 놓치면 6일 안에 보충. 직접 실행(Run workflow)하면 날짜와 무관하게 바로 발송
 - 시험: `DRY_RUN=1 HEADCOUNT_NOW=1 HEADCOUNT_CODES="3697,6200" python headcount.py` → `headcount.pdf`

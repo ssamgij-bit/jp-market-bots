@@ -31,7 +31,7 @@ DRY_RUN = os.getenv("DRY_RUN") == "1"
 FORCE = os.getenv("HEADCOUNT_NOW") == "1"
 SRC = "https://companydata.tsujigawa.com/financial/{}/"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"}
-WINDOW = 24      # 지수 기준 = 최신 월의 24개월 전(자료가 짧으면 가장 오래된 달)
+WINDOW = 12      # 지수 기준 = 최신 월의 12개월 전(자료가 짧으면 가장 오래된 달). 2026-12-04: 24개월 → 12개월
 CATCHUP_DAYS = 6  # 둘째 영업일을 놓쳤으면 그 뒤 며칠 안에 보충 발송
 
 
@@ -185,8 +185,8 @@ def _uri(fig, plt):
 
 
 def _xt(ax, yms):
-    """x축: 1월과 7월만 표시"""
-    pos = [i for i, k in enumerate(yms) if k[5:] in ("01", "07")]
+    """x축: 분기 첫 달(1·4·7·10월)만 표시"""
+    pos = [i for i, k in enumerate(yms) if k[5:] in ("01", "04", "07", "10")]
     ax.set_xticks(pos)
     ax.set_xticklabels([yms[i][2:].replace("-", ".") for i in pos])
 
@@ -289,7 +289,7 @@ def build_pdf(rows, miss, fail, stale, month):
     k = min(8, len(clean) // 2) if len(clean) >= 12 else len(clean)
     top, bot = clean[:k], clean[len(clean) - k:][::-1]
     parts = [f"<h1>관심 종목 직원 수 지수 <span>{month[:4]}년 {int(month[5:])}월</span></h1>",
-             "<p class='lead'>후생연금 피보험자 수(상장 법인 단체 기준)를 최근 24개월 전 = 100으로 지수화했습니다. "
+             "<p class='lead'>후생연금 피보험자 수(상장 법인 단체 기준)를 12개월 전 = 100으로 지수화했습니다. "
              "연결 직원 수가 아니며 자회사 인원은 빠집니다. 지주회사·사업 자회사 체제인 종목은 실제 인력 흐름과 다를 수 있습니다.</p>"]
     if len(clean) >= 12:
         parts.append(f"<img class='wide' src='{chart_multi(top, '전년 대비 증가율 상위 (주의 종목 제외)')}'>")
@@ -338,7 +338,7 @@ h2.brk{page-break-before:always;margin-top:0}
 img.wide{width:100%;margin:2pt 0 6pt}
 .grid img{width:49.4%;margin:0 0 4pt;page-break-inside:avoid}
 table.sum{width:100%;border-collapse:collapse;font-size:9.4pt}
-table.sum th{background:#f1f3f6;text-align:right;padding:4pt 5pt;border-bottom:1pt solid #999}
+table.sum th{background:#f1f3f6;text-align:right;padding:4pt 4pt;border-bottom:1pt solid #999;white-space:nowrap;font-size:8.8pt}
 table.sum th:nth-child(1),table.sum th:nth-child(2){text-align:left}
 table.sum td{text-align:right;padding:3.4pt 5pt;border-bottom:.4pt solid #ddd}
 table.sum td.nm,table.sum td.sc{text-align:left}td.sc{color:#666;font-size:8.6pt;white-space:nowrap}

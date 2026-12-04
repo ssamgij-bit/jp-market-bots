@@ -3014,7 +3014,10 @@
 "ビットコインが5万ドルを割り込む2024年8月以来の安値": 1796408494.3071554,
 "欧州国債概況4日独10年債利回り低下米金利低下が波及": 1796409087.0023699,
 "402340fksstockprice&latestnews": 1796409087.0031936,
-"ｆａｏ世界食料価格2カ月連続下落前年水準は依然上回る": 1796409087.008092
+"ｆａｏ世界食料価格2カ月連続下落前年水準は依然上回る": 1796409087.008092,
+"8152jsfxstockprice&latestnews": 1796410291.7748938,
+"congd": 1796410291.7777784,
+"rpololm3stockprice&latestnews": 1796410291.7785635
 },
 "recent": [
 {
@@ -6383,8 +6386,8 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

@@ -1,12 +1,5 @@
 {
 "seen": {
-"武藤大使がロシア高官と会談懸案解決へ意思疎通継続で一致": 1796244686.8254492,
-"nxplo": 1796244686.8297968,
-"アイゼンコット氏ネタニヤフ連立与党の一部取り込みへ協議": 1796245282.233228,
-"日元一度跌穿161": 1796245282.237083,
-"美元指数2日上涨": 1796245282.2408237,
-"キム総書記習主席の厚遇受け結束確認天津視察し帰国の途か": 1796245282.2461576,
-"wbdoqstockprice&latestnews": 1796245282.2467716,
 "043260blkqstockprice&latestnews": 1796245885.4849513,
 "ｇｍのバーラｃｅｏ引退観測を否定今ではない報道": 1796245885.4913223,
 "ja共済連外債から日本国債に回帰収益面有利で新規資金振り向けも": 1796245885.4983826,
@@ -2430,7 +2423,8 @@
 "discstockprice&latestnews": 1796503278.9954538,
 "688122ssstockprice&latestnews": 1796503881.9349446,
 "c1dw34sa": 1796503881.9393382,
-"vrtstockprice&latestnews": 1796503881.939369
+"vrtstockprice&latestnews": 1796503881.939369,
+"035890takqstockprice&latestnews": 1796504484.557421
 },
 "recent": [
 {
@@ -5755,7 +5749,7 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

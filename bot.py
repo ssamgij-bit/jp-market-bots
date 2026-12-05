@@ -844,30 +844,35 @@ def gemini_obj(state, prompt, schema, prefs):
 
 def fmt_ideas(out, title, links):
     """주간 아이디어 JSON → 텔레그램 HTML. links: {번호: (url, 라벨)}"""
-    e = lambda s: html.escape(str(s or ""), quote=False)
+    # 2026-12-05 가독성 개편: 아이디어마다 구분선·번호, 논리/촉매/리스크를 구획 아이콘으로 나누고 리스크는 인용 상자
+    e = lambda s: html.escape(str(s or ""), quote=False).replace("\n", " ").strip()
     def refs(rs):
         rs = [int(r) for r in (rs or []) if str(r).isdigit() and int(r) in links]
         return " ".join(f'<a href="{e(links[r][0])}">[{r}]</a>' for r in rs)
     lines = [title, "", e(out.get("overview"))]
-    for x in out.get("ideas") or []:
-        lines += ["", f"▸ <b>{e(x.get('title'))}</b> — {e(x.get('target'))}",
-                  f"• 논리: {e(x.get('logic'))}", f"• 촉매·확인: {e(x.get('catalyst'))}",
-                  f"• 리스크·반론: {e(x.get('risk'))}", f"• 출처: {refs(x.get('refs'))}"]
+    for i, x in enumerate(out.get("ideas") or [], 1):
+        lines += ["", "━━━━━━━━━━", f"<b>{i}. {e(x.get('title'))}</b>", f"<i>{e(x.get('target'))}</i>",
+                  "", "📝 <b>논리</b>", e(x.get("logic")),
+                  "", "🚀 <b>촉매·확인</b>", e(x.get("catalyst")),
+                  "", "⚠️ <b>리스크·반론</b>", f"<blockquote>{e(x.get('risk'))}</blockquote>"]
+        if refs(x.get("refs")):
+            lines.append("🔗 출처 " + refs(x.get("refs")))
     if out.get("others"):
-        lines += ["", "<b>그 밖에 눈여겨볼 언급</b>"]
+        lines += ["", "━━━━━━━━━━", "👀 <b>그 밖에 눈여겨볼 언급</b>"]
         for x in out["others"]:
-            lines.append(f"• {e(x.get('target'))} — {e(x.get('line'))} {refs(x.get('refs'))}")
+            lines += ["", f"• <b>{e(x.get('target'))}</b> — {e(x.get('line'))} {refs(x.get('refs'))}".rstrip()]
     lines += ["", "<i>AI(Gemini)가 지난 7일 게시물에서 고른 것 · 투자 판단 전 원문 확인 권장</i>"]
     return "\n".join(lines)
 
 
 def maybe_ideas(state, now):
     today = now.strftime("%Y-%m-%d")
-    if now.weekday() != 5 or now.hour < 11 or state.get("ideas_date") == today:   # 토 11시(2026-12-05: 주간 정리들을 11시부터 1시간 간격으로 분산)
+    # 토 11시(2026-12-05: 주간 정리들을 11시부터 1시간 간격으로 분산). ideas_v: 형식 개편 뒤 그날 한 번 다시 보내기 위한 표시
+    if now.weekday() != 5 or now.hour < 11 or (state.get("ideas_date") == today and state.get("ideas_v") == 2):
         return
     xs = [w for w in state.get("week", []) if time.time() - w["ts"] < 7 * 86400]
     if not xs:
-        state["ideas_date"] = today
+        state["ideas_date"], state["ideas_v"] = today, 2
         return
     lines, links = [], {}
     for i, w in enumerate(xs[-400:], 1):
@@ -891,7 +896,7 @@ def maybe_ideas(state, now):
         cur += line + "\n"
     chunks.append(cur)
     if all(tg_send(c) for c in chunks):
-        state["ideas_date"] = today
+        state["ideas_date"], state["ideas_v"] = today, 2
         save_state(state)
 
 

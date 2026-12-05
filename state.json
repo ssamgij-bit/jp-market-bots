@@ -1,9 +1,5 @@
 {
 "seen": {
-"トクリュウ対策法が成立通信内容の遠隔把握が可能に": 1796187690.0614476,
-"日本11月家庭消费者信心指数345预期347前值35": 1796187690.0667436,
-"米議員エヌビディアｃｅｏの答弁批判安保理解に深刻な懸念": 1796187690.072178,
-"米司法省がエヌビディアに召喚状半導体密輸疑惑捜査で協力要請": 1796187690.0777192,
 "連合来年春闘の方針決定6％中心に5％以上賃上げ要求": 1796188296.1903112,
 "东风日产回应启辰销售公司将注销优化组织架构": 1796188296.1964786,
 "ルフィ強盗事件死刑求刑詐欺グループトップに": 1796188296.1993172,
@@ -6145,7 +6141,7 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
@@ -15552,7 +15548,7 @@
 "score": 4
 }
 ],
-"ideas_date": "2026-10-31",
+"ideas_date": "2026-12-05",
 "cnt": {
 "20261101": {
 "sent": 3

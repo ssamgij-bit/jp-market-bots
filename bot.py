@@ -439,6 +439,25 @@ def parse_json(txt):
     return data
 
 
+_REPEAT = re.compile(r"(.{1,16}?)\1{3,}", re.S)
+
+
+def tidy(v, limit=0):
+    """모델이 같은 글자를 끝없이 되풀이하는 오류 출력 방어(2026-12-05): 문자열에서 20자 이상 이어지는 되풀이는 시작점에서 자름.
+    목록·객체는 안쪽 문자열까지 모두 처리. limit을 주면 그 길이로 줄임"""
+    if isinstance(v, str):
+        s = v.strip()
+        m = _REPEAT.search(s)
+        if m and len(m.group(0)) >= 20:   # 짧은 되풀이(ㅋㅋㅋㅋ 같은 정상 표현)는 그대로 둠
+            s = s[:m.start()].rstrip(" ,.·:;-—“\"'(")
+        return s[:limit].rstrip() + "…" if limit and len(s) > limit else s
+    if isinstance(v, list):
+        return [tidy(x, limit) for x in v]
+    if isinstance(v, dict):
+        return {k: tidy(x, limit) for k, x in v.items()}
+    return v
+
+
 BUSY = set()  # 이번 실행에서 혼잡(503·429)이었던 모델: 같은 실행의 다음 호출에서는 뒤로 미룬다
 
 
@@ -460,8 +479,10 @@ def _call(key, m, body):
         return r.status_code, None, f"HTTP {r.status_code} {r.text[:120]}"
     cand = (r.json().get("candidates") or [{}])[0]
     txt = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []) if not p.get("thought"))
+    if cand.get("finishReason") == "MAX_TOKENS":   # 출력이 한도에서 잘림(되풀이 오류 등) → 실패로 보고 재시도·다음 모델(2026-12-05)
+        return 200, None, f"응답이 출력 한도에서 잘림 (길이={len(txt)})"
     try:
-        return 200, parse_json(txt), None
+        return 200, tidy(parse_json(txt)), None
     except Exception as ex:
         return 200, None, f"응답 파싱 실패 ({ex}; finish={cand.get('finishReason')}, 길이={len(txt)})"
 

@@ -465,11 +465,67 @@ WRITE_SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "required": ["id", "ko_title", "body_points", "comment_points"]}}
 
 
+KANA_RE = re.compile(r"[\u3040-\u30ff]")   # 히라가나·가타카나(번역되지 않은 일본어 판별)
+
+
+def ask_rows(state, make_prompt, items, prefix, schema, prefs, tag, need, limits=None, no_kana=()):
+    """items(항목별 JSON 문자열, 순서대로 id=prefix+번호)를 모델에 물어 id별 결과를 돌려줌(2026-12-05).
+    - need: 꼭 있어야 하는 칸. 비어 있으면 못 받은 것으로 봄
+    - limits: 칸별 최대 길이, no_kana: 일본어(가나)가 남아 있으면 비우는 칸
+    - 일부 항목이 빠지면 빠진 항목만 한 번 더 물음. 반환: (id별 결과, 끝내 못 받은 번호 목록)"""
+    ids = [f"{prefix}{i}" for i in range(len(items))]
+
+    def clean(res, want):
+        got = {}
+        for r in res or []:
+            if not isinstance(r, dict) or r.get("id") not in want or r["id"] in got:
+                continue
+            for k, n in (limits or {}).items():
+                r[k] = bot.tidy(str(r.get(k) or ""), n)
+            for k in no_kana:
+                if KANA_RE.search(str(r.get(k) or "")):
+                    r[k] = ""
+            if all(r.get(k) for k in need):
+                got[r["id"]] = r
+        return got
+
+    by = clean(bot.gemini(state, make_prompt(items), schema, prefs, tag), set(ids))
+    miss = [i for i, d in enumerate(ids) if d not in by]
+    if miss:
+        print(f"[warn] [{tag}] 응답에서 {len(miss)}/{len(ids)}건 누락 → 누락분만 다시 요청", file=sys.stderr)
+        try:
+            by.update(clean(bot.gemini(state, make_prompt([items[i] for i in miss]), schema, prefs, tag + " 재요청"),
+                            {ids[i] for i in miss}))
+        except Exception as ex:
+            print(f"[warn] [{tag}] 재요청 실패: {ex}", file=sys.stderr)
+    return by, [i for i, d in enumerate(ids) if d not in by]
+
+
+def free_ko(texts):
+    """AI가 끝내 번역하지 못한 제목을 무료 번역기로 옮김(마지막 수단, 2026-12-05). 실패한 것은 결과에서 빠짐 → {원문: 한국어}"""
+    out = {}
+    for t in dict.fromkeys(x for x in texts if x):
+        try:
+            r = requests.get("https://translate.googleapis.com/translate_a/single",
+                             params={"client": "gtx", "sl": "ja", "tl": "ko", "dt": "t", "q": t[:400]},
+                             headers=UA, timeout=15)
+            ko = "".join(x[0] for x in r.json()[0] if x and x[0]).strip()
+            if ko and not KANA_RE.search(ko):
+                out[t] = ko
+        except Exception as ex:
+            print(f"[warn] 무료 번역 실패: {ex}", file=sys.stderr)
+            break
+        time.sleep(0.4)
+    return out
+
+
 def triage(state, pairs):
-    lines = "\n".join(json.dumps({"id": f"c{i}", "src": SRC[c["src"]]["name"], "title": c["title"]},
-                                 ensure_ascii=False) for i, (_, c) in enumerate(pairs))
-    res = bot.gemini(state, TRIAGE_PROMPT.format(items=lines), TRIAGE_SCHEMA, bot.TRIAGE_MODELS, "커뮤니티 선별")
-    by = {r["id"]: r for r in res if isinstance(r, dict) and "id" in r}
+    items = [json.dumps({"id": f"c{i}", "src": SRC[c["src"]]["name"], "title": c["title"]}, ensure_ascii=False)
+             for i, (_, c) in enumerate(pairs)]
+    by, miss = ask_rows(state, lambda part: TRIAGE_PROMPT.format(items="\n".join(part)), items, "c", TRIAGE_SCHEMA,
+                        bot.TRIAGE_MODELS, "커뮤니티 선별", need=("ko_title",), limits={"ko_title": 90}, no_kana=("ko_title",))
+    if len(miss) == len(items):
+        raise RuntimeError("모든 글의 선별 결과를 받지 못함")
     for i, (_, c) in enumerate(pairs):
         r = by.get(f"c{i}")
         c["score"] = int(r.get("score") or 1) if r else 1
@@ -484,11 +540,22 @@ def write_up(state, pairs):
                                  "body": body or "(본문 수집 실패: 제목만으로 요약)", "comments": comments},
                                 ensure_ascii=False))
     news = recent_news()
-    res = bot.gemini(state, WRITE_PROMPT.format(
-        items="\n".join(items), news="\n".join(f"{k}: {v}" for k, v in news.items()) or "(없음)"),
-        WRITE_SCHEMA, bot.WRITE_MODELS + bot.TRIAGE_MODELS, "커뮤니티 요약")
-    by = {r["id"]: r for r in res if isinstance(r, dict) and "id" in r}
+    news_txt = "\n".join(f"{k}: {v}" for k, v in news.items()) or "(없음)"
+    by, miss = ask_rows(state, lambda part: WRITE_PROMPT.format(items="\n".join(part), news=news_txt), items, "w", WRITE_SCHEMA,
+                        bot.WRITE_MODELS + bot.TRIAGE_MODELS, "커뮤니티 요약", need=("ko_title",),
+                        limits={"ko_title": 90}, no_kana=("ko_title",))
+    if len(miss) == len(items):
+        raise RuntimeError("모든 글의 요약을 받지 못함")
     out = [by.get(f"w{i}") or {} for i in range(len(pairs))]
+    for w in out:  # 일본어가 남은 요약 줄은 뺌
+        for k in ("body_points", "comment_points"):
+            w[k] = [bot.tidy(str(x), 160) for x in (w.get(k) or []) if str(x).strip() and not KANA_RE.search(str(x))]
+    if miss:  # 끝내 요약을 못 받은 글: 제목만이라도 한국어로(선별 때 받은 제목 → 무료 번역)
+        need_tr = [pairs[i][1]["title"] for i in miss if not pairs[i][1].get("ko")]
+        tr = free_ko(need_tr)
+        for i in miss:
+            c = pairs[i][1]
+            c["ko"] = c.get("ko") or tr.get(c["title"], "")
     for w in out:  # 연계 뉴스 id → 뉴스 제목
         w["news_title"] = news.get((w.get("related_news") or "").strip(), "")
     return out
@@ -553,6 +620,8 @@ def fmt_item(c, w, idx=None):
     title = w.get("ko_title") or c.get("ko") or c["title"]
     num = f"{idx}. " if idx else ""
     lines = [f"<b>{num}{esc(title)}</b> ({s['unit']} {metric(c):,})"]
+    if not w.get("ko_title"):
+        lines.append("(요약 생성 실패: 제목만 표시)" if title != c["title"] else "(요약·번역 실패: 원제 표시)")
     if w.get("body_points"):
         lines.append("\n<b>[내용]</b>")
         lines += [f"• {esc(b.lstrip('•· ').strip())}" for b in w["body_points"][:2]]
@@ -965,6 +1034,9 @@ X_SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "required": ["id", "ko", "category", "reason"]}}
 
 
+X_LIMITS = {"ko": 40, "reason": 120, "evidence": 60}   # 칸별 최대 길이(깨진 응답이 그대로 나가지 않게)
+
+
 def streak(hist, kw, now):
     """주간 기록(hist: [{ts, kw}])에서 kw가 어제부터 며칠 연속 순위에 있었는지 → 오늘 포함 일수(1이면 새 화제)"""
     if not kw: return 1
@@ -1010,11 +1082,16 @@ def x_trend_one(state, now_dt, force, cfg):
         items.append(json.dumps({"id": f"x{i}", "keyword": kw, "news": news_context(kw, cfg["news"])},
                                 ensure_ascii=False))
         time.sleep(1)
+    miss, alt = [], {}
     try:
-        res = bot.gemini(state, X_PROMPT.format(country=cfg["name"], naming=X_NAMING[cfg["name"]],
-                                                items="\n".join(items)), X_SCHEMA,
-                         bot.WRITE_MODELS + bot.TRIAGE_MODELS, f"X 트렌드 {cfg['name']}")
-        by = {r["id"]: r for r in res if isinstance(r, dict) and "id" in r}
+        by, miss = ask_rows(state, lambda part: X_PROMPT.format(country=cfg["name"], naming=X_NAMING[cfg["name"]],
+                                                                items="\n".join(part)),
+                            items, "x", X_SCHEMA, bot.WRITE_MODELS + bot.TRIAGE_MODELS, f"X 트렌드 {cfg['name']}",
+                            need=("ko", "reason"), limits=X_LIMITS, no_kana=("evidence",))
+        if len(miss) == len(items):
+            raise RuntimeError("모든 항목의 설명을 받지 못함")
+        if miss and cfg["name"] == "일본":
+            alt = free_ko([top[i][0] for i in miss])
         ok = True
     except Exception as ex:
         print(f"[warn] X 트렌드 {cfg['name']} 정리 실패: {ex}", file=sys.stderr)
@@ -1030,13 +1107,15 @@ def x_trend_one(state, now_dt, force, cfg):
                  "(trends24 접속 실패로 getdaytrends 현재 순위 기준)"]
     if not ok:
         lines.append("(이유 정리 실패: 키워드와 링크만 보냅니다)")
+    elif miss:
+        lines.append(f"(일부 {len(miss)}건은 이유 정리 실패: 키워드와 링크만 표시)")
     for i, (kw, sc, hrs, best) in enumerate(top, 1):
         r = by.get(f"x{i - 1}", {})
         url = "https://x.com/search?q=" + urllib.parse.quote(kw)
         cat = f"[{esc(r['category'])}] " if r.get("category") else ""
         rank = f"최고 {best}위 · 24시간 중 {hrs}시간 순위권" if hrs is not None else f"현재 {best}위"
         rank += streak_txt(streak(state["xweek"], kw, now)) if cfg["week"] else ""
-        lines.append(f"\n<b>{i}. {cat}{esc(r.get('ko') or kw)}</b> ({rank})")
+        lines.append(f"\n<b>{i}. {cat}{esc(r.get('ko') or alt.get(kw) or kw)}</b> ({rank})")
         if r.get("reason"):
             lines.append(f"• {esc(r['reason'])}")
         if str(r.get("evidence") or "").strip():
@@ -1119,10 +1198,15 @@ def note_trend_pass(state, now_dt, force):
         return None
     items = [json.dumps({"id": f"n{i}", "topic": name, "posts": [t for t, _ in posts[:5]]}, ensure_ascii=False)
              for i, (name, _, posts) in enumerate(top)]
+    miss, alt = [], {}
     try:
-        res = bot.gemini(state, NOTE_PROMPT.format(items="\n".join(items)), X_SCHEMA,
-                         bot.WRITE_MODELS + bot.TRIAGE_MODELS, "note 급상승 주제")
-        by = {r["id"]: r for r in res if isinstance(r, dict) and "id" in r}
+        by, miss = ask_rows(state, lambda part: NOTE_PROMPT.format(items="\n".join(part)), items, "n", X_SCHEMA,
+                            bot.WRITE_MODELS + bot.TRIAGE_MODELS, "note 급상승 주제",
+                            need=("ko", "reason"), limits=X_LIMITS, no_kana=("ko", "evidence"))
+        if len(miss) == len(items):
+            raise RuntimeError("모든 주제의 설명을 받지 못함")
+        if miss:
+            alt = free_ko([top[i][0] for i in miss])
         ok = True
     except Exception as ex:
         print(f"[warn] note 급상승 주제 정리 실패: {ex}", file=sys.stderr)
@@ -1134,11 +1218,13 @@ def note_trend_pass(state, now_dt, force):
     lines = [f"<b>&gt;&gt;[note 트렌드] 급상승 주제 상위 {len(top)}</b> {slot_dt.strftime('%m-%d %H:%M')}"]
     if not ok:
         lines.append("(이유 정리 실패: 주제와 링크만 보냅니다)")
+    elif miss:
+        lines.append(f"(일부 {len(miss)}건은 이유 정리 실패: 주제와 링크만 표시)")
     for i, (name, url, posts) in enumerate(top, 1):
         r = by.get(f"n{i - 1}", {})
         cat = f"[{esc(r['category'])}] " if r.get("category") else ""
         likes = sum(n for _, n in posts)
-        lines.append(f"\n<b>{i}. {cat}{esc(r.get('ko') or name)}</b> (관련 글 {len(posts)}건 · 좋아요 {likes:,}{streak_txt(streak(state['nweek'], name, now))})")
+        lines.append(f"\n<b>{i}. {cat}{esc(r.get('ko') or alt.get(name) or name)}</b> (관련 글 {len(posts)}건 · 좋아요 {likes:,}{streak_txt(streak(state['nweek'], name, now))})")
         if r.get("reason"):
             lines.append(f"• {esc(r['reason'])}")
         if str(r.get("evidence") or "").strip():

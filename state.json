@@ -1,17 +1,5 @@
 {
 "seen": {
-"nyダウ7日続伸で始まる一時400ドル超高ディフェンシブ株に買い": 1796225493.8304973,
-"物流拠点でのトラック積み込み人型ロボット活用の実証実験": 1796225493.8351743,
-"沙特主导的多国联军称数小时内拦截并摧毁多架无人机": 1796226086.8581557,
-"bcestockprice&latestnews": 1796226086.8582673,
-"smbc日興吉岡秀二社長日本株事業で｢野村超え｣目指すージェフリーズと合弁で海外案件獲得へ": 1796226086.8649426,
-"ゴールドマン27年はリスク投資のハードル上昇と予想ai投資は選別": 1796226086.8708994,
-"円が下げ縮小一時160円80銭台日米財務相が3日電話会談と報道": 1796226086.876592,
-"インタビュー米ジェフリーズとの合弁収益規模1000億円目指すｓｍｂｃ日興社長": 1796226086.8827028,
-"frbは利上げためらうなインフレ抑制が最優先株安は見送りの理由にならず": 1796226086.8886213,
-"米対イラン経済的追放作戦は奏功追加措置も財務省": 1796226086.893611,
-"フォードｓｕｖ70万台リコール一酸化炭素漏れで死者2人か": 1796226086.8990772,
-"トランプ氏エネインフラ許認可改革法案に3日署名当局者": 1796226086.904342,
 "日元跌破160大关交易员料日本或待美联储决策后再干预": 1796226692.145468,
 "米ａｄｐ民間雇用11月は76万人増伸びは予想下回る": 1796226692.14994,
 "長期金利上昇は世界的要因インフレ期待の不安定化示さずｅｃｂレーン専務理事": 1796226692.1552715,
@@ -2492,7 +2480,8 @@
 "mielypk": 1796483483.9040918,
 "中国海警局の船2隻尖閣諸島沖で日本の領海に侵入": 1796484091.6725218,
 "6838hkstockprice&latestnews": 1796484091.6726608,
-"jp3431900004trestockprice&latestnews": 1796484091.6728034
+"jp3431900004trestockprice&latestnews": 1796484091.6728034,
+"英mi6長官､aiの前例のない危険に警鐘中国との緊急連絡網を提唱": 1796485290.7689006
 },
 "recent": [
 {
@@ -5799,7 +5788,7 @@
 "deep-research-max-preview-04-2026",
 "deep-research-preview-04-2026"
 ],
-"checked": 1796398886.7905383,
+"checked": 1796485290.8849404,
 "dead": {
 "gemini-2.5-flash": 1795940770.8070273,
 "gemini-2.5-flash-lite": 1796051501.4208531
@@ -5822,12 +5811,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

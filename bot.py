@@ -596,8 +596,93 @@ def write_up(state, items):
 
 
 # ───────────────────────── 텔레그램 ─────────────────────────
+# ───────────────────────── 보기 좋게 다듬기(발송 직전) ─────────────────────────
+# 2026-12-05 사용자 요청(아이콘 + 인용 상자): 메시지 원문 형식은 그대로 두고(아침 PDF가 그 형식을 읽음), 텔레그램으로 보낼 때만 다듬는다.
+STYLE_ICONS = (("내용", "📝"), ("댓글", "💬"), ("동향", "📊"), ("흐름", "📈"), ("한눈에", "💡"), ("아이디어", "💡"), ("뉴스 연계", "📰"),
+               ("업종", "🏭"), ("하테나", "📌"), ("걸즈채널", "📌"), ("토게터", "📌"), ("note", "📌"), ("그 밖의", "▫️"))
+_ST_LABEL = re.compile(r"^<b>\[([^\]]+)\]</b>(.*)$")
+_ST_ITEM = re.compile(r"^(<b>\d+\. .+</b>) \(([^()]*(?:\([^()]*\)[^()]*)*)\)$")
+_ST_KEY = re.compile(r"^• ?([가-힣 ]{1,7}):\s*")
+
+
+def style(text):
+    """텔레그램 발송용 꾸미기: 구획 아이콘, 불릿 사이 한 줄 띄움, 댓글·근거는 인용 상자, 반응 수는 제목 아랫줄 기울임, 링크 줄 표시"""
+    try:
+        return _style(text)
+    except Exception as ex:   # 꾸미기가 실패해도 발송은 원문 그대로
+        print(f"[warn] 메시지 꾸미기 실패: {ex}", file=sys.stderr)
+        return text
+
+
+def _style(text):
+    out, quote = [], None   # quote: 인용 상자에 모으는 줄(댓글)
+
+    def close():
+        nonlocal quote
+        if quote is not None:
+            if quote:
+                out.append("<blockquote>" + "\n".join(quote) + "</blockquote>")
+            quote = None
+
+    def is_bullet(s):
+        return s.startswith("•")
+
+    for raw in text.split("\n"):
+        ln = raw.rstrip()
+        s = ln.strip()
+        if quote is not None:
+            if is_bullet(s):
+                quote.append(s.lstrip("•· ").strip())
+                continue
+            if not s and not quote:
+                continue
+            close()
+        m = _ST_LABEL.match(s)
+        if m:
+            name, rest = m.group(1), m.group(2)
+            icon = next((ic for k, ic in STYLE_ICONS if k in name), "🔹")
+            out.append(f"{icon} <b>{name}</b>{rest}")
+            if "댓글" in name and not rest.strip():
+                quote = []
+            elif icon == "📌" and not rest.strip():
+                out.append("")
+            continue
+        m = _ST_ITEM.match(s)
+        if m:
+            out.append(m.group(1))
+            out.append(f"<i>{m.group(2)}</i>")
+            continue
+        if s.startswith("└ 근거:"):
+            out.append("<blockquote>" + s[1:].strip().replace("“", "").replace("”", "") + "</blockquote>")
+            continue
+        if s.startswith("&gt;") and not s.startswith("&gt;&gt;"):
+            out.append("🔗 " + s[4:].strip())
+            continue
+        if s.startswith("언급 기업:"):
+            out.append("🏢 <b>언급 기업</b>" + s[5:])
+            continue
+        if re.fullmatch(r"\([^()]*실패[^()]*\)", s):
+            out.append(f"<i>⚠️ {s[1:-1]}</i>")
+            continue
+        if is_bullet(s):
+            s = "• " + s[1:].strip()
+            s = _ST_KEY.sub(lambda k: f"• <b>{k.group(1).strip()}</b>: ", s)
+            s = re.sub(r"^• (\[[^\]<>]{1,12}\]) ", r"• <b>\1</b> ", s)   # '[연예]' 같은 분류 꼬리표는 굵게
+            if out and is_bullet(out[-1]):
+                out.append("")   # 불릿 사이 한 줄 띄움
+            out.append(s)
+            continue
+        out.append(ln)
+    close()
+    res = "\n".join(out)
+    res = re.sub(r"\n{3,}", "\n\n", res)
+    res = re.sub(r"</blockquote>\n\n+", "</blockquote>\n", res)   # 인용 상자 아래는 텔레그램이 알아서 띄움
+    return res
+
+
 def tg_send(text, chat=None, reply_to=None):
     """보내면 메시지 id(참), 실패하면 False. reply_to: 같은 사건의 앞 알림에 답장으로 붙임(후속 보도 묶기)"""
+    text = style(text)
     if DRY_RUN:
         print("──── SEND ────" + (f" (답장 → {reply_to})" if reply_to else "") + "\n" + text)
         return True

@@ -635,6 +635,7 @@ def overview(state, picks, now):
 
 # ───────────────────────── 텔레그램 ─────────────────────────
 def tg_send(text, silent=False, chat=None):
+    text = bot.style(text)   # 발송 직전 보기 좋게(아이콘·인용 상자·줄 띄움, 2026-12-05)
     if DRY_RUN:
         print(f"──── SEND{' (무음)' if silent else ''} ────\n{text}")
         return True

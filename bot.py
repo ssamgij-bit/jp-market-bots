@@ -793,7 +793,7 @@ def check_health(state, llm_ok):
 
 
 # ───────────────────────── 메인 ─────────────────────────
-# ───────────────────────── 주간 투자 아이디어(토 14시) ─────────────────────────
+# ───────────────────────── 주간 투자 아이디어(토 11시) ─────────────────────────
 IDEAS_PROMPT = """너는 일본 주식을 커버하는 한국 자산운용사 애널리스트의 리서치 보조다.
 아래는 지난 7일 동안 일본 증시 뉴스 채널에 올라온 중요 뉴스 {n}건이다(번호, 출처, 제목, 요약, 시사점, 언급 기업).
 이 중에서 '일본 투자 아이디어'로 괜찮아 보이는 것을 골라 한국어로 정리하라. 종목·섹터·테마 모두 가능.
@@ -863,7 +863,7 @@ def fmt_ideas(out, title, links):
 
 def maybe_ideas(state, now):
     today = now.strftime("%Y-%m-%d")
-    if now.weekday() != 5 or now.hour < 14 or state.get("ideas_date") == today:
+    if now.weekday() != 5 or now.hour < 11 or state.get("ideas_date") == today:   # 토 11시(2026-12-05: 주간 정리들을 11시부터 1시간 간격으로 분산)
         return
     xs = [w for w in state.get("week", []) if time.time() - w["ts"] < 7 * 86400]
     if not xs:

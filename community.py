@@ -836,10 +836,14 @@ WEEKLY_SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "required": ["name_ko", "ids", "tone", "gist"]}}
 
 
+WEEKLY_HOUR = 15   # 주간 기업·브랜드 언급 순위 발송 시각(토요일, JST=KST)
+
+
 def weekly_pass(state, slot_dt, force=False):
-    """일요일 07:00 회차에 지난 7일 브랜드·기업 언급 순위를 보낸다."""
+    """토요일 15:00 회차(14:50 실행분)에 지난 7일 브랜드·기업 언급 순위를 보낸다.
+    2026-12-05: 일요일 07:00 → 토요일로 옮김. 주간 정리들이 한꺼번에 돌지 않게 11시부터 1시간 간격(뉴스편 11·공시편 12·블로그편 13·주간 관심사 14·이 순위 15)"""
     key = slot_dt.strftime("%Y-%m-%d")
-    if not force and (slot_dt.weekday() != 6 or slot_dt.hour != SLOTS[-1][0] or state["last_weekly"] == key):
+    if not force and (slot_dt.weekday() != 5 or slot_dt.hour < WEEKLY_HOUR or state["last_weekly"] == key):
         return None
     now = time.time()
     rows = sorted([v for v in state["week"].values() if now - v["ts"] < 7 * 86400], key=lambda v: -v["m"])[:400]
@@ -1331,7 +1335,7 @@ def main():
     save_state(state)
     r6 = note_trend_pass(state, now_dt, os.getenv("DIGEST_NOW") == "1" or os.getenv("NOTE_NOW") == "1")
     save_state(state)
-    r4 = weekly_pass(state, due_slot(now_dt)[1], os.getenv("WEEKLY_NOW") == "1")
+    r4 = weekly_pass(state, now_dt + timedelta(minutes=LEAD_MIN), os.getenv("WEEKLY_NOW") == "1")
     results = [r for r in (r1, r2, r4, r5, r6) if r is not None]
     check_health(state, all(results) if results else None)
     save_state(state)

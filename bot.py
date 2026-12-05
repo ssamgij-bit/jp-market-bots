@@ -439,7 +439,8 @@ def parse_json(txt):
     return data
 
 
-_REPEAT = re.compile(r"(.{1,16}?)\1{3,}", re.S)
+_REPEAT = re.compile(r"(.{1,16}?)\1{5,}", re.S)
+QUAL = {}   # 이번 실행의 AI 응답 품질 집계: {작업 이름: {"n": 물은 항목 수, "retry": 다시 물은 수, "fail": 끝내 못 받은 수}} · "cut": 잘린 응답 수
 
 
 def tidy(v, limit=0):
@@ -448,7 +449,7 @@ def tidy(v, limit=0):
     if isinstance(v, str):
         s = v.strip()
         m = _REPEAT.search(s)
-        if m and len(m.group(0)) >= 20:   # 짧은 되풀이(ㅋㅋㅋㅋ 같은 정상 표현)는 그대로 둠
+        if m and len(m.group(0)) >= 40 and re.search(r"\w", m.group(1)):   # 짧은 되풀이(ㅋㅋㅋㅋ)·구분선·공백은 그대로 둠
             s = s[:m.start()].rstrip(" ,.·:;-—“\"'(")
         return s[:limit].rstrip() + "…" if limit and len(s) > limit else s
     if isinstance(v, list):
@@ -481,6 +482,7 @@ def _call(key, m, body):
     cand = (r.json().get("candidates") or [{}])[0]
     txt = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []) if not p.get("thought"))
     if cand.get("finishReason") == "MAX_TOKENS":   # 출력이 한도에서 잘림(되풀이 오류 등) → 실패로 보고 재시도·다음 모델(2026-12-05)
+        QUAL["cut"] = QUAL.get("cut", 0) + 1
         return 200, None, f"응답이 출력 한도에서 잘림 (길이={len(txt)})"
     try:
         return 200, tidy(parse_json(txt)), None
@@ -742,7 +744,9 @@ def gemini_obj(state, prompt, schema, prefs):
                 last = f"{m}: HTTP {r.status_code}"; continue
             cand = (r.json().get("candidates") or [{}])[0]
             txt = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []) if not p.get("thought"))
-            out = json.loads(re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip())
+            if cand.get("finishReason") == "MAX_TOKENS":
+                last = f"{m}: 응답이 출력 한도에서 잘림"; print(f"[warn] [주간] {last}", file=sys.stderr); continue
+            out = tidy(json.loads(re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip()))
             if isinstance(out, dict) and out.get("ideas"):
                 print(f"[info] [주간] {m}: 아이디어 {len(out['ideas'])}건")
                 return out

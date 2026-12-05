@@ -104,7 +104,10 @@ def gemini_obj(state, prompt, schema, tag, check=None):
                         continue
                     cand = (r.json().get("candidates") or [{}])[0]
                     txt = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []) if not p.get("thought"))
-                    out = json.loads(re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip())
+                    if cand.get("finishReason") == "MAX_TOKENS":   # 출력이 한도에서 잘림 → 다음 모델(2026-12-05)
+                        print(f"[warn] [{tag}] {m}: 응답이 출력 한도에서 잘림 → 다음 모델", file=sys.stderr)
+                        continue
+                    out = bot.tidy(json.loads(re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip()))
                     if isinstance(out, dict) and out:
                         if check and not check(out):
                             print(f"[warn] [{tag}] {m}: 응답이 빈약하거나 깨짐 → 다음 모델", file=sys.stderr)

@@ -509,6 +509,9 @@ def ask_rows(state, make_prompt, items, prefix, schema, prefs, tag, need, limits
     if not by and err:
         raise err
     miss = [i for i, d in enumerate(ids) if d not in by]
+    q = bot.QUAL.setdefault(tag, {"n": 0, "retry": 0, "fail": 0})
+    q["n"] += len(ids)
+    q["retry"] += len(miss)
     if miss:
         print(f"[warn] [{tag}] 응답에서 {len(miss)}/{len(ids)}건 누락 → 누락분만 다시 요청", file=sys.stderr)
         for a in range(0, len(miss), step):
@@ -517,7 +520,25 @@ def ask_rows(state, make_prompt, items, prefix, schema, prefs, tag, need, limits
             except Exception as ex:
                 print(f"[warn] [{tag}] 재요청 실패: {ex}", file=sys.stderr)
                 break
+    q["fail"] += sum(d not in by for d in ids)
     return by, [i for i, d in enumerate(ids) if d not in by]
+
+
+def quality_report():
+    """이번 실행에서 AI 응답이 부실했으면(다시 물었거나 끝내 못 받음·잘림) 관리자 대화창으로만 한 번 알림(2026-12-05).
+    채널 글을 보고서야 고장을 알게 되는 일을 막는 용도. 관리자 대화창이 없으면 로그에만 남김"""
+    rows = [(k, v) for k, v in bot.QUAL.items() if isinstance(v, dict) and (v["retry"] or v["fail"])]
+    cut = bot.QUAL.get("cut", 0)
+    if not rows and not cut:
+        return
+    lines = [f"• {esc(k)}: {v['n']}건 중 {v['retry']}건 다시 요청 → 끝내 실패 {v['fail']}건" for k, v in rows]
+    if cut:
+        lines.append(f"• 출력이 중간에 잘린 응답 {cut}회(다른 모델로 넘김)")
+    msg = "<b>[번역·요약 품질]</b> 일본 커뮤니티봇 " + datetime.now(JST).strftime("%m-%d %H:%M") + "\n" + "\n".join(lines)
+    print("[info] " + re.sub(r"<[^>]+>", "", msg).replace("\n", " / "))
+    admin = os.getenv("TELEGRAM_ADMIN_CHAT_ID")
+    if admin and any(v["fail"] for _, v in rows):   # 다시 물어서 다 받은 경우는 로그만(알림은 끝내 실패가 있을 때)
+        tg_send(msg + "\n실패한 항목은 채널에 '(요약 생성 실패…)'로 표시됨", chat=admin)
 
 
 def free_ko(texts):
@@ -955,10 +976,10 @@ X_HEADERS = {**UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=
              "Accept-Language": "ko,en;q=0.8,ja;q=0.7"}
 
 
-def _get_retry(url, referer):
+def _get_retry(url, referer, waits=(0, 12, 30)):
     """trends24·getdaytrends는 GitHub 서버에서 가끔 403(차단)을 돌려준다: 잠시 쉬고 두 번 더 시도."""
     last = None
-    for wait in (0, 12, 30):
+    for wait in waits:
         time.sleep(wait)
         try:
             r = requests.get(url, headers={**X_HEADERS, "Referer": referer}, timeout=20)
@@ -976,9 +997,10 @@ def fetch_x_trends(cfg, now):
     1순위 trends24: 시간대별 순위(각 50위)를 최근 24시간 합산(점수 = Σ(51 - 순위)).
     trends24가 막히면 getdaytrends의 현재 순위로 대신한다(이때 시간대 수는 None)."""
     try:
-        return _trends24(_get_retry(f"https://trends24.in/{cfg['slug']}/", "https://trends24.in/"), now), "trends24"
+        # 2026-12-05: trends24는 GitHub 서버에서 매일 403이라 한 번만 시도하고 바로 대체(42초 대기 절약)
+        return _trends24(_get_retry(f"https://trends24.in/{cfg['slug']}/", "https://trends24.in/", (0,)), now), "trends24"
     except Exception as ex:
-        print(f"[warn] trends24 {cfg['name']} 실패, getdaytrends로 대체: {ex}", file=sys.stderr)
+        print(f"[info] trends24 {cfg['name']} 접속 불가 → getdaytrends 현재 순위 사용: {ex}")
     h = _get_retry(f"https://getdaytrends.com/{cfg['slug']}/", "https://getdaytrends.com/")
     rows = re.findall(r'<th scope="row" class="pos">(\d+)</th><td class="main"><a class="string"[^>]*>([^<]*)</a>', h)
     if not rows:
@@ -1123,7 +1145,7 @@ def x_trend_one(state, now_dt, force, cfg):
         lines = [f"<b>&gt;&gt;[X 트렌드] {cfg['name']} 최근 24시간 상위 {len(top)}</b> {slot_dt.strftime('%m-%d %H:%M')}"]
     else:
         lines = [f"<b>&gt;&gt;[X 트렌드] {cfg['name']} 현재 상위 {len(top)}</b> {slot_dt.strftime('%m-%d %H:%M')}",
-                 "(trends24 접속 실패로 getdaytrends 현재 순위 기준)"]
+                 "(getdaytrends 현재 순위 기준)"]
     if not ok:
         lines.append("(이유 정리 실패: 키워드와 링크만 보냅니다)")
     elif miss:
@@ -1312,6 +1334,10 @@ def main():
     results = [r for r in (r1, r2, r4, r5, r6) if r is not None]
     check_health(state, all(results) if results else None)
     save_state(state)
+    try:
+        quality_report()
+    except Exception as ex:
+        print(f"[warn] 품질 알림 실패: {ex}", file=sys.stderr)
 
 
 if __name__ == "__main__":

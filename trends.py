@@ -50,7 +50,8 @@ def gem(state, schema=SCHEMA, need="items"):
                     if r.status_code != 200: log(m, r.status_code); continue
                     cand = (r.json().get("candidates") or [{}])[0]
                     txt = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []) if not p.get("thought"))
-                    out = json.loads(re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip())
+                    if cand.get("finishReason") == "MAX_TOKENS": log(m, "응답이 출력 한도에서 잘림"); continue
+                    out = bot.tidy(json.loads(re.sub(r"^```(?:json)?|```$", "", txt.strip()).strip()))
                     if isinstance(out, dict) and need in out:
                         log(m, "성공", "(전용 키)" if os.getenv("TRENDS_GEMINI_KEY") and key == keys[0] else "")
                         return out

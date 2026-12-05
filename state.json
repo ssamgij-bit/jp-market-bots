@@ -1,15 +1,5 @@
 {
 "seen": {
-"d1ncf": 1796179881.0324275,
-"uhrsstockprice&latestnews": 1796179881.032556,
-"1368hzstockprice&latestnews": 1796179881.0326679,
-"豪ｇｄｐ第3四半期は前期比03％増に減速金利上昇が重し": 1796179881.035927,
-"nglbs": 1796179881.0382478,
-"ｍｌｂ2日からロックアウト労使交渉決裂で来季開催に懸念": 1796179881.0419285,
-"バフェット氏が日本市場に残すレガシー円債にも波及市場見解": 1796179881.0456467,
-"英ａｉツールで1300件以上の脆弱性特定行政システム巡り": 1796179881.0492663,
-"米ｆｔｃ検索エンジンへのａｉ機能組み込み巡りグーグルを調査か": 1796179881.0530927,
-"原油先物は続伸ホルムズ海峡の船舶攻撃で供給懸念": 1796179881.0564764,
 "馬喰町突き落とし殺人事件男性なら道連れにされるかも供述": 1796180498.3076725,
 "関文科相パーティー指摘で陳謝今後も丁寧に説明": 1796180498.3119504,
 "ルフィ広域強盗事件詐欺グループトップにまもなく求刑": 1796180498.3146589,
@@ -2879,7 +2869,11 @@
 "彦根城山かごで天守まで石段140段市が実証実験": 1796438495.887475,
 "8622jpyjpx": 1796438495.8906736,
 "ivzzy": 1796438495.8935096,
-"600533sshstockprice&latestnews": 1796438495.893599
+"600533sshstockprice&latestnews": 1796438495.893599,
+"orrfo": 1796439091.623269,
+"079190fkqstockprice&latestnews": 1796439091.623307,
+"アングルモディ印首相女性枠と定数拡大で4期連続へ布石野党は分断深まる": 1796439091.6280453,
+"エヌビディアのフアン氏不倫中に機密情報取扱資格保有と認める法的責任問われる恐れ": 1796439091.6335306
 },
 "recent": [
 {
@@ -6239,10 +6233,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

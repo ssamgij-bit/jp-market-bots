@@ -1,8 +1,5 @@
 {
 "seen": {
-"28551ks%5ea95stockprice&latestnews": 1796232079.1596088,
-"ftaimb": 1796232079.1621318,
-"7609jsfxstockprice&latestnews": 1796232079.1623137,
 "tlysmw": 1796232682.4405255,
 "ttkgh": 1796233284.1165004,
 "0673tahkstockprice&latestnews": 1796233284.116698,
@@ -2474,7 +2471,8 @@
 "034230ksstockprice&latestnews": 1796490083.2192848,
 "0918hzstockprice&latestnews": 1796490083.2194006,
 "gabilbs": 1796490684.1503158,
-"sbfgzy": 1796490684.1531577
+"sbfgzy": 1796490684.1531577,
+"002146szstockprice&latestnews": 1796491292.6723452
 },
 "recent": [
 {
@@ -5801,7 +5799,7 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 2,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

@@ -2475,7 +2475,9 @@
 "2hrsgstockprice&latestnews": 1796488884.4430861,
 "7036jpyjpx": 1796488884.4457502,
 "テクノロジー関連ニュース最新情報と分析ブルームバーグ": 1796489492.0193331,
-"slnxpqstockprice&latestnews": 1796489492.0193746
+"slnxpqstockprice&latestnews": 1796489492.0193746,
+"034230ksstockprice&latestnews": 1796490083.2192848,
+"0918hzstockprice&latestnews": 1796490083.2194006
 },
 "recent": [
 {
@@ -5802,7 +5804,7 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

@@ -458,6 +458,7 @@ def tidy(v, limit=0):
     return v
 
 
+LAST = {"model": ""}   # 직전 gemini() 호출에 답한 모델(응답이 부실하면 호출한 쪽에서 BUSY에 넣어 다음 호출은 다른 모델로)
 BUSY = set()  # 이번 실행에서 혼잡(503·429)이었던 모델: 같은 실행의 다음 호출에서는 뒤로 미룬다
 
 
@@ -552,6 +553,7 @@ def gemini(state, prompt, schema, prefs, tag):
                     if data is not None:
                         print(f"[info] [{tag}] {m}: {len(data)}건" + (f" (예비 키 {ki})" if ki else ""))
                         BUSY.discard(m)
+                        LAST["model"] = m
                         return data
                     last = f"{m}: {err}"
                     print(f"[warn] [{tag}] {last}" + (f" (키 {ki})" if ki else ""), file=sys.stderr)

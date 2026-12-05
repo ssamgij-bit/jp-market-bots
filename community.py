@@ -468,11 +468,13 @@ WRITE_SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
 KANA_RE = re.compile(r"[\u3040-\u30ff]")   # 히라가나·가타카나(번역되지 않은 일본어 판별)
 
 
-def ask_rows(state, make_prompt, items, prefix, schema, prefs, tag, need, limits=None, no_kana=()):
+def ask_rows(state, make_prompt, items, prefix, schema, prefs, tag, need, limits=None, no_kana=(), batch=0):
     """items(항목별 JSON 문자열, 순서대로 id=prefix+번호)를 모델에 물어 id별 결과를 돌려줌(2026-12-05).
     - need: 꼭 있어야 하는 칸. 비어 있으면 못 받은 것으로 봄
     - limits: 칸별 최대 길이, no_kana: 일본어(가나)가 남아 있으면 비우는 칸
-    - 일부 항목이 빠지면 빠진 항목만 한 번 더 물음. 반환: (id별 결과, 끝내 못 받은 번호 목록)"""
+    - 일부 항목이 빠지면 빠진 항목만 한 번 더 물음. 반환: (id별 결과, 끝내 못 받은 번호 목록)
+    - batch: 한 번에 묻는 항목 수(0이면 전부 한 번에). 긴 요약은 나눠 물어야 시간 초과·부실 응답이 줄어듦
+    - 절반도 못 받은 응답을 낸 모델은 이번 실행에서 뒤로 미룸(2026-12-05 로그: 혼잡 시간대에 하위 모델이 1건만 답하는 일이 반복됨)"""
     ids = [f"{prefix}{i}" for i in range(len(items))]
 
     def clean(res, want):
@@ -489,15 +491,32 @@ def ask_rows(state, make_prompt, items, prefix, schema, prefs, tag, need, limits
                 got[r["id"]] = r
         return got
 
-    by = clean(bot.gemini(state, make_prompt(items), schema, prefs, tag), set(ids))
+    def ask(idx, tag2):
+        got = clean(bot.gemini(state, make_prompt([items[i] for i in idx]), schema, prefs, tag2), {ids[i] for i in idx})
+        if len(got) * 2 < len(idx) and bot.LAST.get("model"):
+            bot.BUSY.add(bot.LAST["model"])
+            print(f"[warn] [{tag2}] {bot.LAST['model']}: {len(got)}/{len(idx)}건만 답함 → 이번 실행에서 뒤로 미룸", file=sys.stderr)
+        return got
+
+    by, err = {}, None
+    step = batch or len(ids) or 1
+    for a in range(0, len(ids), step):
+        try:
+            by.update(ask(list(range(a, min(a + step, len(ids)))), tag))
+        except Exception as ex:
+            err = ex
+            print(f"[warn] [{tag}] {a + 1}번째 묶음 실패: {ex}", file=sys.stderr)
+    if not by and err:
+        raise err
     miss = [i for i, d in enumerate(ids) if d not in by]
     if miss:
         print(f"[warn] [{tag}] 응답에서 {len(miss)}/{len(ids)}건 누락 → 누락분만 다시 요청", file=sys.stderr)
-        try:
-            by.update(clean(bot.gemini(state, make_prompt([items[i] for i in miss]), schema, prefs, tag + " 재요청"),
-                            {ids[i] for i in miss}))
-        except Exception as ex:
-            print(f"[warn] [{tag}] 재요청 실패: {ex}", file=sys.stderr)
+        for a in range(0, len(miss), step):
+            try:
+                by.update(ask(miss[a:a + step], tag + " 재요청"))
+            except Exception as ex:
+                print(f"[warn] [{tag}] 재요청 실패: {ex}", file=sys.stderr)
+                break
     return by, [i for i, d in enumerate(ids) if d not in by]
 
 
@@ -523,7 +542,7 @@ def triage(state, pairs):
     items = [json.dumps({"id": f"c{i}", "src": SRC[c["src"]]["name"], "title": c["title"]}, ensure_ascii=False)
              for i, (_, c) in enumerate(pairs)]
     by, miss = ask_rows(state, lambda part: TRIAGE_PROMPT.format(items="\n".join(part)), items, "c", TRIAGE_SCHEMA,
-                        bot.TRIAGE_MODELS, "커뮤니티 선별", need=("ko_title",), limits={"ko_title": 90}, no_kana=("ko_title",))
+                        bot.TRIAGE_MODELS, "커뮤니티 선별", need=("ko_title",), limits={"ko_title": 90}, no_kana=("ko_title",), batch=30)
     if len(miss) == len(items):
         raise RuntimeError("모든 글의 선별 결과를 받지 못함")
     for i, (_, c) in enumerate(pairs):
@@ -543,7 +562,7 @@ def write_up(state, pairs):
     news_txt = "\n".join(f"{k}: {v}" for k, v in news.items()) or "(없음)"
     by, miss = ask_rows(state, lambda part: WRITE_PROMPT.format(items="\n".join(part), news=news_txt), items, "w", WRITE_SCHEMA,
                         bot.WRITE_MODELS + bot.TRIAGE_MODELS, "커뮤니티 요약", need=("ko_title",),
-                        limits={"ko_title": 90}, no_kana=("ko_title",))
+                        limits={"ko_title": 90}, no_kana=("ko_title",), batch=4)
     if len(miss) == len(items):
         raise RuntimeError("모든 글의 요약을 받지 못함")
     out = [by.get(f"w{i}") or {} for i in range(len(pairs))]

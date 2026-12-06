@@ -1722,7 +1722,8 @@
 "日本総険14日上場葛石社長保険仲介業の先駆者に": 1796586090.564946,
 "仏極右ルペン氏メローニ伊首相と会談27年大統領選へ打算の接近": 1796586090.5697098,
 "米司法長官nvidiaやフアン氏犯罪の証拠全くない": 1796586090.5740275,
-"アイゼンコット氏イスラエル大統領に連立相手確保を報告党声明": 1796586090.578749
+"アイゼンコット氏イスラエル大統領に連立相手確保を報告党声明": 1796586090.578749,
+"イスラエル最大野党党首連立政権できると大統領に報告": 1796587281.6513908
 },
 "recent": [
 {
@@ -3257,7 +3258,7 @@
 "deep-research-max-preview-04-2026",
 "deep-research-preview-04-2026"
 ],
-"checked": 0,
+"checked": 1796587281.7833443,
 "dead": {
 "gemini-2.5-flash-lite": 1796051501.4208531,
 "gemini-2.5-flash": 1796586256.2946634
@@ -3281,7 +3282,7 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

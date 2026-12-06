@@ -1,11 +1,5 @@
 {
 "seen": {
-"qa0006929895txea%5ee25stockprice&latestnews": 1796317294.3962693,
-"paulaschaap": 1796317294.4010184,
-"tesunoh": 1796317294.4053137,
-"bajens": 1796317892.3163826,
-"bradleydavis": 1796317892.3207185,
-"aiクラウド企業nscaleipoを2027年に延期資金調達への圧力強まる": 1796317892.3276162,
 "据报道日本在政府支持的建筑项目中推广人工智能以缓解劳动力短缺": 1796318495.5287502,
 "日本各领域的投资金额将与国防开支及其他项目一同另行敲定": 1796318495.5333433,
 "人工智能可通过摄像头用于管理建筑项目并在日本用于设计和成本估算": 1796318495.538278,
@@ -1769,15 +1763,10 @@
 "o6155otstockprice&latestnews": 1796573484.0388072,
 "ブルームバーグオピニオンコラムと分析": 1796574091.1658704,
 "ドル高でも新興国通貨に強気大手運用会社の認識に変化耐性向上": 1796574091.170624,
-"aiチャットボットが堅実投資の指南役にインデックスファンドを推奨約3分の1が実行": 1796575283.9082255
+"aiチャットボットが堅実投資の指南役にインデックスファンドを推奨約3分の1が実行": 1796575283.9082255,
+"トランプ大統領frbに｢大幅利下げ｣要求利上げ予想される会合控え": 1796577107.132742
 },
 "recent": [
-{
-"id": "n403690_0",
-"ko": "NTIC.ZY 관련 시장 데이터",
-"gist": "일본 주식 시장 관련 데이터가 포함된 기사입니다.",
-"ts": 1796403703.7443922
-},
 {
 "id": "n406082_0",
 "ko": "가사 대행 서비스 '베어즈', 부정 접근으로 18만 명 개인정보 유출",
@@ -3304,8 +3293,8 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

@@ -1,9 +1,5 @@
 {
 "seen": {
-"017670ksstockprice&latestnews": 1796334091.9197457,
-"dagneypruner": 1796334091.9231894,
-"山口裕子": 1796334091.9260561,
-"エネルギーインフラ許認可改革法案成立トランプ氏が署名": 1796334091.9306676,
 "動画pickupnews12月4日": 1796334688.0235052,
 "仏極右政党ルペン氏ウクライナに追加の財政支援行わない": 1796334688.0280683,
 "フアン氏初の公開証言上院委が不倫問題や対中半導体流出疑惑で追及": 1796334688.0323129,
@@ -1707,7 +1703,10 @@
 "イスラエル元参謀総長新政権樹立で合意ネタニヤフ氏退陣の公算": 1796592093.8808715,
 "大塚化学機能性ポリマー新プラントが竣工生産能力を拡大": 1796592093.8872101,
 "次世代の車見据え商社でも関連ビジネス強化の動き": 1796592093.8933353,
-"エヌビディア疑惑大幅利下げ要求イスラエル新政権樹立へ今朝の5本": 1796592093.9002976
+"エヌビディア疑惑大幅利下げ要求イスラエル新政権樹立へ今朝の5本": 1796592093.9002976,
+"市场资讯尼康新款芯片制造设备将搭载美国企业的图形生成技术": 1796593289.701029,
+"米f16戦闘機墜落は別の米軍機の誤射が原因イランによる撃墜ではなく": 1796593289.7066417,
+"親イランのフーシ派サウジ首都の高層ビルを攻撃報復の応酬続く": 1796593289.711806
 },
 "recent": [
 {
@@ -3299,10 +3298,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

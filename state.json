@@ -1,10 +1,5 @@
 {
 "seen": {
-"美元兑日元跌幅扩大下跌04%至日内新低16019": 1796302856.2631,
-"美元兑日元延续跌势下跌04%至16019创日内新低": 1796302856.2681422,
-"ludiwang": 1796302856.27174,
-"bethjinks": 1796302856.2753663,
-"hoangthuyviong": 1796302856.2793314,
 "tamimelyan": 1796302934.6989512,
 "sandratsui": 1796302934.7027779,
 "tsuneoyamahiro": 1796302934.7068007,
@@ -1839,15 +1834,10 @@
 "tatatansstockprice&latestnews": 1796560307.6693995,
 "randpstockprice&latestnews": 1796560891.7614224,
 "原爆ドーム世界遺産登録から30年被爆の悲惨さを国内外に": 1796561500.220721,
-"5256j2stockprice&latestnews": 1796561500.220912
+"5256j2stockprice&latestnews": 1796561500.220912,
+"野村预计sk海力士hbm均价2026年四季度起超过普通dram": 1796562125.348215
 },
 "recent": [
-{
-"id": "n389296_0",
-"ko": "CATPp.J 관련 시장 데이터",
-"gist": "일본 주식 시장 관련 데이터가 포함된 기사입니다.",
-"ts": 1796389305.6259766
-},
 {
 "id": "n390488_0",
 "ko": "일본 럭비협회 창립 100주년 기념식 개최",
@@ -3488,14 +3478,14 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },

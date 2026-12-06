@@ -1,10 +1,5 @@
 {
 "seen": {
-"ai交易重燃欧股集体上涨韩股收涨超3%油价下跌现货黄金小幅上涨": 1796288490.5121403,
-"イスラエル野党議員アラブ系政党頼らず連立協議に影響も": 1796288490.51604,
-"*st东珠连续13个交易日市值低于5亿元或终止上市": 1796288490.5198965,
-"lukanyomnyanda": 1796288490.5229938,
-"davidsavage": 1796288490.5259047,
 "アイドルグループの画像をsnsに無断投稿か会社員を書類送検": 1796289101.562366,
 "stevensellers": 1796289101.5659513,
 "300476szstockprice&latestnews": 1796289101.5662181,
@@ -1998,15 +1993,12 @@
 "日本防卫相妻子驾车撞伤其子": 1796546490.714123,
 "千葉路線バスと乗用車が正面衝突5人搬送いずれも軽いけが": 1796547091.5309117,
 "4891jnfstockprice&latestnews": 1796547684.8621273,
-"crbrtabostockprice&latestnews": 1796547684.862367
+"crbrtabostockprice&latestnews": 1796547684.862367,
+"滝川クリステルさん運転の車が駐車場で事故警備員と息子けが": 1796548292.385181,
+"3031twstockprice&latestnews": 1796548292.385304,
+"fulcdy": 1796548292.3876357
 },
 "recent": [
-{
-"id": "n374899_0",
-"ko": "태평양 도서국 정상회의 준비 회의, 일방적 현상 변경 시도에 강한 반대 표명",
-"gist": "2027년 요코하마에서 열릴 태평양 도서국 정상회의 준비 회의에서 중국을 겨냥해 일방적인 현상 변경 시도에 반대한다는 내용의 의장 총괄이 채택되었다.",
-"ts": 1796374905.7524784
-},
 {
 "id": "n376090_0",
 "ko": "미쓰비시자동차, 필리핀을 HV 수출 거점화…태국 판매 감소 대안으로 육성",
@@ -4204,7 +4196,7 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

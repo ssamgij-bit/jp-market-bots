@@ -2307,17 +2307,10 @@
 "経済政策関連ニュース最新情報と分析ブルームバーグ": 1796517687.6798215,
 "金融ニュース最新情報と分析ブルームバーグ": 1796517687.6807127,
 "サッカー国際親善試合なでしこジャパンがブラジルに競り勝つ": 1796517687.687245,
-"trumpsaysusf16pilotingreatshapeafterjetwentdownneariran": 1796518281.9072058
+"trumpsaysusf16pilotingreatshapeafterjetwentdownneariran": 1796518281.9072058,
+"台积电未来或在美生产14纳米芯片": 1796519486.6650116
 },
 "recent": [
-{
-"id": "n347295_2",
-"ko": "일본은행 히미노 료조 부총재, 현지 시간 오전 11시 37분 국회 출석 예정",
-"gist": "히미노 료조 일본은행 부총재가 국회에 출석해 통화정책 및 경제 상황과 관련된 질의에 응답할 예정이다.",
-"ts": 1796347298.3612106,
-"mid": 5564,
-"sent": true
-},
 {
 "id": "n347898_1",
 "ko": "도쿄증시 개장, 닛케이 평균 속신하며 일시 300엔 상승... 키옥시아 등 강세",
@@ -5543,6 +5536,12 @@
 "ko": "노벨상 125년 빛의 아트, 시모무라 오사무의 해파리 연구도 모델로",
 "gist": "스웨덴 스톡홀름에서 노벨상 125주년을 기념하는 빛의 예술 전시 이벤트가 개막했다.",
 "ts": 1796517693.1546934
+},
+{
+"id": "n519486_0",
+"ko": "TSMC, 미국 애리조나 공장에서 세계 최초 1.4나노 칩 생산 시사",
+"gist": "트럼프 미국 대통령이 참석한 TSMC 애리조나 공장 확장 기공식에서 향후 세계 최초의 1.4나노미터 반도체를 생산할 것이라고 언급했다.",
+"ts": 1796519490.0314238
 }
 ],
 "digest": [],
@@ -5628,7 +5627,7 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

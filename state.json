@@ -1,8 +1,5 @@
 {
 "seen": {
-"tamimelyan": 1796302934.6989512,
-"sandratsui": 1796302934.7027779,
-"tsuneoyamahiro": 1796302934.7068007,
 "崎浜秀磨": 1796303505.2888,
 "小さな大投手石川雅規さんアドバイザーにヤクルトが新ポスト": 1796304087.5579658,
 "赤ちゃん本舗顧客情報漏洩の恐れ外部サービスへの不正アクセスで": 1796304087.564716,
@@ -1835,7 +1832,10 @@
 "randpstockprice&latestnews": 1796560891.7614224,
 "原爆ドーム世界遺産登録から30年被爆の悲惨さを国内外に": 1796561500.220721,
 "5256j2stockprice&latestnews": 1796561500.220912,
-"野村预计sk海力士hbm均价2026年四季度起超过普通dram": 1796562125.348215
+"野村预计sk海力士hbm均价2026年四季度起超过普通dram": 1796562125.348215,
+"80737stathkstockprice&latestnews": 1796562684.6187117,
+"dlbstockprice&latestnews": 1796562684.6189494,
+"5108fustockprice&latestnews": 1796562684.6191723
 },
 "recent": [
 {
@@ -3478,14 +3478,14 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },

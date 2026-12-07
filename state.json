@@ -1,6 +1,5 @@
 {
 "seen": {
-"インドネシアのパプア地方で62人死亡偽情報の拡散が背景か": 1796397082.485641,
 "aiについ無駄話6割電力消費増は知らずが半数": 1796397684.6120145,
 "ovaissubhani": 1796397684.6159325,
 "ウクライナロシア最大級の爆薬工場や軍需関連施設攻撃ゼレンスキー氏": 1796397684.6215768,
@@ -1576,7 +1575,11 @@
 "ａｉ関連株急落は健全政府との資金調達競合に懸念ｂｉｓ": 1796655103.295561,
 "ａｉと貿易再編物価情勢に相反する影響デコスｅｃｂ次期総裁候補": 1796655103.3005712,
 "ｕｂｓ英利上げ予想を12月に前倒しインフレ高進や米当局者のタカ派発言受け": 1796655103.3059616,
-"日本或将防卫费提至70万亿日元": 1796655693.8440046
+"日本或将防卫费提至70万亿日元": 1796655693.8440046,
+"couldthefeddeliveradoubleratehikemarkettalk": 1796656294.4491186,
+"ロイタービデオ": 1796656294.4523125,
+"米国株式市場序盤ナスダック1％超安ａｉ成長懸念で合併協議打ち切りでテスラが安い": 1796656294.457998,
+"中国外相相互依存はリスクでなく強み対話で相違解決へ独外相と会談": 1796656294.4630735
 },
 "recent": [
 {
@@ -4586,12 +4589,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

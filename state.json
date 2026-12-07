@@ -1,9 +1,5 @@
 {
 "seen": {
-"エヌビディア11％急落ｓｅｃへの四半期報告提出延期見通し報道で": 1796400098.8836257,
-"最終判断はエヌビディア取締役会に議会調査は判断の一助にｎｅｃ委員長": 1796400098.888837,
-"米国株が急落aiトレード反転でハイテク株に売り円は160円台半ば": 1796400098.8938541,
-"トランプ氏ｔｓｍｃ米拠点の起工式出席へ国内回帰アピール": 1796400098.8984745,
 "市场消息日本第一生命保险将采用anthropic的mythos开展网络安全工作": 1796401298.1598556,
 "ロシア核研究施設で5人死亡火薬が自然発火爆発": 1796401298.1638722,
 "lineヤフー利用者に無断で個人情報を外部企業へ送信": 1796401893.400835,
@@ -1574,7 +1570,10 @@
 "6678jnxstockprice&latestnews": 1796658096.7231736,
 "対イラン紛争による米家計負担2340ドルに増加ムーディーズ推計": 1796658096.7282543,
 "7631lustockprice&latestnews": 1796658687.6155581,
-"ロシア安全保障会議書記が訪中戦略安保協議へ中ロモンゴル会合も": 1796658687.6213288
+"ロシア安全保障会議書記が訪中戦略安保協議へ中ロモンゴル会合も": 1796658687.6213288,
+"臨床研究審査委の情報漏洩か厚労省不正アクセスで": 1796659294.9225323,
+"米メタ個人向けａｉミューズをｅｕで提供開始株価一時36％上昇": 1796659294.9295685,
+"情報boxテスラスペースｘ統合協議打ち切りマスク帝国の主要事業とは": 1796659294.9369643
 },
 "recent": [
 {
@@ -4505,7 +4504,44 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "nikkei",
+"label": "니케이",
+"gn": false,
+"title": "臨床研究審査委の情報漏洩か　厚労省、不正アクセスで",
+"lead": "厚生労働省は7日、臨床研究の実施計画を審査する「認定臨床研究審査委員会」の情報を扱うシステムに第三者による不正アクセスがあり、審査委の委員の略歴や設置法人の登記など、非公開のものを含む情報が漏洩した恐れがあると発表した。運用を委託した業者から4日に報告があり、運用を停止した。臨床研究の情報公開のためのシステムにも不正アクセスがあり、4日に運用を停止した。情報漏洩は確認されていないという。同様",
+"link": "https://www.nikkei.com/article/DGXZQOUA07B8E0X01C26A2000000/",
+"ts": 1796654580,
+"key": "臨床研究審査委の情報漏洩か厚労省不正アクセスで",
+"id": "n659294_0",
+"first_try": 1796659333.3585443
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "米メタ、個人向けＡＩ「ミューズ」をＥＵで提供開始 株価一時3.6％上昇",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84SkdaSkJwVUtzRzhJdTJwTVBSUjVyZE9HcGNNNk9Oa29hbFg3ejNTSE9OeUE4dU9VXzI0a2U0UXZ2bWRyOERtLV9menpFRVdJZTdJTEVEQ2RYdmsyemswRWlycmljTFB2Z0RHbnVpXzNKeWJhNmJIcTdLVDd2NXM?oc=5",
+"ts": 1796658532,
+"key": "米メタ個人向けａｉミューズをｅｕで提供開始株価一時36％上昇",
+"id": "n659295_1",
+"first_try": 1796659333.3585482
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "情報BOX：テスラ・スペースＸ統合協議打ち切り、「マスク帝国」の主要事業とは",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDRxalhDSHFhRGVMWHhDMW1KTldoWlFuelRSNjc0ZUJZVmlPQjJjeGRCWjcwYmVoUS1RbG5GM3NaNGllSXk2dVRSM0ctTTFtN29xcGpicm1HZktvTlpqUGRkd1BjRlRDSlJfMU9EYTNIc0VGTEUtdm53WjBMNnVtb1BadWlrempwT0E?oc=5",
+"ts": 1796658950,
+"key": "情報boxテスラスペースｘ統合協議打ち切りマスク帝国の主要事業とは",
+"id": "n659295_2",
+"first_try": 1796659333.35855
+}
+],
 "daily": {
 "date": "2026-12-08",
 "count": 1
@@ -4577,7 +4613,7 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -15466,7 +15502,8 @@
 "tri_fail": 5
 },
 "20261208": {
-"sent": 1
+"sent": 1,
+"tri_fail": 1
 }
 },
 "ideas_v": 2

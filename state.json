@@ -1,7 +1,5 @@
 {
 "seen": {
-"市场消息日本第一生命保险将采用anthropic的mythos开展网络安全工作": 1796401298.1598556,
-"ロシア核研究施設で5人死亡火薬が自然発火爆発": 1796401298.1638722,
 "lineヤフー利用者に無断で個人情報を外部企業へ送信": 1796401893.400835,
 "igvxtstockprice&latestnews": 1796401893.401865,
 "ｆｒｂ利上げ観測変わらず来年の余地に疑問符11月雇用統計": 1796401893.4065893,
@@ -1581,7 +1579,11 @@
 "nyダウ一進一退で始まる消費関連に買いナスダック総合は続落": 1796659904.84658,
 "日印観光分野で知見共有運輸総合研究所とインド経済団体が覚書": 1796659904.8514645,
 "ellenbraitman": 1796659904.8550148,
-"再送ａｉと貿易再編物価情勢に相反する影響デコスｅｃｂ次期総裁候補": 1796659904.860125
+"再送ａｉと貿易再編物価情勢に相反する影響デコスｅｃｂ次期総裁候補": 1796659904.860125,
+"o4116otstockprice&latestnews": 1796660495.5711753,
+"ホルムズ海峡でタンカーに飛来物英海事機関機雷接触で火災とイラン軍": 1796660495.578294,
+"核巡る対米協議イラン最高指導者の許可出ていない原子力庁長官": 1796660495.5850892,
+"米株は売り先行エヌビディア懸念でai株下落円は160円前半に上昇": 1796660495.592133
 },
 "recent": [
 {
@@ -4524,7 +4526,44 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "ホルムズ海峡でタンカーに飛来物、英海事機関 機雷接触で火災とイラン軍",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSGJVZmIwTHlEMlpNNTg4OGJCaHVzZXhENlYweGpSMGs2Sl9UMW1IM3RKZHBLWGI5WXp0RU9SWWg1WEFTMkFrTlhmRURBRnlNQUNsS3V0ckRnSzFSR0FReWVVdnFld042TGNvTWhLbm00NE04dTNNeDFOZjZ5OWYxODAzUkl4eXl5VmNiYm9ONA?oc=5",
+"ts": 1796659658,
+"key": "ホルムズ海峡でタンカーに飛来物英海事機関機雷接触で火災とイラン軍",
+"id": "n660495_0",
+"first_try": 1796660566.5829086
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "核巡る対米協議、イラン最高指導者の許可出ていない＝原子力庁長官",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmxNT1c2UlR6SnFSUjdMSUZEcTVZRlJGQk4weWFQNWhHS2FUcS1LYzFMMF96cjVLbnFjZUU0Q0w0amJ0MnhIdlRQTmhHR01sM1U3UnJobVBaa3R6cm1BUjUtSGxNR0NWX25iVEJVcDVDd19kanpwZU1sczNjc2RkS1BBSm1LUDhpU2dxTnNhUQ?oc=5",
+"ts": 1796659748,
+"key": "核巡る対米協議イラン最高指導者の許可出ていない原子力庁長官",
+"id": "n660495_1",
+"first_try": 1796660566.582915
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "米株は売り先行、エヌビディア懸念でAI株下落－円は160円前半に上昇",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPamJNRFc2b3RZNkR6cFJMajdMZDloRFNmTWFORTJJLWdCdEVseUItODN2YTNWdmREQjBJb1dwdThXLVR3Z2lZOTYtNVN1SVljT0tvXzE2Z2swYmUxQi1QQmlRamltNk5UeW5HSmozRmktWlZZZGNITG52YWVwd05HcDlXNWR1SUtnYmc?oc=5",
+"ts": 1796660108,
+"key": "米株は売り先行エヌビディア懸念でai株下落円は160円前半に上昇",
+"id": "n660495_2",
+"first_try": 1796660566.5829172
+}
+],
 "daily": {
 "date": "2026-12-08",
 "count": 1
@@ -4596,7 +4635,7 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -15486,7 +15525,7 @@
 },
 "20261208": {
 "sent": 1,
-"tri_fail": 1
+"tri_fail": 2
 }
 },
 "ideas_v": 2

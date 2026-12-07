@@ -1,10 +1,5 @@
 {
 "seen": {
-"株価一時1800円以上値下がり": 1796364698.1932118,
-"メタプラが資本配分方針変更ビットコイン保有の達成時期撤回": 1796364698.1996708,
-"タイｃｐｉ11月は前年比313％上昇予想下回る": 1796364698.2060618,
-"債券週間展望金利上昇圧力日米で利上げ観測財政懸念も重し": 1796364698.2127254,
-"毒殺されたプーチン批判派の夫あれから20年妻が語る怪物の脅威と西側の甘さ": 1796364698.2203605,
 "高級ブランドにコスパの波グッチは3割値下げ顧客7割価格に不満": 1796365296.906826,
 "米中間選挙民主党得票数が3割上回る反トランプうねり52年ぶり大差": 1796365296.9122891,
 "個人情報漏えい5億8000万件超にセキュリティー会社調査": 1796365296.9169466,
@@ -1643,17 +1638,10 @@
 "日本30年期国债收益率下跌30个基点至3980%": 1796623312.9751878,
 "2007hkstockprice&latestnews": 1796623312.9752743,
 "中国航空宇宙ショー開幕ステルス戦闘機など披露米将校らも参加": 1796623312.9822183,
-"米株の23時間取引が始動期待と懸念が交錯": 1796623312.9880843
+"米株の23時間取引が始動期待と懸念が交錯": 1796623312.9880843,
+"10年期日本国债收益率下跌15个基点至2735%": 1796623908.3626692
 },
 "recent": [
-{
-"id": "n451089_0",
-"ko": "SK하이닉스, 일본·미국에 AI R&D 센터 신설…일본 반도체 공급망 협력 강화",
-"gist": "SK하이닉스가 일본 반도체 공급망과의 협력을 강화하고 2027년 조직 개편의 일환으로 일본에 인공지능(AI) 관련 연구개발(R&D) 센터를 신설한다.",
-"ts": 1796451098.432141,
-"mid": 5677,
-"sent": true
-},
 {
 "id": "n451688_1",
 "ko": "한신 오타케 고타로, 1,500만 엔 인상된 1억 4,500만 엔에 재계약",
@@ -3672,14 +3660,14 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },

@@ -1,6 +1,5 @@
 {
 "seen": {
-"エヌビディア提携先中国政府が一部出資か軍と関係も報道": 1796404296.412682,
 "nyダウは一進一退ディフェンシブに買いnvidia株は大幅安": 1796404887.0902338,
 "トランプ氏g20サミットに｢プーチン氏は参加せず｣反発回避狙いか": 1796404887.0959847,
 "英bbc受信料netflix経由で徴収案に反発広がる米政権も懸念": 1796404887.1017892,
@@ -1580,7 +1579,10 @@
 "アクセンチュアが米州トップ解任社員との私的関係開示せず社内規定に違反": 1796661089.8207736,
 "コラム真珠湾攻撃から85年米国が忘れつつある第2次世界大戦の教訓": 1796661089.825147,
 "1721jsfxstockprice&latestnews": 1796661691.3993409,
-"エヌビディアのフアン氏半導体の中国流出巡り説明にずれ販売後の監視が新たな焦点に": 1796661691.4050364
+"エヌビディアのフアン氏半導体の中国流出巡り説明にずれ販売後の監視が新たな焦点に": 1796661691.4050364,
+"flxfbo": 1796663494.487891,
+"ｎｙタイムズ映画ｓｎｓを現金33億ドルで買収ライフスタイル事業拡充へ": 1796663494.493158,
+"米ｃｉａ長官の戦況認識に疑問情報の質を問題視ロシア大統領報道官": 1796663494.498337
 },
 "recent": [
 {
@@ -4517,7 +4519,44 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "FLXF.BO",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HcGMwN1FOUTF4TG9iU2JjdWIwOXFvQnFvUFBCMjBuS016MWFmYkkydzczNDJnSUI3emdxWGN6VlBoaEkxZEVTQ3Z3R1ZHM0lkNzg2MGNya2ZBUTNZeFNETXY4VjJNMVNEZ2dMdldFRFdHNE44Z3FpZnJuX3M?oc=5",
+"ts": 1796656957,
+"key": "flxfbo",
+"id": "n663494_0",
+"first_try": 1796663532.4456909
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "ＮＹタイムズ、映画ＳＮＳを現金3.3億ドルで買収 ライフスタイル事業拡充へ",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2t2bVBxVGw0OXE0UG9YLTBORmNZSU9fSS1mWkJkZFA5Q0dTTFZlU2tHX0s5SlR5elIxaXZ2UlRlbDdxNjZmODk1RVZIbk5YbUdfdmZxeGE5RnJqTmtpc0xXc2lGZHdGUjktRWUwTzRTb3NfcVY5X3lTMnRNa29TMkNxa0VNQjN3eEE?oc=5",
+"ts": 1796662092,
+"key": "ｎｙタイムズ映画ｓｎｓを現金33億ドルで買収ライフスタイル事業拡充へ",
+"id": "n663494_1",
+"first_try": 1796663532.4456947
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "米ＣＩＡ長官の戦況認識に疑問、情報の質を問題視＝ロシア大統領報道官",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdmhkdEtmbGloZk1BZElKNVMtQk1sMmRLdnNETFA3V3Q1VVJmOC12eXZLQ1VjWTdQUXlLOW1TMDcwV3FCQjVUa011dWN1dGJsaHRGOHV4VjRLNjRlSUh5OFh0blEtNnVGNVp6M2w4NGlHYjdsWFRSVEk0QVYzT0c3MGE3blVFdw?oc=5",
+"ts": 1796662748,
+"key": "米ｃｉａ長官の戦況認識に疑問情報の質を問題視ロシア大統領報道官",
+"id": "n663494_2",
+"first_try": 1796663532.4456964
+}
+],
 "daily": {
 "date": "2026-12-08",
 "count": 1
@@ -4589,14 +4628,14 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
@@ -15479,7 +15518,7 @@
 },
 "20261208": {
 "sent": 1,
-"tri_fail": 2
+"tri_fail": 3
 }
 },
 "ideas_v": 2

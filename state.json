@@ -1,8 +1,5 @@
 {
 "seen": {
-"nyダウは一進一退ディフェンシブに買いエヌビディアは大幅安": 1796398885.3274093,
-"603628shstockprice&latestnews": 1796398885.328403,
-"ｅｃｂ利上げ必要となる可能性インフレなお高過ぎ独連銀総裁": 1796398885.3325934,
 "米雇用統計就業者数減少に転じる市場予想下回り円高ドル安に": 1796399488.4652033,
 "高市下周或就防卫费总额表明立场": 1796399488.4687736,
 "エヌビディア11％急落ｓｅｃへの四半期報告提出延期見通し報道で": 1796400098.8836257,
@@ -1575,7 +1572,9 @@
 "powfstockprice&latestnews": 1796656914.8978107,
 "ハイパースケーラーはディフェンシブな投資先ゴールドマンの株式ストラテジスト": 1796656914.9032936,
 "ｉｃｃ加盟国米との対話方針を承認制裁緩和延期目指す": 1796656914.907777,
-"4586odxstockprice&latestnews": 1796657504.791162
+"4586odxstockprice&latestnews": 1796657504.791162,
+"6678jnxstockprice&latestnews": 1796658096.7231736,
+"対イラン紛争による米家計負担2340ドルに増加ムーディーズ推計": 1796658096.7282543
 },
 "recent": [
 {
@@ -4564,9 +4563,10 @@
 "deep-research-max-preview-04-2026",
 "deep-research-preview-04-2026"
 ],
-"checked": 1796587281.7833443,
+"checked": 0,
 "dead": {
-"gemini-2.5-flash": 1796586256.2946634
+"gemini-2.5-flash": 1796586256.2946634,
+"gemini-2.5-flash-lite": 1796658098.731304
 },
 "quota": {
 "15d41c6f|gemini-3.5-flash": "2026-12-07",
@@ -4590,7 +4590,7 @@
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
-"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 1,
+"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0

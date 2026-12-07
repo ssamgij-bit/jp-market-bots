@@ -1,7 +1,5 @@
 {
 "seen": {
-"8999jsfstockprice&latestnews": 1796427691.049956,
-"aglph": 1796427691.0527744,
 "1797stathkstockprice&latestnews": 1796428185.4959903,
 "ccwyfgtcstockprice&latestnews": 1796428904.3714788,
 "estczy": 1796429498.3741932,
@@ -1587,21 +1585,15 @@
 "高市首相動静2026年12月7日": 1796686300.1691554,
 "日本10月劳工现金收入同比36%预期38%前值46%": 1796686300.173493,
 "日本10月所有家庭支出同比14%预期23%前值68%": 1796686300.1778479,
-"日经指数期货在新加坡交易所开盘下跌565点报59080点": 1796686300.1823878
+"日经指数期货在新加坡交易所开盘下跌565点报59080点": 1796686300.1823878,
+"日本10月劳工现金收入同比36%预期38%前值46%日本10月所有家庭支出同比14%预期2": 1796686914.031656,
+"amundi对美债持中性偏微看跌立场对日债则关注日本政策利率触顶信号": 1796686914.0368984,
+"ecwdfpqstockprice&latestnews": 1796686914.0380816,
+"エヌビディア法務トップメガスピード審査で危険信号なかった": 1796686914.0429466,
+"基本給10カ月連続3%台の伸び日銀利上げ後押し実質賃金は大幅鈍化": 1796686914.0480907,
+"breakingviewscommentaryコラムテスラスペースｘと統合見送りで存在感低下かマスク帝国構図変化も": 1796686914.0548096
 },
 "recent": [
-{
-"id": "n514082_0",
-"ko": "REC.CHA 관련 시장 데이터",
-"gist": "일본 주식 시장 관련 데이터가 포함된 기사입니다.",
-"ts": 1796514084.1525226
-},
-{
-"id": "n514082_1",
-"ko": "칼럼: 인구 감소는 경제 파탄을 초래하는가, 일본의 경험에서 생각하다",
-"gist": "일본의 인구 감소가 경제에 미치는 영향과 시사점을 다룬 로이터 Breakingviews 칼럼.",
-"ts": 1796514084.1525304
-},
 {
 "id": "n517687_0",
 "ko": "스키 월드컵 점프 남자, 니카이도 렌 6위·고바야시 료유 8위",
@@ -4859,20 +4851,18 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 3,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },
-"alerted": [
-"로이터|https://news.google.com/rss/search"
-]
+"alerted": []
 },
 "week": [
 {

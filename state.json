@@ -1,7 +1,5 @@
 {
 "seen": {
-"jsdaccpstockprice&latestnews": 1796398294.7583106,
-"トランプ氏エプスタイン文書追加公開法案を検討へ自身の関与改めて否定": 1796398294.7635524,
 "nyダウは一進一退ディフェンシブに買いエヌビディアは大幅安": 1796398885.3274093,
 "603628shstockprice&latestnews": 1796398885.328403,
 "ｅｃｂ利上げ必要となる可能性インフレなお高過ぎ独連銀総裁": 1796398885.3325934,
@@ -1576,7 +1574,8 @@
 "maggieotte": 1796656914.897739,
 "powfstockprice&latestnews": 1796656914.8978107,
 "ハイパースケーラーはディフェンシブな投資先ゴールドマンの株式ストラテジスト": 1796656914.9032936,
-"ｉｃｃ加盟国米との対話方針を承認制裁緩和延期目指す": 1796656914.907777
+"ｉｃｃ加盟国米との対話方針を承認制裁緩和延期目指す": 1796656914.907777,
+"4586odxstockprice&latestnews": 1796657504.791162
 },
 "recent": [
 {
@@ -4591,7 +4590,7 @@
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
-"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
+"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 1,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0

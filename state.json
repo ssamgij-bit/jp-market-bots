@@ -1,7 +1,5 @@
 {
 "seen": {
-"ai新担忧致甲骨文信用风险创历史新高": 1796394699.4581254,
-"109シネマズ不正アクセス調査のため今月7日休館へ": 1796394699.4626007,
 "菊池寛賞北大路欣也さんや山岸凉子さんなど5人に贈られる": 1796395291.4694514,
 "公安調査庁係官2人を刑事裁判にアレフ調査で呼び鈴100回超": 1796395900.9422786,
 "卓球混合団体ワールドカップ日本は9戦全勝で準決勝へ": 1796395900.946833,
@@ -1578,7 +1576,14 @@
 "美联储数据显示12月4日美国有效联邦基金利率为389%当日交易规模为970亿美元；12月3日该利率同为389%": 1796652110.8393316,
 "9831tstockprice&latestnews": 1796652703.9076831,
 "ジェーンストリートaiクラウド大手のコアウィーブに30億ドル追加出資": 1796652703.912976,
-"トルコ系北キプロス議会選南との連邦支持派勝利協議再開に期待": 1796653293.4383974
+"トルコ系北キプロス議会選南との連邦支持派勝利協議再開に期待": 1796653293.4383974,
+"スピードスケートw杯吉田雪乃が4位軍司一冴9位": 1796653895.7459264,
+"7日の高市首相の動静": 1796653895.745938,
+"丰田汽车信贷公司任命tellisbethel为新任总裁兼ceocarlosgruebler接任cfo": 1796653895.7553425,
+"jaskiransingh": 1796653895.7606597,
+"aiweeklynvidiasbruisingweekencryptionwarningsinthespotlight": 1796653895.7702959,
+"usnsaweighingrestrictionsonaipoweredcryptographywork": 1796653895.7793906,
+"アンソロピックｃｅｏ米ａｉ開発の一方的停止に反対中国の参加が条件": 1796653895.7868803
 },
 "recent": [
 {
@@ -4505,8 +4510,68 @@
 "link": "https://www.nikkei.com/article/DGXZQOCB07ASS0X01C26A2000000/",
 "ts": 1796649960,
 "key": "トルコ系北キプロス議会選南との連邦支持派勝利協議再開に期待",
-"id": "n653293_0",
+"id": "n653895_0",
 "first_try": 1796653321.285371
+},
+{
+"source": "sina",
+"label": "신랑재경",
+"gn": false,
+"title": "丰田汽车信贷公司任命Tellis Bethel为新任总裁兼CEO，Carlos Gruebler接任CFO",
+"lead": "12月7日，丰田汽车信贷公司宣布，董事会任命现任高级副总裁兼首席财务官Tellis Bethel接替Alec Hagey，出任公司总裁、首席执行官及董事会主席，任命自2027年1月4日起生效。Bethel自2010年加入公司，曾担任丰田金融储蓄银行（TFSB）首席执行官，并在丰田汽车北美公司担任集团副总裁兼首席社会创新官。现任公司副总裁兼首席会计官Carlos Adrian Gruebler将接替Bethel出任首席财务官，并继续担任首席会计官。Gruebler此前曾担任TFSB副总裁兼首席财务官，并在加入丰田汽车信贷公司前任职于道明银行。",
+"link": "https://finance.sina.com.cn/7x24/?id=5264075",
+"ts": 1796653356.0,
+"key": "丰田汽车信贷公司任命tellisbethel为新任总裁兼ceocarlosgruebler接任cfo",
+"id": "n653895_1",
+"first_try": 1796653926.5556176
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "Jaskiran Singh",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3blhUYkpqU3pla0t4eVplUWN6UUpkR04wbnFTOC1qcnQwWEZMZTdZQkpqY1hMTi0zOFcybTF4dENXMjl5WVQtYkpxWnJoUWxVdlFmMWpuY1hCRzRtUmJ3?oc=5",
+"ts": 1796648780,
+"key": "jaskiransingh",
+"id": "n653895_2",
+"first_try": 1796653926.5556195
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "AI Weekly: Nvidia's bruising week, encryption warnings in the spotlight",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVmRHUkZyVHVmTjMyNHFZQW9xV0ljcXZSN01uTWNjM0k5RE9zSy1zZF8wbGVUZ3RTTXhOVEtzZ19QVzJ0cFBGdkZ4Rl93S2JNMlRrUlNzVXdtXzFRWGY4S09wY2tsUy1CY2hj?oc=5",
+"ts": 1796649525,
+"key": "aiweeklynvidiasbruisingweekencryptionwarningsinthespotlight",
+"id": "n653895_3",
+"first_try": 1796653926.5556207
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "US NSA weighing restrictions on AI-powered cryptography work",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YYmtwc1VJMTJGZThKWDJuV2lVa1RBMHJ6NUZDcTZOZUZaY21VTzNYNGZPcU1heWIzeGNUTkliMHMtRDNmMkdvVWg2MHZncHNrQ1huemNQdm9yaDJyRlluTFJjekpZOXJrNklF?oc=5",
+"ts": 1796649792,
+"key": "usnsaweighingrestrictionsonaipoweredcryptographywork",
+"id": "n653895_4",
+"first_try": 1796653926.5556214
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "アンソロピックＣＥＯ、米ＡＩ開発の一方的停止に反対 「中国の参加が条件」",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBaFRPYXhfM2d4YTUwQmFxZ3NXaTB3eTBVVFp2X1lidGl1YlBUOXdBcG9UWUp2eFhWQlptMm5BaW1QaXk3Q011Z0dLX1VRSFlDMkhETnlTLVFBUzJFRFlacFBJV01JNG9GQkJpMUF1YTZDVWdBaDU1UFdTSmdHOWM?oc=5",
+"ts": 1796652737,
+"key": "アンソロピックｃｅｏ米ａｉ開発の一方的停止に反対中国の参加が条件",
+"id": "n653895_5",
+"first_try": 1796653926.5556223
 }
 ],
 "daily": {
@@ -4580,15 +4645,15 @@
 },
 "version": 3,
 "health": {
-"llm": 1,
+"llm": 2,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
@@ -15469,7 +15534,7 @@
 "20261207": {
 "sent": 90,
 "nosum": 4,
-"tri_fail": 4
+"tri_fail": 5
 }
 },
 "ideas_v": 2

@@ -1,6 +1,5 @@
 {
 "seen": {
-"菊池寛賞北大路欣也さんや山岸凉子さんなど5人に贈られる": 1796395291.4694514,
 "公安調査庁係官2人を刑事裁判にアレフ調査で呼び鈴100回超": 1796395900.9422786,
 "卓球混合団体ワールドカップ日本は9戦全勝で準決勝へ": 1796395900.946833,
 "台湾危機既に経済有事レアアースが配給制になる日有識者12人分析": 1796395900.9518085,
@@ -4497,83 +4496,16 @@
 "ko": "중국, 장궈칭 부총리가 상하이시 당서기 겸임 보도",
 "gist": "중국 정부가 중대 규위 위반 조사설이 돌던 상하이시 최고 지도자 자리에 장궈칭 부총리를 겸임시키기로 했다고 NHK가 보도했다.",
 "ts": 1796652119.647062
+},
+{
+"id": "n654494_1",
+"ko": "도요타자동차신용회사, 텔리스 베셀 신임 사장 겸 CEO 임명",
+"gist": "도요타자동차신용회사는 이사회에서 텔리스 베셀 수석부사장 겸 CFO를 신임 사장 겸 CEO로 임명하고 카를로스 그루블러를 새 CFO로 선임했다.",
+"ts": 1796654537.8436997
 }
 ],
 "digest": [],
-"pending": [
-{
-"source": "nikkei",
-"label": "니케이",
-"gn": false,
-"title": "トルコ系「北キプロス」議会選、南との連邦支持派勝利　協議再開に期待",
-"lead": "【イスタンブール=共同】地中海の分断国家キプロスの北側、トルコ系の北キプロス・トルコ共和国（トルコのみ国家承認）で6日、議会選（定数50）が実施された。地元メディアが伝えた暫定開票結果によると、南側にあるギリシャ系のキプロス共和国との連邦制を支持する最大野党「共和国トルコ党」が得票率約40%を得て第1党になった。2022年の前回選より7議席増やし、25議席を獲得した。昨年10月の大統領選でも",
-"link": "https://www.nikkei.com/article/DGXZQOCB07ASS0X01C26A2000000/",
-"ts": 1796649960,
-"key": "トルコ系北キプロス議会選南との連邦支持派勝利協議再開に期待",
-"id": "n653895_0",
-"first_try": 1796653321.285371
-},
-{
-"source": "sina",
-"label": "신랑재경",
-"gn": false,
-"title": "丰田汽车信贷公司任命Tellis Bethel为新任总裁兼CEO，Carlos Gruebler接任CFO",
-"lead": "12月7日，丰田汽车信贷公司宣布，董事会任命现任高级副总裁兼首席财务官Tellis Bethel接替Alec Hagey，出任公司总裁、首席执行官及董事会主席，任命自2027年1月4日起生效。Bethel自2010年加入公司，曾担任丰田金融储蓄银行（TFSB）首席执行官，并在丰田汽车北美公司担任集团副总裁兼首席社会创新官。现任公司副总裁兼首席会计官Carlos Adrian Gruebler将接替Bethel出任首席财务官，并继续担任首席会计官。Gruebler此前曾担任TFSB副总裁兼首席财务官，并在加入丰田汽车信贷公司前任职于道明银行。",
-"link": "https://finance.sina.com.cn/7x24/?id=5264075",
-"ts": 1796653356.0,
-"key": "丰田汽车信贷公司任命tellisbethel为新任总裁兼ceocarlosgruebler接任cfo",
-"id": "n653895_1",
-"first_try": 1796653926.5556176
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "Jaskiran Singh",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3blhUYkpqU3pla0t4eVplUWN6UUpkR04wbnFTOC1qcnQwWEZMZTdZQkpqY1hMTi0zOFcybTF4dENXMjl5WVQtYkpxWnJoUWxVdlFmMWpuY1hCRzRtUmJ3?oc=5",
-"ts": 1796648780,
-"key": "jaskiransingh",
-"id": "n653895_2",
-"first_try": 1796653926.5556195
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "AI Weekly: Nvidia's bruising week, encryption warnings in the spotlight",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVmRHUkZyVHVmTjMyNHFZQW9xV0ljcXZSN01uTWNjM0k5RE9zSy1zZF8wbGVUZ3RTTXhOVEtzZ19QVzJ0cFBGdkZ4Rl93S2JNMlRrUlNzVXdtXzFRWGY4S09wY2tsUy1CY2hj?oc=5",
-"ts": 1796649525,
-"key": "aiweeklynvidiasbruisingweekencryptionwarningsinthespotlight",
-"id": "n653895_3",
-"first_try": 1796653926.5556207
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "US NSA weighing restrictions on AI-powered cryptography work",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YYmtwc1VJMTJGZThKWDJuV2lVa1RBMHJ6NUZDcTZOZUZaY21VTzNYNGZPcU1heWIzeGNUTkliMHMtRDNmMkdvVWg2MHZncHNrQ1huemNQdm9yaDJyRlluTFJjekpZOXJrNklF?oc=5",
-"ts": 1796649792,
-"key": "usnsaweighingrestrictionsonaipoweredcryptographywork",
-"id": "n653895_4",
-"first_try": 1796653926.5556214
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "アンソロピックＣＥＯ、米ＡＩ開発の一方的停止に反対 「中国の参加が条件」",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBaFRPYXhfM2d4YTUwQmFxZ3NXaTB3eTBVVFp2X1lidGl1YlBUOXdBcG9UWUp2eFhWQlptMm5BaW1QaXk3Q011Z0dLX1VRSFlDMkhETnlTLVFBUzJFRFlacFBJV01JNG9GQkJpMUF1YTZDVWdBaDU1UFdTSmdHOWM?oc=5",
-"ts": 1796652737,
-"key": "アンソロピックｃｅｏ米ａｉ開発の一方的停止に反対中国の参加が条件",
-"id": "n653895_5",
-"first_try": 1796653926.5556223
-}
-],
+"pending": [],
 "daily": {
 "date": "2026-12-07",
 "count": 90
@@ -4645,14 +4577,14 @@
 },
 "version": 3,
 "health": {
-"llm": 2,
+"llm": 0,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,

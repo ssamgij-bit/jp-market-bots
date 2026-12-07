@@ -1597,7 +1597,11 @@
 "iwyymu": 1796643697.5025096,
 "ロシアが英金融街破壊を画策訪英のゼレンスキー氏が警告": 1796643697.5072339,
 "イラン外相9日にイラク訪問2国間関係強化など協議へ": 1796643697.5118115,
-"ユーロ圏12月投資家心理指数が低下ドイツが再び足かせ": 1796643697.5164657
+"ユーロ圏12月投資家心理指数が低下ドイツが再び足かせ": 1796643697.5164657,
+"防災庁内水氾濫で安全な場所にとどまることも呼びかけへ": 1796644288.0842469,
+"6歳男児死亡事件叔父に懲役30年を求刑神戸地裁": 1796644288.0886903,
+"瑞穗将美光科技目标价从1400美元下调至1100美元": 1796644288.0932815,
+"中国来年は積極財政で産業体系近代化共産党政治局が表明": 1796644288.0979335
 },
 "recent": [
 {
@@ -4457,6 +4461,12 @@
 "ts": 1796643091.6098275,
 "mid": 5808,
 "sent": true
+},
+{
+"id": "n644288_0",
+"ko": "방재청, 내수범람 시 '안전한 장소에 머물기' 피난 행동으로 독려 방침",
+"gist": "일본 방재청이 치바 호우 등에서 잇따른 내수범람 시 이동이 위험할 수 있어 안전한 장소에 머무는 것도 피난 행동으로 권고하기로 했다.",
+"ts": 1796644290.3672972
 }
 ],
 "digest": [],
@@ -4539,10 +4549,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

@@ -1,7 +1,5 @@
 {
 "seen": {
-"o2060otstockprice&latestnews": 1796482886.3254209,
-"chiranjitojha": 1796482886.3282793,
 "mielypk": 1796483483.9040918,
 "中国海警局の船2隻尖閣諸島沖で日本の領海に侵入": 1796484091.6725218,
 "6838hkstockprice&latestnews": 1796484091.6726608,
@@ -5318,8 +5316,8 @@
 "digest": [],
 "pending": [],
 "daily": {
-"date": "2026-12-08",
-"count": 101
+"date": "2026-12-09",
+"count": 0
 },
 "last_digest": "2026-10-06 1545",
 "model": {
@@ -5392,8 +5390,8 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

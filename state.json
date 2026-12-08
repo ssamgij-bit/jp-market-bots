@@ -1,7 +1,5 @@
 {
 "seen": {
-"futuostockprice&latestnews": 1796488285.8293312,
-"dpnscjkstockprice&latestnews": 1796488285.8293912,
 "ononth": 1796488884.4429965,
 "8336jnxstockprice&latestnews": 1796488884.443049,
 "2hrsgstockprice&latestnews": 1796488884.4430861,
@@ -5342,7 +5340,7 @@
 "link": "https://www.nikkei.com/article/DGXZQOKC08C730Y6A201C2000000/",
 "ts": 1796743329,
 "key": "ボクシング昼田瑞希24日ドバイで8度目防衛戦",
-"id": "n746887_0",
+"id": "n747503_0",
 "first_try": 1796746943.9560032
 },
 {
@@ -5354,7 +5352,7 @@
 "link": "https://www.nikkei.com/article/DGXZQOFL08C680Y6A201C2000000/",
 "ts": 1796743691,
 "key": "nyダウが反発で始まるai関連の一角に買いnvidia株は横ばい",
-"id": "n746888_1",
+"id": "n747503_1",
 "first_try": 1796746943.9560087
 },
 {
@@ -5366,7 +5364,7 @@
 "link": "https://www.nikkei.com/article/DGXZQOGR08BZM0Y6A201C2000000/",
 "ts": 1796745629,
 "key": "英国が16歳未満のsns利用禁止27年5月から違反なら事業者に罰金",
-"id": "n746888_2",
+"id": "n747503_2",
 "first_try": 1796746943.9560113
 },
 {
@@ -5378,7 +5376,7 @@
 "link": "https://finance.sina.com.cn/7x24/?id=5266358",
 "ts": 1796746619.0,
 "key": "市场消息日本计划允许企业在将出售业务所得用于新收购或投资的前提下递延缴纳该笔出售收益对应的八成税款该项措施预计",
-"id": "n746889_3",
+"id": "n747503_3",
 "first_try": 1796746943.9560125
 },
 {
@@ -5390,7 +5388,7 @@
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb0RpVDhKY3h5Q2M1V0JpT2poWmVxLUhBZEVBNUhpWFpzb2Z6SFlCZ2FETTJaVndDWXA2Yl94Q2NrUkxrVWhSS1pOUlh3eTJmY2JiSXd3bkhhaEF1VmlucTRhVVNaall6SlEzYVZ0WUVuenB6M0xuNGs4Rkl5RTdZZGk5bU1Mcmg2ZXVwLU13?oc=5",
 "ts": 1796743434,
 "key": "ベッセント長官対イラン制裁の強化警告攻撃なら壊滅的な報復",
-"id": "n746889_4",
+"id": "n747503_4",
 "first_try": 1796746943.9560137
 }
 ],
@@ -5463,15 +5461,15 @@
 },
 "version": 3,
 "health": {
-"llm": 1,
+"llm": 2,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
@@ -15592,7 +15590,7 @@
 },
 "20261209": {
 "sent": 1,
-"tri_fail": 1
+"tri_fail": 2
 }
 },
 "ideas_v": 2

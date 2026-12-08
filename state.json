@@ -1,6 +1,5 @@
 {
 "seen": {
-"unbpstockprice&latestnews": 1796472689.5034494,
 "藤本佳則不調のラウンドでも連日の65で2位浮上日本シリーズjt杯": 1796473293.909236,
 "バレーsvリーグ名古屋が11勝目saga久光は群馬下す": 1796473293.9138606,
 "天皇陛下日本山岳会の会合に出席会員番号は10001番": 1796473293.918386,
@@ -2019,7 +2018,8 @@
 "瑞穗将coreweave的目标价从68美元下调至60美元": 1796730086.7390754,
 "中钢协11月下旬全国日产粗钢225万吨环比下降36%": 1796730698.762332,
 "福岡駐輪場刺殺事件前約1週間に母親から10万円以上振り込み": 1796730698.7671964,
-"日妆巨头将关停在中国最后一家自有工厂": 1796730698.771113
+"日妆巨头将关停在中国最后一家自有工厂": 1796730698.771113,
+"ｎｙ地下鉄の駅で中国系男性が暴行を受け死亡利用客から不安と怒りの声": 1796731895.6387348
 },
 "recent": [
 {
@@ -5364,12 +5364,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

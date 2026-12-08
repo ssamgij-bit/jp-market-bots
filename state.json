@@ -1,8 +1,5 @@
 {
 "seen": {
-"神奈川横須賀の住宅で火事1人暮らしの70歳の男性死亡": 1796440294.5858226,
-"米エヌビディア内部統制に重大不備四半期報告書提出できず": 1796440294.5903776,
-"mnfsypk%5ee21stockprice&latestnews": 1796440294.5905387,
 "伊藤洋輝は終盤に出場チームは勝利サッカードイツ1部": 1796440906.7500656,
 "スピードスケートw杯女子1000で山田梨央11位": 1796440906.7544982,
 "トランプ米大統領大リーグのロックアウト介入の可能性": 1796440906.7589633,
@@ -1717,39 +1714,16 @@
 "日本投資家の独ソブリン債買越額が1年8カ月ぶり高水準フランス逃避": 1796698902.8989458,
 "中国輸出11月302％増貿易黒字は年初来で過去最高116兆ドル": 1796698902.9040015,
 "スリランカ当局サイバー犯罪容疑などで外国人120人を捜査": 1796698902.9088953,
-"東京株式市場前引け日経平均は続落半導体関連株が下げ主導一巡後は下げ渋り": 1796698902.9142544
+"東京株式市場前引け日経平均は続落半導体関連株が下げ主導一巡後は下げ渋り": 1796698902.9142544,
+"井林国交相空港運用ただちに影響与えず麻生コンクリ問題で": 1796699509.6030746,
+"株価値下がり半導体関連に売り注文": 1796699509.6036677,
+"日本民间组织将举行集会反对修订安保三文件": 1796699509.6078734,
+"メキシコ賃上げ政策継続なら物価上昇圧力に中銀副総裁が警告": 1796699509.6128373,
+"サッカーミランのラビオが左太もも負傷10日後に再検査": 1796699509.6175733,
+"フランス富豪ボロレ氏裁判所で男に平手打ちされる港湾契約に絡む贈賄罪の公判初日": 1796699509.6232207,
+"中国の貿易黒字1～11月に116兆ドル昨年の過去最高に迫る成長の輸出依存一段と": 1796699509.6287882
 },
 "recent": [
-{
-"id": "n545287_2",
-"ko": "호후 요미우리 마라톤, 안도 유카 여자 우승… MGC 출전권 획득",
-"gist": "안도 유카가 호후 요미우리 마라톤에서 우승을 차지하며 2028 로스앤젤레스 올림픽 대표선발전 출전권을 획득했다.",
-"ts": 1796545291.8326707
-},
-{
-"id": "n545287_3",
-"ko": "가와사키중공업, 지하 셸터용 환기장치 2027년도 실용화 목표…유해물질 제거 대응",
-"gist": "가와사키중공업이 화생방 및 핵오염에 대응하는 지하쉘터용 환기장치를 2027년도에 실용화할 예정이다.",
-"ts": 1796545291.832684,
-"mid": 5714,
-"sent": true
-},
-{
-"id": "n545288_4",
-"ko": "자민당, 정부계 금융기관에 스타트업 투융자 확대 요청 제언안 마련",
-"gist": "자민당이 스타트업 육성을 위해 정부계 금융기관이 대규모 성장 자금을 공급하도록 촉구하는 제언안을 정리했다.",
-"ts": 1796545291.8326871,
-"mid": 5715,
-"sent": true
-},
-{
-"id": "n545288_5",
-"ko": "일본 여야 '비핵 3원칙' 예외 규정 논란…안보 3문서 연내 개정 앞두고 공방",
-"gist": "일본 여야 정책 책임자들이 안보 3문서 개정 시 비핵 3원칙의 예외 적용 가능성을 두고 TV 토론에서 격돌했다.",
-"ts": 1796545291.8326886,
-"mid": 5716,
-"sent": true
-},
 {
 "id": "n546490_0",
 "ko": "일본 방위대신 고이즈미 진지로의 아내가 운전 중 아들과 경비원을 치어 부상을 입힘",
@@ -4981,143 +4955,34 @@
 "ts": 1796698301.0906146,
 "mid": 5856,
 "sent": true
+},
+{
+"id": "n699509_1",
+"ko": "자민당 하기우다 간사장대행, 소비세 감세 법안 관련 야당 및 무소속 의원에 협조 요청",
+"gist": "자민당의 하기우다 간사장대행이 식료품 소비세 감세 법안 통과를 위해 참의원에서 야당과 무소속 의원들을 대상으로 설득 작업을 벌이고 있다.",
+"ts": 1796699526.9723594
+},
+{
+"id": "n699509_2",
+"ko": "렌고, 전국 일제 전화 상담 실시… 장시간 노동 삭감 목표",
+"gist": "일본 노동조합 총연합회가 인력 부족 속에서 장시간 노동 문제를 해결하기 위해 모든 근로자를 대상으로 전국 일제 전화 상담을 진행한다.",
+"ts": 1796699526.9723625
+},
+{
+"id": "n699509_11",
+"ko": "이바시 국토교통상 '아소 콘크리트 문제, 공항 운영에 즉각적인 영향은 없다'",
+"gist": "기준 미달 레미콘 사용 논란과 관련해 후쿠오카 공항 건설 현장에 쓰인 자재가 공항 운영에는 즉각적인 지장을 주지 않는다고 밝혔다.",
+"ts": 1796699526.9723654
+},
+{
+"id": "n699509_12",
+"ko": "일본 민간단체 집회 개최, '안보 3문서' 개정 반대",
+"gist": "일본 평화위원회가 정부의 안보 3문서 개정과 군비 확장 움직임에 반대하는 전국 일제 행동 집회를 개최한다.",
+"ts": 1796699526.9723663
 }
 ],
 "digest": [],
-"pending": [
-{
-"source": "nhk",
-"label": "NHK",
-"gn": false,
-"title": "陸自隊員「私的な訓練」参加後に死亡 体に多数の傷 警察が捜査",
-"lead": "長野県松本市でことし9月、陸上自衛隊の20代の隊員が「私的な訓練」と称したほかの隊員らとの集まりに参加し、その後、死亡していたことが分かりました。体にはむちや竹刀によるものとみられる多数の傷があり、警…",
-"link": "https://news.web.nhk/newsweb/na/nd-20261208de88075",
-"ts": 1796698242,
-"key": "陸自隊員私的な訓練参加後に死亡体に多数の傷警察が捜査",
-"id": "n698902_0",
-"first_try": 1796698995.884096
-},
-{
-"source": "nhk",
-"label": "NHK",
-"gn": false,
-"title": "自民 萩生田幹事長代行 消費税減税法案 野党や無所属働きかけ",
-"lead": "食料品の消費税減税関連法案をめぐり、自民党の萩生田幹事長代行は、参議院では与党が本会議で過半数に達していないのに加え、法案を審議する特別委員会でも少数の状況にあるとして、野党や無所属の議員への働きかけ…",
-"link": "https://news.web.nhk/newsweb/na/nd-20261208de88202",
-"ts": 1796698325,
-"key": "自民萩生田幹事長代行消費税減税法案野党や無所属働きかけ",
-"id": "n698902_1",
-"first_try": 1796698995.884101
-},
-{
-"source": "nhk",
-"label": "NHK",
-"gn": false,
-"title": "連合が全国一斉電話相談 長時間労働削減へ",
-"lead": "人手不足などを背景にさまざまな現場で長時間労働が課題となる中、すべての働く人を対象にした全国一斉の電話相談が行われています。",
-"link": "https://news.web.nhk/newsweb/na/nd-20261208de88184",
-"ts": 1796698472,
-"key": "連合が全国一斉電話相談長時間労働削減へ",
-"id": "n698902_2",
-"first_try": 1796698995.8841028
-},
-{
-"source": "nhk",
-"label": "NHK",
-"gn": false,
-"title": "福岡 駐輪場刺殺事件 奪った現金で逃走時にカーディガン購入か",
-"lead": "福岡市の駐輪場で管理人の男性が殺害された事件で、強盗殺人の疑いで逮捕された容疑者が事件の直後、近くの商業施設でカーディガンなどを購入した際、現金で支払っていたことが警察への取材で分かりました。警察は、…",
-"link": "https://news.web.nhk/newsweb/na/nd-20261208de88207",
-"ts": 1796698628,
-"key": "福岡駐輪場刺殺事件奪った現金で逃走時にカーディガン購入か",
-"id": "n698902_3",
-"first_try": 1796698995.8841035
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "Eisenkot faces 'toughest job on the planet' if Israeli PM, says analyst",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jS0JSZHhoTEZrUTZHbXZtbmgwakhRbWZ6WV90Y08yOWk5RTRaQ21oM01LMGVZMlllbENPMEpkWFVjRHhRX1hJNXgtUjNSdXFWWExBZmE1ckR5REd2WEE1X0J3dlJCQk51R3d4UzZ2ampmZnVZSG5tRElPNklDQQ?oc=5",
-"ts": 1796691783,
-"key": "eisenkotfacestoughestjobontheplanetifisraelipmsaysanalyst",
-"id": "n698902_4",
-"first_try": 1796698995.884104
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "0LR0.L",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGQ1NGxTSlVQRmZxMHRJMVdweEU4aXhDY2VQdWNyTFFxa1NERFQ3ZWRWV2pPa3dobVNOR1AzRTNvZmpuT3hZLTlBLTlzYTQ3QmpDdWVRQnpJTEJZZjFfSVNfY21LNUhidl8wazc5RExjdURaN092cTZvd01mUlZaMjE5YkJ3TkpDbUE?oc=5",
-"ts": 1796693377,
-"key": "0lr0l",
-"id": "n698902_5",
-"first_try": 1796698995.8841047
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "NTU.AX",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hT0FLQzNsOERxQkU4UWlwNlZkZVg5YUtvTlZyc0JiUHh1Q3hOMjdyZFZZYThBMGpDVWUtZHlNQ1B0bUJnbGhTVzBnVk1iY2dkb2dQZFpkckY0ek1jMFJybg?oc=5",
-"ts": 1796694922,
-"key": "ntuax",
-"id": "n698902_6",
-"first_try": 1796698995.8841052
-},
-{
-"source": "bloomberg",
-"label": "블룸버그",
-"gn": true,
-"title": "日本投資家の独ソブリン債買越額が1年8カ月ぶり高水準、フランス逃避",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNm9aTTZnN3ZxeFRjbHVUWG85anNwd2JtaXVQLVcxd3BxTUtMTGd1WnZjWDI0Z1R5TkZENTZyUjZxRlBpaHhDMGJxalU1RFBsaXEzek1NR0h5R0hZVDZKQWhTNl94V2VBTEJvU3UtUTZlbkZhUHhTYVlXVTdKWVpiSkNyVjdCRVdXbVJtTjVR?oc=5",
-"ts": 1796698080,
-"key": "日本投資家の独ソブリン債買越額が1年8カ月ぶり高水準フランス逃避",
-"id": "n698902_7",
-"first_try": 1796698995.884106
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "中国輸出、11月30.2％増 貿易黒字は年初来で過去最高1.16兆ドル",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGVmNUFnRFhRXzZmSXBKN2twMFdlYWdQSFFPc1Z2UHc4UDUxOFp4VUpSVUlMLVA0ZFVQTWFZZ1FsbkNFWEZNR0hXRHM1NXBRaTlXV1NHdFVpNkVNazgwdVJLeFZzLUxKZlNFUjljU2x0MU1GVWs2cFZVcXJpYldHYzNfdmM3QQ?oc=5",
-"ts": 1796698416,
-"key": "中国輸出11月302％増貿易黒字は年初来で過去最高116兆ドル",
-"id": "n698902_8",
-"first_try": 1796698995.8841066
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "スリランカ当局、サイバー犯罪容疑などで外国人120人を捜査",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOV96bkROWmRoaWs2MnBwRHRKSUdScEpBMzdKX0dLd1RiMGxSMDlvQ2R1allfTnBpN2pUb0tNSkt2VHl5MTNkSmRVanFkTVRmeEZqRFpNajFpb0FNWVNEeUVIcGlnQW9OSHlRNkFsVHUtYnVPUnZtdEcwZi16cGJLZXdkbw?oc=5",
-"ts": 1796698507,
-"key": "スリランカ当局サイバー犯罪容疑などで外国人120人を捜査",
-"id": "n698902_9",
-"first_try": 1796698995.8841074
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "東京株式市場・前引け＝日経平均は続落、半導体関連株が下げ主導 一巡後は下げ渋り",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmFkMXdtbTNNbjZ6aWNua0hBbmxnTzR3WVBQMXVrdXZJM3VUMk1iQXpMUUJMUGpNRnpIc0JlRmFVLVpwX25FT2JKZjhCTE9GT3JOenU3WXFZS1lwTXNEZC1HT1Njb0IyMVVjOWhnNC1HWDVVbmVfVzI2Rjg0MEF4QWF6OS1mdw?oc=5",
-"ts": 1796698663,
-"key": "東京株式市場前引け日経平均は続落半導体関連株が下げ主導一巡後は下げ渋り",
-"id": "n698902_10",
-"first_try": 1796698995.884108
-}
-],
+"pending": [],
 "daily": {
 "date": "2026-12-08",
 "count": 35
@@ -5194,7 +5059,7 @@
 },
 "version": 3,
 "health": {
-"llm": 1,
+"llm": 0,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,

@@ -1,7 +1,5 @@
 {
 "seen": {
-"intcdf": 1796492490.4229262,
-"000815zkhstockprice&latestnews": 1796492490.4229562,
 "企業ニュース最新情報と分析ブルームバーグ": 1796493090.5996037,
 "ろうけつ染めに海外富裕層夢中しょうび苑ののれんカルティエも採用": 1796495486.9671588,
 "花王のアタック洗剤といえば想起1位の裏側p&gと競う": 1796495486.9716284,
@@ -2073,7 +2071,8 @@
 "全国の大学2割一般選抜縮小する2040年度方針": 1796751100.1679003,
 "世界の資金獲得競争が激化へ高齢化対応やai投資拡大が背景iif": 1796751100.1730368,
 "情報box28年米大統領選共和党候補乱立の様相中間選挙大敗で路線論争": 1796751100.1783175,
-"米エヌビディア技術の中国転送巡り1人起訴メガスピード代行か": 1796751100.1832337
+"米エヌビディア技術の中国転送巡り1人起訴メガスピード代行か": 1796751100.1832337,
+"gaelenmorse": 1796751694.505215
 },
 "recent": [
 {
@@ -5424,10 +5423,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

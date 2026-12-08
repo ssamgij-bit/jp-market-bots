@@ -1,8 +1,5 @@
 {
 "seen": {
-"sk海力士将在日本新设ai研发中心": 1796451089.0442457,
-"6867jpyjpx": 1796451089.0475168,
-"トランプ氏ウォルツ国連大使をホワイトハウス報道官に起用中間選挙大敗後の要職人事": 1796451089.0530362,
 "米f16戦闘機ホルムズ海峡周辺で撃墜かイランと緊張高まる恐れ": 1796451688.7551332,
 "阪神大竹耕太郎fa小島和哉と切磋琢磨1500万円増で更改": 1796451688.75981,
 "sk日本や米台に半導体研究拠点計画高度人材を現地採用増": 1796451688.7643871,
@@ -1815,7 +1812,9 @@
 "政治局会议释放2027年八大关键信号": 1796709682.5081067,
 "8年前の富山の交番襲撃2人殺害事件で死刑判決30歳元自衛官に": 1796709682.5121555,
 "日本拟动用外汇特别账户盈余为减税及国防开支筹措资金": 1796709682.5158916,
-"企業狙ったサイバー攻撃世界各地で続く豪スーパー最大手も標的に": 1796709682.52004
+"企業狙ったサイバー攻撃世界各地で続く豪スーパー最大手も標的に": 1796709682.52004,
+"日本半导体厂商rohm推出超小型硅电容器": 1796710326.5276399,
+"中国貿易黒字111月で過去最高116兆ドルａｉ需要が輸出支援": 1796710326.5326803
 },
 "recent": [
 {
@@ -5188,14 +5187,14 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
-"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 1,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },

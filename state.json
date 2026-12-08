@@ -1,6 +1,5 @@
 {
 "seen": {
-"3628tahzstockprice&latestnews": 1796472087.564422,
 "unbpstockprice&latestnews": 1796472689.5034494,
 "藤本佳則不調のラウンドでも連日の65で2位浮上日本シリーズjt杯": 1796473293.909236,
 "バレーsvリーグ名古屋が11勝目saga久光は群馬下す": 1796473293.9138606,
@@ -5365,7 +5364,7 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
@@ -5379,20 +5378,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796039739.5679212,
-"ko": "닛산, 멕시코 조립 공장을 빈패스트에 매각할 계획",
-"gist": "닛산이 멕시코 조립공장을 베트남 빈패스트에 매각한다는 시장 소식이 전해졌다.",
-"b": [
-"시장 소식에 따르면 닛산 자동차가 멕시코에 위치한 조립 공장을 베트남 전기차 업체 빈패스트(VinFast)에 매각할 예정임.",
-"이번 조치는 닛산의 글로벌 생산 거점 효율화 및 자산 최적화 전략의 일환으로 분석됨."
-],
-"ins": "(추정) 비효율 자산 매각을 통한 재무 구조 개선은 긍정적이나, 북미 시장 공급망의 핵심인 멕시코 생산 거점 축소가 향후 물류 비용 증가나 시장 대응력 약화로 이어질 리스크가 있음.",
-"cos": "",
-"url": "https://finance.sina.com.cn/7x24/?id=5248119",
-"src": "신랑재경",
-"score": 4
-},
 {
 "ts": 1796041330.913097,
 "ko": "도쿄증권거래소 REIT 지수, MSCI의 니폰빌딩펀드 제외 영향에 2년 만의 최저치 기록",

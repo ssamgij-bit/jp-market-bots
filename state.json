@@ -1,9 +1,5 @@
 {
 "seen": {
-"神奈川横須賀の住宅で火事1人死亡1人暮らしの男性か": 1796439687.8784778,
-"群馬館林2階建て住宅で火事1人死亡": 1796439687.8839488,
-"政府社会支えるエッセンシャルサービスにai導入加速へ": 1796439687.8905144,
-"米軍f16戦闘機がホルムズ海峡付近で墜落操縦士救助イラン軍による撃墜の可能性も": 1796439687.8984053,
 "神奈川横須賀の住宅で火事1人暮らしの70歳の男性死亡": 1796440294.5858226,
 "米エヌビディア内部統制に重大不備四半期報告書提出できず": 1796440294.5903776,
 "mnfsypk%5ee21stockprice&latestnews": 1796440294.5905387,
@@ -1709,7 +1705,19 @@
 "揺れる防衛の定義安保関連経費の対象拡大へ米国の増額圧力で苦慮": 1796697697.2946405,
 "日本据悉拟将能源粮食安全及ai新纳入防卫支出统计范围": 1796698295.6577203,
 "米予算不成立ならウクライナ支援停止欧州から米軍撤退も文書": 1796698295.6626105,
-"ｆ１フェルスタッペン二度と触らない26年型マシンとの別れ喜ぶ": 1796698295.667552
+"ｆ１フェルスタッペン二度と触らない26年型マシンとの別れ喜ぶ": 1796698295.667552,
+"陸自隊員私的な訓練参加後に死亡体に多数の傷警察が捜査": 1796698902.863962,
+"自民萩生田幹事長代行消費税減税法案野党や無所属働きかけ": 1796698902.868697,
+"連合が全国一斉電話相談長時間労働削減へ": 1796698902.8727124,
+"福岡駐輪場刺殺事件奪った現金で逃走時にカーディガン購入か": 1796698902.8776307,
+"eisenkotfacestoughestjobontheplanetifisraelipmsaysanalyst": 1796698902.884126,
+"zelenskiycallsontheustochangeitsattitudetowardsputin": 1796698902.8876972,
+"0lr0l": 1796698902.8906968,
+"ntuax": 1796698902.8937385,
+"日本投資家の独ソブリン債買越額が1年8カ月ぶり高水準フランス逃避": 1796698902.8989458,
+"中国輸出11月302％増貿易黒字は年初来で過去最高116兆ドル": 1796698902.9040015,
+"スリランカ当局サイバー犯罪容疑などで外国人120人を捜査": 1796698902.9088953,
+"東京株式市場前引け日経平均は続落半導体関連株が下げ主導一巡後は下げ渋り": 1796698902.9142544
 },
 "recent": [
 {
@@ -4976,7 +4984,140 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "nhk",
+"label": "NHK",
+"gn": false,
+"title": "陸自隊員「私的な訓練」参加後に死亡 体に多数の傷 警察が捜査",
+"lead": "長野県松本市でことし9月、陸上自衛隊の20代の隊員が「私的な訓練」と称したほかの隊員らとの集まりに参加し、その後、死亡していたことが分かりました。体にはむちや竹刀によるものとみられる多数の傷があり、警…",
+"link": "https://news.web.nhk/newsweb/na/nd-20261208de88075",
+"ts": 1796698242,
+"key": "陸自隊員私的な訓練参加後に死亡体に多数の傷警察が捜査",
+"id": "n698902_0",
+"first_try": 1796698995.884096
+},
+{
+"source": "nhk",
+"label": "NHK",
+"gn": false,
+"title": "自民 萩生田幹事長代行 消費税減税法案 野党や無所属働きかけ",
+"lead": "食料品の消費税減税関連法案をめぐり、自民党の萩生田幹事長代行は、参議院では与党が本会議で過半数に達していないのに加え、法案を審議する特別委員会でも少数の状況にあるとして、野党や無所属の議員への働きかけ…",
+"link": "https://news.web.nhk/newsweb/na/nd-20261208de88202",
+"ts": 1796698325,
+"key": "自民萩生田幹事長代行消費税減税法案野党や無所属働きかけ",
+"id": "n698902_1",
+"first_try": 1796698995.884101
+},
+{
+"source": "nhk",
+"label": "NHK",
+"gn": false,
+"title": "連合が全国一斉電話相談 長時間労働削減へ",
+"lead": "人手不足などを背景にさまざまな現場で長時間労働が課題となる中、すべての働く人を対象にした全国一斉の電話相談が行われています。",
+"link": "https://news.web.nhk/newsweb/na/nd-20261208de88184",
+"ts": 1796698472,
+"key": "連合が全国一斉電話相談長時間労働削減へ",
+"id": "n698902_2",
+"first_try": 1796698995.8841028
+},
+{
+"source": "nhk",
+"label": "NHK",
+"gn": false,
+"title": "福岡 駐輪場刺殺事件 奪った現金で逃走時にカーディガン購入か",
+"lead": "福岡市の駐輪場で管理人の男性が殺害された事件で、強盗殺人の疑いで逮捕された容疑者が事件の直後、近くの商業施設でカーディガンなどを購入した際、現金で支払っていたことが警察への取材で分かりました。警察は、…",
+"link": "https://news.web.nhk/newsweb/na/nd-20261208de88207",
+"ts": 1796698628,
+"key": "福岡駐輪場刺殺事件奪った現金で逃走時にカーディガン購入か",
+"id": "n698902_3",
+"first_try": 1796698995.8841035
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "Eisenkot faces 'toughest job on the planet' if Israeli PM, says analyst",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jS0JSZHhoTEZrUTZHbXZtbmgwakhRbWZ6WV90Y08yOWk5RTRaQ21oM01LMGVZMlllbENPMEpkWFVjRHhRX1hJNXgtUjNSdXFWWExBZmE1ckR5REd2WEE1X0J3dlJCQk51R3d4UzZ2ampmZnVZSG5tRElPNklDQQ?oc=5",
+"ts": 1796691783,
+"key": "eisenkotfacestoughestjobontheplanetifisraelipmsaysanalyst",
+"id": "n698902_4",
+"first_try": 1796698995.884104
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "0LR0.L",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGQ1NGxTSlVQRmZxMHRJMVdweEU4aXhDY2VQdWNyTFFxa1NERFQ3ZWRWV2pPa3dobVNOR1AzRTNvZmpuT3hZLTlBLTlzYTQ3QmpDdWVRQnpJTEJZZjFfSVNfY21LNUhidl8wazc5RExjdURaN092cTZvd01mUlZaMjE5YkJ3TkpDbUE?oc=5",
+"ts": 1796693377,
+"key": "0lr0l",
+"id": "n698902_5",
+"first_try": 1796698995.8841047
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "NTU.AX",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hT0FLQzNsOERxQkU4UWlwNlZkZVg5YUtvTlZyc0JiUHh1Q3hOMjdyZFZZYThBMGpDVWUtZHlNQ1B0bUJnbGhTVzBnVk1iY2dkb2dQZFpkckY0ek1jMFJybg?oc=5",
+"ts": 1796694922,
+"key": "ntuax",
+"id": "n698902_6",
+"first_try": 1796698995.8841052
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "日本投資家の独ソブリン債買越額が1年8カ月ぶり高水準、フランス逃避",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNm9aTTZnN3ZxeFRjbHVUWG85anNwd2JtaXVQLVcxd3BxTUtMTGd1WnZjWDI0Z1R5TkZENTZyUjZxRlBpaHhDMGJxalU1RFBsaXEzek1NR0h5R0hZVDZKQWhTNl94V2VBTEJvU3UtUTZlbkZhUHhTYVlXVTdKWVpiSkNyVjdCRVdXbVJtTjVR?oc=5",
+"ts": 1796698080,
+"key": "日本投資家の独ソブリン債買越額が1年8カ月ぶり高水準フランス逃避",
+"id": "n698902_7",
+"first_try": 1796698995.884106
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "中国輸出、11月30.2％増 貿易黒字は年初来で過去最高1.16兆ドル",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGVmNUFnRFhRXzZmSXBKN2twMFdlYWdQSFFPc1Z2UHc4UDUxOFp4VUpSVUlMLVA0ZFVQTWFZZ1FsbkNFWEZNR0hXRHM1NXBRaTlXV1NHdFVpNkVNazgwdVJLeFZzLUxKZlNFUjljU2x0MU1GVWs2cFZVcXJpYldHYzNfdmM3QQ?oc=5",
+"ts": 1796698416,
+"key": "中国輸出11月302％増貿易黒字は年初来で過去最高116兆ドル",
+"id": "n698902_8",
+"first_try": 1796698995.8841066
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "スリランカ当局、サイバー犯罪容疑などで外国人120人を捜査",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOV96bkROWmRoaWs2MnBwRHRKSUdScEpBMzdKX0dLd1RiMGxSMDlvQ2R1allfTnBpN2pUb0tNSkt2VHl5MTNkSmRVanFkTVRmeEZqRFpNajFpb0FNWVNEeUVIcGlnQW9OSHlRNkFsVHUtYnVPUnZtdEcwZi16cGJLZXdkbw?oc=5",
+"ts": 1796698507,
+"key": "スリランカ当局サイバー犯罪容疑などで外国人120人を捜査",
+"id": "n698902_9",
+"first_try": 1796698995.8841074
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "東京株式市場・前引け＝日経平均は続落、半導体関連株が下げ主導 一巡後は下げ渋り",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmFkMXdtbTNNbjZ6aWNua0hBbmxnTzR3WVBQMXVrdXZJM3VUMk1iQXpMUUJMUGpNRnpIc0JlRmFVLVpwX25FT2JKZjhCTE9GT3JOenU3WXFZS1lwTXNEZC1HT1Njb0IyMVVjOWhnNC1HWDVVbmVfVzI2Rjg0MEF4QWF6OS1mdw?oc=5",
+"ts": 1796698663,
+"key": "東京株式市場前引け日経平均は続落半導体関連株が下げ主導一巡後は下げ渋り",
+"id": "n698902_10",
+"first_try": 1796698995.884108
+}
+],
 "daily": {
 "date": "2026-12-08",
 "count": 35
@@ -5053,7 +5194,7 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -5074,20 +5215,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796007717.2655518,
-"ko": "마이크론 히로시마 공장 가동률 100% 유지…고객사 필요 수량의 50%만 공급 가능",
-"gist": "마이크론 메모리 재팬 대표가 히로시마 공장의 풀가동 상태 지속과 함께 2027~2028년 반도체 수급이 더욱 타이트해질 것이라고 밝혔다.",
-"b": [
-"1) 마이크론 일본 법인의 노사카 코타 대표이사에 따르면 히로시마 공장은 연중무휴 24시간 풀가동 중이며, 비AI 용도 수요도 지속 성장하여 고객사는 필요 수량의 50% 수준만 조달하고 있음.",
-"2) 생산 관점에서 고객 수요 감소 징후는 보이지 않으며, 2027~2028년 수급 상황은 2026년보다 한층 더 타이트해질 것으로 전망됨."
-],
-"ins": "(추정) 메모리 수급 타이트가 장기화됨에 따라 반도체 공급망 전반의 가격 협상력과 업황 개선세가 지속될 가능성이 높으나, 경기 침체나 전방 산업의 자본지출 축소로 인한 수요 착시 리스크에는 유의할 필요가 있음.",
-"cos": "",
-"url": "https://finance.sina.com.cn/7x24/?id=5246954",
-"src": "신랑재경",
-"score": 4
-},
 {
 "ts": 1796008901.6577284,
 "ko": "워크맨 주가 연일 상승, 2027년 9월 대만에 첫 해외 매장 출점 발표",
@@ -15579,7 +15706,7 @@
 },
 "20261208": {
 "sent": 35,
-"tri_fail": 4
+"tri_fail": 5
 }
 },
 "ideas_v": 2

@@ -1,6 +1,5 @@
 {
 "seen": {
-"動画pickupnews12月7日": 1796594511.2548618,
 "戦時下のキーウでクリスマスツリー点灯平和を願う市民の声": 1796595092.1278238,
 "eafph": 1796595092.1319222,
 "ｆｒｂ金利見通しに注目ｃｐｉブロードコム決算も今週の米株式市場": 1796595092.1390922,
@@ -2678,7 +2677,8 @@
 "fomc予想以上にタカ派的な結果だ市場関係者の見方": 1796851290.6878695,
 "米国株式市場ｓ＆ｐほぼ横ばいｆｏｍｃ受け": 1796851898.8468006,
 "動画pickupnews12月10日": 1796853089.3852055,
-"米国市況s&p500種は下げ埋めるfomc決定受け乱高下金利低下": 1796853089.3924181
+"米国市況s&p500種は下げ埋めるfomc決定受け乱高下金利低下": 1796853089.3924181,
+"米国株式市場ｓ＆ｐほぼ横ばいｆｒｂ利上げ議長会見受け": 1796853717.3301675
 },
 "recent": [
 {
@@ -6060,12 +6060,12 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
-"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
+"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 1,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0

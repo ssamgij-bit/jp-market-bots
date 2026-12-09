@@ -1,7 +1,5 @@
 {
 "seen": {
-"ブルームバーグオピニオンコラムと分析": 1796574091.1658704,
-"ドル高でも新興国通貨に強気大手運用会社の認識に変化耐性向上": 1796574091.170624,
 "aiチャットボットが堅実投資の指南役にインデックスファンドを推奨約3分の1が実行": 1796575283.9082255,
 "トランプ大統領frbに｢大幅利下げ｣要求利上げ予想される会合控え": 1796577107.132742,
 "確定給付企業年金国内債の配分比率12年ぶり増日経r&i調査": 1796577702.2498407,
@@ -2622,7 +2620,12 @@
 "米中古住宅販売11月は62％減の349万戸約16年半ぶり低水準": 1796830893.9590905,
 "ロシア拘束北海道新聞記者の勾留延長来年3月13日まで": 1796831500.4246535,
 "6229stattwo": 1796831500.428049,
-"eu米中念頭に新たな通商政策キルスイッチで迅速な対抗措置へ": 1796831500.4330063
+"eu米中念頭に新たな通商政策キルスイッチで迅速な対抗措置へ": 1796831500.4330063,
+"nyダウ一進一退fomc前に様子見半導体関連には買い": 1796833289.6657078,
+"ロシア裁判所北海道新聞記者の勾留3カ月延長": 1796833289.6694543,
+"カナダ中銀2会合連続利上げインフレ長期化を懸念": 1796833289.6731293,
+"独首相ウクライナ支援への理解求めるロシア影の船団対策強化も表明": 1796833289.6773336,
+"エヌビディア株24％高9日期限までに四半期報告書提出との報道で": 1796833289.681484
 },
 "recent": [
 {
@@ -5950,6 +5953,7 @@
 "gemini-3.1-flash-image",
 "gemini-3.1-flash-lite-image",
 "gemini-nano-banana-2.1",
+"gemini-nano-banana-3",
 "gemini-3.5-flash",
 "gemini-3.5-flash-lite",
 "gemini-omni-flash-preview",
@@ -5977,7 +5981,7 @@
 "deep-research-max-preview-04-2026",
 "deep-research-preview-04-2026"
 ],
-"checked": 1796745100.4900723,
+"checked": 1796833291.2896721,
 "dead": {
 "gemini-2.5-flash": 1796586256.2946634,
 "gemini-2.5-flash-lite": 1796658098.731304
@@ -5995,12 +5999,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 2,
-"블룸버그|https://news.google.com/rss/search": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
@@ -6009,21 +6013,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796141603.1372845,
-"ko": "엔화, 달러 대비 160선 하회... 노무라 \"당국 개입 경계감 고조 전망\"",
-"gist": "엔/달러 환율이 160선을 하향 돌파하며 11월 중순 이후 최저치를 기록한 가운데, 시장에서는 일본 당국의 외환시장 개입 경계감이 커지고 있다.",
-"b": [
-"1) 엔·달러 환율이 160선을 돌파하며 11월 13일 이후 최약세를 기록함.",
-"2) 일본은행의 추가 금리 인상 시사에도 불구하고 미·일 간의 거대한 금리 차이가 엔화에 지속적인 하방 압력으로 작용함.",
-"3) 노무라국제는 환율이 160선에 도달함에 따라 시장이 일본 당국의 구두 개입 및 실제 시장 개입 리스크를 더욱 경계하기 시작할 것으로 분석함."
-],
-"ins": "(추정) 엔화 약세가 160선을 돌파하면서 일본 당국의 외환시장 개입 경계감이 고조되고 있어 단기적으로 환율 상단이 제한될 가능성이 있으나, 미국과의 근본적인 금리차가 해소되지 않을 경우 변동성 확대 리스크는 상존한다.",
-"cos": "",
-"url": "https://wallstreetcn.com/livenews/3208801",
-"src": "월스트리트견문",
-"score": 5
-},
 {
 "ts": 1796144059.074723,
 "ko": "달러/엔 환율 160엔 선 하회 후 지속 하락, 노무라 \"개입 우려가 하방 압력 제한할 것\"",

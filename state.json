@@ -1,6 +1,5 @@
 {
 "seen": {
-"野村预计sk海力士hbm均价2026年四季度起超过普通dram": 1796562125.348215,
 "80737stathkstockprice&latestnews": 1796562684.6187117,
 "dlbstockprice&latestnews": 1796562684.6189494,
 "5108fustockprice&latestnews": 1796562684.6191723,
@@ -2606,7 +2605,8 @@
 "同性婚訴訟最高裁大法廷が来年3月に弁論へ": 1796819495.4807804,
 "rapidus发布rapidusdream": 1796819495.485422,
 "私的訓練後に死亡の自衛隊員遺族による会見": 1796819495.4900196,
-"域内インフレ来年初めにピーク12月利上げも独連銀総裁表明と報道": 1796820708.746347
+"域内インフレ来年初めにピーク12月利上げも独連銀総裁表明と報道": 1796820708.746347,
+"北朝鮮が少なくとも2発の弾道ミサイル発射eez飛来確認されず": 1796821318.8947175
 },
 "recent": [
 {
@@ -5987,48 +5987,20 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },
 "alerted": []
 },
 "week": [
-{
-"ts": 1796129553.2580278,
-"ko": "베이비시터 이용 시 소득세 감면, 비용 20% 세액공제… 일본 정부·여당 조정",
-"gist": "정부와 여당이 2027년도 세제개정에 따라 베이비시터 이용료의 20%를 공제해 연간 최대 10만 엔을 경감하는 제도를 조율 중이다.",
-"b": [
-"일본 정부와 여당이 2027년도 세제개편을 통해 베이비시터 이용비의 20%를 소득세액에서 공제하는 제도를 신설하는 방향으로 조정에 들어감.",
-"2028년 1월부터 5년간 한시 조치로 연간 최대 10만 엔의 부담 경감을 검토하며, 고소득자 혜택 쏠림 방지를 위해 서비스 이용액 상한을 설정할 방침임."
-],
-"ins": "(추정) 육아 및 간병 관련 서비스 산업의 수요 확대에 긍정적인 영향을 미칠 것으로 예상되나, 서비스 이용액 상한 설정 및 현장 인력 부족 현상이 시장 성장을 제약하는 리스크로 작용할 수 있음.",
-"cos": "",
-"url": "https://www.nikkei.com/article/DGXZQOUA221N20S6A121C2000000/",
-"src": "니케이",
-"score": 4
-},
-{
-"ts": 1796129554.8518229,
-"ko": "AI 칩 수요 견인에 일본 이비덴 및 한국 업체 패키징 기판 증설 가속화",
-"gist": "이비덴이 AI용 고성능 패키지 기판 수요 급증에 대응해 기후현에 4개 동 규모의 신공장을 짓고 2030년 이후 가동하며 총 2조 엔을 투자한다.",
-"b": [
-"AI 칩 대형화에 따른 고성능 패키징 기판 수요 급증으로 일본 이비덴 및 한국 삼성전기, LG이노텍 등 주요 업체들의 생산능력 확대 경쟁이 격화됨.",
-"이비덴은 일본 기후현에 신규 공장 4동을 건설해 2030년 이후 순차 투입할 계획이며, 총 투자 규모는 3개년 설비투자 계획 총액의 4배인 약 2조 엔(약 19조 원)에 달함."
-],
-"ins": "(추정) AI 서버용 기판 시장의 장기적인 성장성과 기술 장벽을 재확인시켜 주나, 2030년 이후 대규모 양산 시점에 AI 반도체 투자 둔화나 공급 과잉이 발생할 경우 투자금 회수 부담이 커질 리스크가 존재함.",
-"cos": "이비덴(4062 JP), 삼성전기(009150 KS), LG이노텍(011070 KS)",
-"url": "https://finance.sina.com.cn/7x24/?id=5251067",
-"src": "신랑재경",
-"score": 5
-},
 {
 "ts": 1796132502.2403743,
 "ko": "일본 하마오카 원전 내진 데이터 조작, 4단계 중 최고 심각 단계 판정",

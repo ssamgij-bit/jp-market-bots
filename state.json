@@ -1,6 +1,5 @@
 {
 "seen": {
-"日本防卫相妻子驾车撞伤其子": 1796546490.714123,
 "千葉路線バスと乗用車が正面衝突5人搬送いずれも軽いけが": 1796547091.5309117,
 "4891jnfstockprice&latestnews": 1796547684.8621273,
 "crbrtabostockprice&latestnews": 1796547684.862367,
@@ -2482,7 +2481,9 @@
 "富士通フィジカルaiの基本ソフトを開発来年度以降の実用化へ": 1796805098.7440047,
 "chatgptカナダ銃乱射容疑者の暴力的妄想あおったか裁判資料公開": 1796805098.7515152,
 "ｎｚ政府の排出削減計画に違法判断目標達成の確度不十分と高裁": 1796805098.7586968,
-"商品コモディティニュース最新情報と分析ブルームバーグ": 1796805098.7654254
+"商品コモディティニュース最新情報と分析ブルームバーグ": 1796805098.7654254,
+"日本多个机场发生系统故障导致大量航班延误或取消": 1796805734.7495635,
+"国民民主党不正アクセス受け最大900人余の個人情報漏えいか": 1796805734.7545226
 },
 "recent": [
 {
@@ -5898,14 +5899,14 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },

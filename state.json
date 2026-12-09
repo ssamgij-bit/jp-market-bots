@@ -2218,7 +2218,10 @@
 "日本内阁官房长官木原稔表示日本与美国正就外汇市场走势密切协调": 1796780488.297376,
 "広島安佐南区拳銃で撃たれたと通報2人けが": 1796780488.303395,
 "日本内阁官房长官木原稔货币政策的具体细节由日本央行决定": 1796780488.3101752,
-"frbが今年2回目の利上げの見通し2027年の政策金利予想に注目集まる": 1796780488.3179288
+"frbが今年2回目の利上げの見通し2027年の政策金利予想に注目集まる": 1796780488.3179288,
+"日本11月货币存量m3同比07%前值09%日本11月货币存量m2同比15%前值17%": 1796781109.3707352,
+"日本内阁官房长官木原稔不对汇率走势置评汇率走势由多种因素决定正以高度紧迫感密切关注汇率走势日本央行的货币政策": 1796781109.3775804,
+"カナダ米軍事演習から除外巡る報道一蹴国防相状況変わらず": 1796781109.3824737
 },
 "recent": [
 {
@@ -5608,12 +5611,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
@@ -5622,20 +5625,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796089899.1522233,
-"ko": "일본 정부, 쿠웨이트 석유공사와의 공동 석유 비축 사업 확대 및 비축량 400만 배럴로 증대",
-"gist": "일본 정부가 쿠웨이트 석유회사와의 공동 원유 비축 프로젝트를 확대하여 비축 능력을 약 400만 배럴까지 늘리기로 합의했다.",
-"b": [
-"일본 정부가 쿠웨이트 석유공사(KPC)와 협력하여 공동 석유 비축 프로젝트를 확대하기로 결정함.",
-"이번 확대를 통해 공동 비축 능력을 약 400만 배럴 수준까지 확보할 계획임."
-],
-"ins": "(추정) 중동 정세 불안에 대응한 에너지 안보 강화 조치로, 원유 수급 안정성을 높여 에너지 관련 업종의 공급망 리스크를 완화할 것으로 보임. 다만, 비축량 확대에 따른 관리 비용 증가와 국제 유가 하락 시의 평가 손실 가능성이 리스크 요인임.",
-"cos": "",
-"url": "https://finance.sina.com.cn/7x24/?id=5249391",
-"src": "신랑재경",
-"score": 4
-},
 {
 "ts": 1796091769.0115798,
 "ko": "데이터호라이ゾン 주가 상한가 매수 호가, 일본생명이 TOB 실시",

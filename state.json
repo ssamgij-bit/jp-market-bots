@@ -1,8 +1,5 @@
 {
 "seen": {
-"80737stathkstockprice&latestnews": 1796562684.6187117,
-"dlbstockprice&latestnews": 1796562684.6189494,
-"5108fustockprice&latestnews": 1796562684.6191723,
 "京都で400年前の寛永行幸再現京都御苑から二条城へ460人行進": 1796563284.9227655,
 "柔道武岡毅電光石火の早業貫禄のグランドスラム東京制覇": 1796563284.929448,
 "町田ゼルビアgk谷晃生終了間際の劇的同点弾も悔しいドロー": 1796563284.9361982,
@@ -2606,17 +2603,12 @@
 "rapidus发布rapidusdream": 1796819495.485422,
 "私的訓練後に死亡の自衛隊員遺族による会見": 1796819495.4900196,
 "域内インフレ来年初めにピーク12月利上げも独連銀総裁表明と報道": 1796820708.746347,
-"北朝鮮が少なくとも2発の弾道ミサイル発射eez飛来確認されず": 1796821318.8947175
+"北朝鮮が少なくとも2発の弾道ミサイル発射eez飛来確認されず": 1796821318.8947175,
+"私的訓練自衛官死亡遺族が会見息子つらかっただろう": 1796821895.5741508,
+"イスラエルのアイゼンコット氏ユダヤ教超正統派との連立で合意": 1796821895.58101,
+"asml米国の半導体製造装置の輸出規制に懸念業界全体への影響警告": 1796821895.588288
 },
 "recent": [
-{
-"id": "n715088_13",
-"ko": "일본 REIT 지수, 금리 상승 여파로 6년 반 만에 최저치 기록",
-"gist": "국내 금리 상승 압박이 임대료 인상에 따른 증익 효과를 상쇄하면서 도쿄증시 REIT 지수가 6년 반 만에 최저 수준으로 떨어졌다.",
-"ts": 1796715167.9620087,
-"mid": 5886,
-"sent": true
-},
 {
 "id": "n715088_14",
 "ko": "오사카 거래소 주가지수 선물 마감, 3거래일 만에 반등… 콜·풋 모두 매도 우세",
@@ -5908,6 +5900,12 @@
 "ts": 1796819497.3494937,
 "mid": 6041,
 "sent": true
+},
+{
+"id": "n821895_0",
+"ko": "육상자위대원 '사적 훈련' 사망 사건, 유족 기자회견 열어",
+"gist": "육상자위대원 사망 사건과 관련해 유족이 기자회견을 열고 심경을 토로했다.",
+"ts": 1796821932.912097
 }
 ],
 "digest": [],
@@ -5987,14 +5985,14 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 2,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },

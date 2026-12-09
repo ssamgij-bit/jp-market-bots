@@ -1,7 +1,5 @@
 {
 "seen": {
-"オーストラリア15人死亡の銃撃事件から1年犠牲者を追悼": 1796590884.2865708,
-"米国家安全保障局ai活用の暗号研究に広範な規制検討ロイター通信": 1796590884.2935493,
 "株式市場ニュース最新情報と分析ブルームバーグ": 1796591503.14281,
 "米f16戦闘機墜落は友軍誤射が原因イランによる撃墜ではなく米軍": 1796591503.1476266,
 "イスラエル元参謀総長新政権樹立で合意ネタニヤフ氏退陣の公算": 1796592093.8808715,
@@ -2676,7 +2674,9 @@
 "ｆｒｂ議長日銀総裁の判断に強い信頼表明": 1796848287.8930624,
 "広島歯科医院で院長と患者死亡患者は治療方針に不満か": 1796848891.4392118,
 "美元指数9日下跌": 1796848891.442763,
-"安保3文書改定非核三原則についての考え方明記を調整政府": 1796849508.8157074
+"安保3文書改定非核三原則についての考え方明記を調整政府": 1796849508.8157074,
+"ｆｒｂ025%利上げ27年少なくとも2回予想議長インフレ高過ぎる": 1796850097.3022516,
+"米中ａｉ巡り予備的協議実施懸念を共有ルビオ国務長官": 1796850097.3066933
 },
 "recent": [
 {
@@ -6057,12 +6057,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
@@ -6071,21 +6071,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796158412.5048056,
-"ko": "장기 침체였던 HDD, AI 수요로 부활... 소니와 레ゾナック 등 대용량 기술 개발 서둘러",
-"gist": "인공지능(AI) 보급에 따른 데이터센터 수요 급증으로 오랫동안 침체되었던 하드디스크드라이브 시장이 살아나며 레조나크홀딩스와 소니그룹 등 일본 소재·부품 기업들이 대용량화 기술 개발을 서두르고 있다.",
-"b": [
-"1) AI용 데이터센터 수요 확대로 인해 장기간 침체기를 겪었던 하드디스크드라이브(HDD) 시장이 다시 살아나고 있음.",
-"2) 일본의 소재 및 부품 제조업체들이 강점을 가진 분야로, 레ゾナック・ホールディングス(HD)와 소니그룹이 대용량화 기술 개발에 박차를 가하고 있음.",
-"3) 주문이 감당하기 힘들 정도로 계속 쌓이고 있어 공급 부족 양상을 보이고 있음."
-],
-"ins": "(추정) AI 데이터센터의 폭발적인 데이터 저장 수요가 일시적 현상을 넘어 전통적인 저장장치인 HDD의 구조적 턴어라운드를 견인하고 있음을 시사한다. 다만, 향후 공급 과잉 전환 가능성이나 차세대 메모리 기술로의 대체 리스크를 모니터링해야 한다.",
-"cos": "",
-"url": "https://www.nikkei.com/article/DGXZQOUC170TT0X11C26A1000000/",
-"src": "니케이",
-"score": 4
-},
 {
 "ts": 1796160173.16331,
 "ko": "대만 유시 발생 시 방사선·LNG 공급 및 자국민 대피의 취약성 점검",

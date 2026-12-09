@@ -2536,15 +2536,11 @@
 "独輸出10月は予想以上の減少ｅｕ中国向け低迷": 1796808693.5961428,
 "日元在美联储决议前走弱日本干预汇市风险升温": 1796809306.476388,
 "被用者保険扶養家族数に応じて保険料上乗せする仕組みを検討": 1796809306.4828172,
-"山口県警ボーナスなど未払い問題めぐり本部長が謝罪": 1796809306.4889197
+"山口県警ボーナスなど未払い問題めぐり本部長が謝罪": 1796809306.4889197,
+"日本防卫大臣小泉进次郎会晤美国驻日大使伊曼纽尔": 1796809887.3199308,
+"台湾輸出11月は過去2番目の高水準予想には届かず": 1796809887.3238635
 },
 "recent": [
-{
-"id": "n706693_1",
-"ko": "도야마 파출소 습격 전직 자위관 파기환송심, 도야마 지법 선고",
-"gist": "8년 전 발생한 도야마시 파출소 경찰관 및 경비원 살해 사건의 전직 자위관에 대한 파기환송심 재판에서 도야마 지방법원이 판결 선고를 진행했습니다.",
-"ts": 1796706697.2192671
-},
 {
 "id": "n707298_1",
 "ko": "11월 기업 도산 15% 증가해 14년 만에 최고 수준, 영세 기업 후계자 난조 심각",
@@ -5864,6 +5860,12 @@
 "ko": "야마구치현 경찰본부장, 경찰관 보너스 미지급 문제 사과",
 "gist": "야마구치현 경찰본부에서 시스템 입력 오류로 경찰관 500여 명의 보너스가 미지급된 문제에 대해 본부장이 의회에서 사과했다.",
 "ts": 1796809320.5338984
+},
+{
+"id": "n809887_0",
+"ko": "일본 방위대신 고이즈미 진지로, 주일 미국대사 이매뉴얼과 회동",
+"gist": "고이즈미 진지로 일본 방위대신이 램지어 이매뉴얼 주일 미국대사와 회담을 가졌다.",
+"ts": 1796809889.0559628
 }
 ],
 "digest": [],
@@ -5950,13 +5952,13 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
-"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 1,
+"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0

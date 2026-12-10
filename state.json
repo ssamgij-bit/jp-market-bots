@@ -2732,23 +2732,12 @@
 "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资": 1796920288.7988799,
 "観測史上最大級のエルニーニョ現象2カ月以内にピークへ米当局": 1796920288.8031328,
 "そ※合憲三さんにノーベル賞のメダル授与": 1796920886.2298663,
-"ノーベル平和賞のピレイ氏ｉｃｃ加盟国に支援要請米制裁で活動に支障": 1796920886.234129
+"ノーベル平和賞のピレイ氏ｉｃｃ加盟国に支援要請米制裁で活動に支障": 1796920886.234129,
+"全国銀行協会約8000人分の借入額の情報が漏えいのおそれ": 1796921486.541349,
+"spbc1": 1796921486.5457392,
+"エヌビディアのフアンceo米議会が再追及へ中国のスパイ活動巡り": 1796921486.553063
 },
 "recent": [
-{
-"id": "n808091_2",
-"ko": "일본 정부, 수직 미사일 발사 시스템(VLS) 탑재 잠수함 2031년도까지 건조 개시 방침",
-"gist": "일본 정부가 자민당 안보조사회 회의에서 상시 운용을 위한 수직발사시스템(VLS) 장착 잠수함 3척 조달 및 2031년까지의 건조 개시 계획을 설명했다.",
-"ts": 1796808106.6588848,
-"mid": 6028,
-"sent": true
-},
-{
-"id": "n808091_4",
-"ko": "젠쇼홀딩스, 싱가포르에 하마스시 1호점 오픈… 동남아 3개국 진출",
-"gist": "젠쇼HD가 싱가포르에 스시 체인 '하마스시' 1호점을 열었으며 동남아시아에서 태국, 베트남에 이어 3번째로 진출해 내년 초 추가 출점을 계획하고 있다.",
-"ts": 1796808106.658887
-},
 {
 "id": "n808091_5",
 "ko": "야마단덴키, 리폼 관리시스템 부정 접근으로 견적 정보 최대 99만 건 유출 우려",
@@ -5990,143 +5979,22 @@
 "ko": "소프트뱅크그룹의 블록딜 매각 여파로 심보틱 주가 하락",
 "gist": "일본 소프트뱅크그룹이 블록딜 방식으로 로봇 관련주 심보틱 주식 850만 주를 매각해 2억 8400만 달러를 현금화하면서 해당 종목 주가가 약세를 보였다.",
 "ts": 1796916695.5197363
+},
+{
+"id": "n921486_0",
+"ko": "노벨 화학상, 소아이 켄소 명예교수 등에게 수여… 생명의 기원 다가간 연구 평가",
+"gist": "스웨덴 스톡홀름에서 열린 2026년 노벨상 시상식에서 도쿄이과대 소아이 켄소 명예교수에게 화학상이 수여됐다.",
+"ts": 1796921499.2748086
+},
+{
+"id": "n921486_7",
+"ko": "인도 아삼주, 타타 반도체 공장 가동 앞두고 일본 공급망 투자 초청",
+"gist": "인도 아삼주가 타타 반도체 공장의 생산 개시를 앞두고 일본의 관련 부품 및 소재 공급망 기업들에 투자를 요청했다.",
+"ts": 1796921499.2748256
 }
 ],
 "digest": [],
-"pending": [
-{
-"source": "nikkei",
-"label": "니케이",
-"gn": false,
-"title": "ノーベル化学賞、硤合憲三氏らに授与　生命の起源に迫る研究評価",
-"lead": "【ストックホルム=福岡幸太郎】2026年のノーベル賞授賞式が10日夕（日本時間11日未明）、ストックホルムで開かれ、東京理科大学の硤合憲三栄誉教授らに化学賞が授与された。生命の起源に迫る研究成果が評価された。硤合氏はえんび服を身にまとい、10日午後4時からストックホルム市内のコンサートホールで開かれた授賞式に臨んだ。スウェーデンのカール16世グスタフ国王からメダルと賞状を受け取った。科学分野",
-"link": "https://www.nikkei.com/article/DGXZQOGR03CTS0T01C26A2000000/",
-"ts": 1796917505,
-"key": "ノーベル化学賞硤合憲三氏らに授与生命の起源に迫る研究評価",
-"id": "n920886_0",
-"first_try": 1796919730.875482
-},
-{
-"source": "nikkei",
-"label": "니케이",
-"gn": false,
-"title": "NYダウ一時1000ドル安　データセンター投資懸念、キャタピラー7%安",
-"lead": "【NQNニューヨーク=加治屋雄基】10日の米国株式市場でダウ工業株30種平均は続落して始まり、午前9時35分現在は前日比500ドル95セント安の5万0234ドル22セントで推移している。人工知能（AI）関連のデータセンター建設を巡る懸念から、関連銘柄の一部に売りが出ている。ダウ平均の下げ幅は一時1000ドルを超えた。ブルームバーグ通信などは9日、英エヌスケールが米ウェストバージニア州で手掛ける",
-"link": "https://www.nikkei.com/article/DGXZQOFL10CML0Q6A211C2000000/",
-"ts": 1796917642,
-"key": "nyダウ一時1000ドル安データセンター投資懸念キャタピラー7%安",
-"id": "n920886_1",
-"first_try": 1796919730.8754878
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "中国商務省、ＥＵの「多様化」策を批判 貿易秩序乱すと警告",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40eGJxSEUwRXFPUUtZYW8waGN2LUdPSE9JR0Y5RTlsOUowSERHQnYzM2hhb2ZmcGhvSHEzOVhGY3E0OGtlZ3RJYV9pV1RSaTR6RkdGVnZkQnNkcFhfN2xFd2MyNENOOGtndDR4cTQ5am93cU1yWWN4dm5VNmMwUTQ?oc=5",
-"ts": 1796918737,
-"key": "中国商務省ｅｕの多様化策を批判貿易秩序乱すと警告",
-"id": "n920886_2",
-"first_try": 1796919730.8754892
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "米国株式市場・午前＝ダウ一時1000ドル超下落、ハイテク・ＡＩ株に売り",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDVxbXA5UFdWR0RHTDMwQk1zdE9KRWM3dVFydEJmWUJlLXYwckNJQnltMlMyRnkteEhicnlrRkFjcGNnenBwR0U0SjB6VDNVU09teDJIQzFxck9rRTRHQkVRUXhpanZyX3d5dXhINkQ0SVF1ODNOdGxVYjFHaWlCX01tcENNQjRFTjd0Vnl2Nnc?oc=5",
-"ts": 1796918912,
-"key": "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売り",
-"id": "n920886_3",
-"first_try": 1796919730.87549
-},
-{
-"source": "bloomberg",
-"label": "블룸버그",
-"gn": true,
-"title": "米大手銀行株が弱気相場入り目前、利上げ観測とサイバー脅威の逆風",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdm5yaTUzUldib1NBNDh6cWVNNkZpTkY3c25fTWg1Vzh4V21WZmZIUzJwNkg0UWxMLVJrTjdEX2lsd1JTRmQ5R3A0dkRoVUl3UHNfY0xJT3pJMzBrNVVkZVNZUDI5Rm9DbmQ5XzlaYTJURWVMWE05RVdtaDNSajd3RnhyOUR5c2JRR2NIaDZ3?oc=5",
-"ts": 1796919390,
-"key": "米大手銀行株が弱気相場入り目前利上げ観測とサイバー脅威の逆風",
-"id": "n920886_4",
-"first_try": 1796919730.8754907
-},
-{
-"source": "nikkei",
-"label": "니케이",
-"gn": false,
-"title": "2027年、世界は「観測史上最も暑い年」に　英気象庁が予測",
-"lead": "【ロンドン=千葉大史】英気象庁は10日、2027年の世界の平均気温の最新予測を発表した。観測史上最も暑い年になるのは「ほぼ確実」だと指摘した。大気中の温暖化ガス濃度の上昇や、異常気象などを招くエルニーニョ現象が高気温に拍車をかける。27年の世界平均気温が産業革命前の水準と位置付けられる1850〜1900年の平均に比べて1.58〜1.82度高くなることが見込まれ、中央値は1.7度になると予測した",
-"link": "https://www.nikkei.com/article/DGXZQOGR10CC40Q6A211C2000000/",
-"ts": 1796919469,
-"key": "2027年世界は観測史上最も暑い年に英気象庁が予測",
-"id": "n920886_5",
-"first_try": 1796920388.917332
-},
-{
-"source": "nhk",
-"label": "NHK",
-"gn": false,
-"title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
-"lead": "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。",
-"link": "https://news.web.nhk/newsweb/na/nd-20261210de89902",
-"ts": 1796919683,
-"key": "楽天証券karte不正アクセスで156万件余の情報漏えいの可能性",
-"id": "n920886_6",
-"first_try": 1796920388.9173326
-},
-{
-"source": "sina",
-"label": "신랑재경",
-"gn": false,
-"title": "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资。",
-"lead": "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资。",
-"link": "https://finance.sina.com.cn/7x24/?id=5271088",
-"ts": 1796919839.0,
-"key": "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资",
-"id": "n920886_7",
-"first_try": 1796920388.9173336
-},
-{
-"source": "bloomberg",
-"label": "블룸버그",
-"gn": true,
-"title": "観測史上最大級のエルニーニョ現象、2カ月以内にピークへ－米当局",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGk4TGhDX2E4RnN1SVpudVJIcVZRWmtqSjNIZ0JtQVBqTG5kLWdseDY3VDdGb2RGZzhkaWFGT3lDRzh0RjVESWJ5YkE1MEZnRmtTT3ZMR2I5TkxSMTRnNzVCTFIwcVBINjhRYXZveTN2T1FDX1JqRndJTGdPbHotN3NWYTk0VFg0N1FuOURn?oc=5",
-"ts": 1796919697,
-"key": "観測史上最大級のエルニーニョ現象2カ月以内にピークへ米当局",
-"id": "n920886_8",
-"first_try": 1796920388.917334
-},
-{
-"source": "nhk",
-"label": "NHK",
-"gn": false,
-"title": "そ※合憲三さんにノーベル賞のメダル授与",
-"lead": "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三さんがスウェーデン国王から記念のメダルと賞状を受け取りました。 ※「そ」は石へんに夾",
-"link": "https://news.web.nhk/newsweb/na/nd-20261208de88371",
-"ts": 1796920509,
-"key": "そ※合憲三さんにノーベル賞のメダル授与",
-"id": "n920886_9",
-"first_try": 1796920918.336966
-},
-{
-"source": "reuters",
-"label": "로이터",
-"gn": true,
-"title": "ノーベル平和賞のピレイ氏、ＩＣＣ加盟国に支援要請 米制裁で活動に支障",
-"lead": "",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLXhiWXBET01MQllFWUZhTGY0MjZBVTRKYnhIS2d1TmJPRkF6aXl2VVBqQzhYZDdUWmVOdi1LRWdyNFpjZ0JLZGRTTlVDTTMxb1dpTmIyU1IwZ2Z4Sk9qMUY2Um84a1VrWjZGbUlzSk1UbEdDQmo3ZC1SUkdEd0lIN1pST1A?oc=5",
-"ts": 1796919965,
-"key": "ノーベル平和賞のピレイ氏ｉｃｃ加盟国に支援要請米制裁で活動に支障",
-"id": "n920886_10",
-"first_try": 1796920918.3369672
-}
-],
+"pending": [],
 "daily": {
 "date": "2026-12-11",
 "count": 1
@@ -6198,7 +6066,7 @@
 },
 "version": 3,
 "health": {
-"llm": 3,
+"llm": 0,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -6216,9 +6084,7 @@
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },
-"alerted": [
-"llm"
-]
+"alerted": []
 },
 "week": [
 {

@@ -1,9 +1,5 @@
 {
 "seen": {
-"6617j3stockprice&latestnews": 1796661089.811804,
-"米消費者の1年先インフレ期待は349%に低下前月391%ny連銀": 1796661089.8163233,
-"アクセンチュアが米州トップ解任社員との私的関係開示せず社内規定に違反": 1796661089.8207736,
-"コラム真珠湾攻撃から85年米国が忘れつつある第2次世界大戦の教訓": 1796661089.825147,
 "1721jsfxstockprice&latestnews": 1796661691.3993409,
 "エヌビディアのフアン氏半導体の中国流出巡り説明にずれ販売後の監視が新たな焦点に": 1796661691.4050364,
 "flxfbo": 1796663494.487891,
@@ -2732,7 +2728,11 @@
 "nyダウ一時1000ドル安データセンター投資懸念キャタピラー7%安": 1796919694.3738694,
 "中国商務省ｅｕの多様化策を批判貿易秩序乱すと警告": 1796919694.378472,
 "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売り": 1796919694.3836002,
-"米大手銀行株が弱気相場入り目前利上げ観測とサイバー脅威の逆風": 1796919694.3886874
+"米大手銀行株が弱気相場入り目前利上げ観測とサイバー脅威の逆風": 1796919694.3886874,
+"2027年世界は観測史上最も暑い年に英気象庁が予測": 1796920288.7904978,
+"楽天証券karte不正アクセスで156万件余の情報漏えいの可能性": 1796920288.7949705,
+"印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资": 1796920288.7988799,
+"観測史上最大級のエルニーニョ現象2カ月以内にピークへ米当局": 1796920288.8031328
 },
 "recent": [
 {
@@ -6003,7 +6003,7 @@
 "link": "https://www.nikkei.com/article/DGXZQOGR03CTS0T01C26A2000000/",
 "ts": 1796917505,
 "key": "ノーベル化学賞硤合憲三氏らに授与生命の起源に迫る研究評価",
-"id": "n919694_0",
+"id": "n920288_0",
 "first_try": 1796919730.875482
 },
 {
@@ -6015,7 +6015,7 @@
 "link": "https://www.nikkei.com/article/DGXZQOFL10CML0Q6A211C2000000/",
 "ts": 1796917642,
 "key": "nyダウ一時1000ドル安データセンター投資懸念キャタピラー7%安",
-"id": "n919694_1",
+"id": "n920288_1",
 "first_try": 1796919730.8754878
 },
 {
@@ -6027,7 +6027,7 @@
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40eGJxSEUwRXFPUUtZYW8waGN2LUdPSE9JR0Y5RTlsOUowSERHQnYzM2hhb2ZmcGhvSHEzOVhGY3E0OGtlZ3RJYV9pV1RSaTR6RkdGVnZkQnNkcFhfN2xFd2MyNENOOGtndDR4cTQ5am93cU1yWWN4dm5VNmMwUTQ?oc=5",
 "ts": 1796918737,
 "key": "中国商務省ｅｕの多様化策を批判貿易秩序乱すと警告",
-"id": "n919694_2",
+"id": "n920288_2",
 "first_try": 1796919730.8754892
 },
 {
@@ -6039,7 +6039,7 @@
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDVxbXA5UFdWR0RHTDMwQk1zdE9KRWM3dVFydEJmWUJlLXYwckNJQnltMlMyRnkteEhicnlrRkFjcGNnenBwR0U0SjB6VDNVU09teDJIQzFxck9rRTRHQkVRUXhpanZyX3d5dXhINkQ0SVF1ODNOdGxVYjFHaWlCX01tcENNQjRFTjd0Vnl2Nnc?oc=5",
 "ts": 1796918912,
 "key": "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売り",
-"id": "n919694_3",
+"id": "n920288_3",
 "first_try": 1796919730.87549
 },
 {
@@ -6051,8 +6051,56 @@
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdm5yaTUzUldib1NBNDh6cWVNNkZpTkY3c25fTWg1Vzh4V21WZmZIUzJwNkg0UWxMLVJrTjdEX2lsd1JTRmQ5R3A0dkRoVUl3UHNfY0xJT3pJMzBrNVVkZVNZUDI5Rm9DbmQ5XzlaYTJURWVMWE05RVdtaDNSajd3RnhyOUR5c2JRR2NIaDZ3?oc=5",
 "ts": 1796919390,
 "key": "米大手銀行株が弱気相場入り目前利上げ観測とサイバー脅威の逆風",
-"id": "n919694_4",
+"id": "n920288_4",
 "first_try": 1796919730.8754907
+},
+{
+"source": "nikkei",
+"label": "니케이",
+"gn": false,
+"title": "2027年、世界は「観測史上最も暑い年」に　英気象庁が予測",
+"lead": "【ロンドン=千葉大史】英気象庁は10日、2027年の世界の平均気温の最新予測を発表した。観測史上最も暑い年になるのは「ほぼ確実」だと指摘した。大気中の温暖化ガス濃度の上昇や、異常気象などを招くエルニーニョ現象が高気温に拍車をかける。27年の世界平均気温が産業革命前の水準と位置付けられる1850〜1900年の平均に比べて1.58〜1.82度高くなることが見込まれ、中央値は1.7度になると予測した",
+"link": "https://www.nikkei.com/article/DGXZQOGR10CC40Q6A211C2000000/",
+"ts": 1796919469,
+"key": "2027年世界は観測史上最も暑い年に英気象庁が予測",
+"id": "n920288_5",
+"first_try": 1796920388.917332
+},
+{
+"source": "nhk",
+"label": "NHK",
+"gn": false,
+"title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
+"lead": "楽天証券は、自社のウェブサイトでの情報発信で使用している「KARTE」という外部のサービスが不正アクセスを受けた影響で、顧客の年齢や性別などの情報最大およそ156万件余りが漏えいしたと発表しました。",
+"link": "https://news.web.nhk/newsweb/na/nd-20261210de89902",
+"ts": 1796919683,
+"key": "楽天証券karte不正アクセスで156万件余の情報漏えいの可能性",
+"id": "n920290_6",
+"first_try": 1796920388.9173326
+},
+{
+"source": "sina",
+"label": "신랑재경",
+"gn": false,
+"title": "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资。",
+"lead": "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资。",
+"link": "https://finance.sina.com.cn/7x24/?id=5271088",
+"ts": 1796919839.0,
+"key": "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资",
+"id": "n920290_7",
+"first_try": 1796920388.9173336
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "観測史上最大級のエルニーニョ現象、2カ月以内にピークへ－米当局",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGk4TGhDX2E4RnN1SVpudVJIcVZRWmtqSjNIZ0JtQVBqTG5kLWdseDY3VDdGb2RGZzhkaWFGT3lDRzh0RjVESWJ5YkE1MEZnRmtTT3ZMR2I5TkxSMTRnNzVCTFIwcVBINjhRYXZveTN2T1FDX1JqRndJTGdPbHotN3NWYTk0VFg0N1FuOURn?oc=5",
+"ts": 1796919697,
+"key": "観測史上最大級のエルニーニョ現象2カ月以内にピークへ米当局",
+"id": "n920290_8",
+"first_try": 1796920388.917334
 }
 ],
 "daily": {
@@ -6126,14 +6174,14 @@
 },
 "version": 3,
 "health": {
-"llm": 1,
+"llm": 2,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
@@ -15948,7 +15996,7 @@
 },
 "20261211": {
 "sent": 1,
-"tri_fail": 1
+"tri_fail": 2
 }
 },
 "ideas_v": 2

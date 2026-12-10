@@ -1,11 +1,5 @@
 {
 "seen": {
-"急に具合が悪くなるゴジラ00米gg賞候補作に": 1796682693.3890152,
-"提醒日内请重点关注以下均为北京时间": 1796682693.393385,
-"周二重要财经信息提醒以下均为北京时间": 1796682693.397776,
-"ｎｙ市場サマリー7日ドル下落利回り小動き株続落": 1796682693.402226,
-"イタリア経済相ａｉ債務急増に警鐘08年金融危機になぞらえ": 1796682693.4075973,
-"アクセンチュア米州部門ｃｅｏ解雇従業員と個人的関係": 1796682693.412683,
 "アメリカ政府aiを利用した暗号技術の研究に規制を検討か": 1796683294.9639444,
 "新興国からの純流出額11月228億ドルａｉ株売りなど重しｉｉｆ": 1796683294.9698272,
 "米上下院政府閉鎖回避の方法巡り隔たり週末に予算失効迫る": 1796683294.9752498,
@@ -2739,7 +2733,10 @@
 "米物価年明けに迫る価格改定ショックインフレ高止まりの公算": 1796941292.9793515,
 "カナダ版ciaを新設へ米国頼みの情報収集を転換": 1796941292.984101,
 "ny債券長期債続伸10年債利回り491%ai株安で安全資産需要": 1796941292.9895444,
-"防衛費高市首相がきょうにも表明へ真水と関連経費に注目": 1796941292.9947047
+"防衛費高市首相がきょうにも表明へ真水と関連経費に注目": 1796941292.9947047,
+"コアウィーブ株一時54%安ネオクラウドの資金調達巡る懸念が重荷": 1796941896.7527256,
+"ny地下鉄で中国系移民が暴行死危ういアジア系対黒人の構図": 1796941896.7569711,
+"トランプ氏27年1月期限の米中貿易休戦延長する延長幅は触れず": 1796941896.7610939
 },
 "recent": [
 {
@@ -6095,12 +6092,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

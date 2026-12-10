@@ -1,17 +1,5 @@
 {
 "seen": {
-"バスケbプレミアa東京が17勝目": 1796659904.8279102,
-"元モデル女性死亡同居の男を傷害致死罪で起訴": 1796659904.8321457,
-"米テスラ株が一時13%安スペースxも4%安統合断念を嫌気": 1796659904.8368843,
-"映画急に具合が悪くなるが米ゴールデングローブ賞候補ゴジラも": 1796659904.84176,
-"nyダウ一進一退で始まる消費関連に買いナスダック総合は続落": 1796659904.84658,
-"日印観光分野で知見共有運輸総合研究所とインド経済団体が覚書": 1796659904.8514645,
-"ellenbraitman": 1796659904.8550148,
-"再送ａｉと貿易再編物価情勢に相反する影響デコスｅｃｂ次期総裁候補": 1796659904.860125,
-"o4116otstockprice&latestnews": 1796660495.5711753,
-"ホルムズ海峡でタンカーに飛来物英海事機関機雷接触で火災とイラン軍": 1796660495.578294,
-"核巡る対米協議イラン最高指導者の許可出ていない原子力庁長官": 1796660495.5850892,
-"米株は売り先行エヌビディア懸念でai株下落円は160円前半に上昇": 1796660495.592133,
 "6617j3stockprice&latestnews": 1796661089.811804,
 "米消費者の1年先インフレ期待は349%に低下前月391%ny連銀": 1796661089.8163233,
 "アクセンチュアが米州トップ解任社員との私的関係開示せず社内規定に違反": 1796661089.8207736,
@@ -2739,7 +2727,12 @@
 "nmtpsbxstockprice&latestnews": 1796916685.0228603,
 "中国との貿易休戦延長へトランプ氏習氏と来週会談": 1796916685.0277927,
 "米cpiインフレなお高過ぎ1月利上げも選択肢市場関係者の見方": 1796917896.1515832,
-"トランプ氏ウォーシュfrb議長を批判利下げ求め理事会と対立せず": 1796917896.1571624
+"トランプ氏ウォーシュfrb議長を批判利下げ求め理事会と対立せず": 1796917896.1571624,
+"ノーベル化学賞硤合憲三氏らに授与生命の起源に迫る研究評価": 1796919694.3684871,
+"nyダウ一時1000ドル安データセンター投資懸念キャタピラー7%安": 1796919694.3738694,
+"中国商務省ｅｕの多様化策を批判貿易秩序乱すと警告": 1796919694.378472,
+"米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売り": 1796919694.3836002,
+"米大手銀行株が弱気相場入り目前利上げ観測とサイバー脅威の逆風": 1796919694.3886874
 },
 "recent": [
 {
@@ -6000,7 +5993,68 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "nikkei",
+"label": "니케이",
+"gn": false,
+"title": "ノーベル化学賞、硤合憲三氏らに授与　生命の起源に迫る研究評価",
+"lead": "【ストックホルム=福岡幸太郎】2026年のノーベル賞授賞式が10日夕（日本時間11日未明）、ストックホルムで開かれ、東京理科大学の硤合憲三栄誉教授らに化学賞が授与された。生命の起源に迫る研究成果が評価された。硤合氏はえんび服を身にまとい、10日午後4時からストックホルム市内のコンサートホールで開かれた授賞式に臨んだ。スウェーデンのカール16世グスタフ国王からメダルと賞状を受け取った。科学分野",
+"link": "https://www.nikkei.com/article/DGXZQOGR03CTS0T01C26A2000000/",
+"ts": 1796917505,
+"key": "ノーベル化学賞硤合憲三氏らに授与生命の起源に迫る研究評価",
+"id": "n919694_0",
+"first_try": 1796919730.875482
+},
+{
+"source": "nikkei",
+"label": "니케이",
+"gn": false,
+"title": "NYダウ一時1000ドル安　データセンター投資懸念、キャタピラー7%安",
+"lead": "【NQNニューヨーク=加治屋雄基】10日の米国株式市場でダウ工業株30種平均は続落して始まり、午前9時35分現在は前日比500ドル95セント安の5万0234ドル22セントで推移している。人工知能（AI）関連のデータセンター建設を巡る懸念から、関連銘柄の一部に売りが出ている。ダウ平均の下げ幅は一時1000ドルを超えた。ブルームバーグ通信などは9日、英エヌスケールが米ウェストバージニア州で手掛ける",
+"link": "https://www.nikkei.com/article/DGXZQOFL10CML0Q6A211C2000000/",
+"ts": 1796917642,
+"key": "nyダウ一時1000ドル安データセンター投資懸念キャタピラー7%安",
+"id": "n919694_1",
+"first_try": 1796919730.8754878
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "中国商務省、ＥＵの「多様化」策を批判 貿易秩序乱すと警告",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40eGJxSEUwRXFPUUtZYW8waGN2LUdPSE9JR0Y5RTlsOUowSERHQnYzM2hhb2ZmcGhvSHEzOVhGY3E0OGtlZ3RJYV9pV1RSaTR6RkdGVnZkQnNkcFhfN2xFd2MyNENOOGtndDR4cTQ5am93cU1yWWN4dm5VNmMwUTQ?oc=5",
+"ts": 1796918737,
+"key": "中国商務省ｅｕの多様化策を批判貿易秩序乱すと警告",
+"id": "n919694_2",
+"first_try": 1796919730.8754892
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "米国株式市場・午前＝ダウ一時1000ドル超下落、ハイテク・ＡＩ株に売り",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDVxbXA5UFdWR0RHTDMwQk1zdE9KRWM3dVFydEJmWUJlLXYwckNJQnltMlMyRnkteEhicnlrRkFjcGNnenBwR0U0SjB6VDNVU09teDJIQzFxck9rRTRHQkVRUXhpanZyX3d5dXhINkQ0SVF1ODNOdGxVYjFHaWlCX01tcENNQjRFTjd0Vnl2Nnc?oc=5",
+"ts": 1796918912,
+"key": "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売り",
+"id": "n919694_3",
+"first_try": 1796919730.87549
+},
+{
+"source": "bloomberg",
+"label": "블룸버그",
+"gn": true,
+"title": "米大手銀行株が弱気相場入り目前、利上げ観測とサイバー脅威の逆風",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdm5yaTUzUldib1NBNDh6cWVNNkZpTkY3c25fTWg1Vzh4V21WZmZIUzJwNkg0UWxMLVJrTjdEX2lsd1JTRmQ5R3A0dkRoVUl3UHNfY0xJT3pJMzBrNVVkZVNZUDI5Rm9DbmQ5XzlaYTJURWVMWE05RVdtaDNSajd3RnhyOUR5c2JRR2NIaDZ3?oc=5",
+"ts": 1796919390,
+"key": "米大手銀行株が弱気相場入り目前利上げ観測とサイバー脅威の逆風",
+"id": "n919694_4",
+"first_try": 1796919730.8754907
+}
+],
 "daily": {
 "date": "2026-12-11",
 "count": 1
@@ -6053,13 +6107,14 @@
 "gemini-3.8-flash-lite-tts",
 "gemini-robotics-er-2-preview",
 "gemini-2.5-computer-use-preview-10-2025",
+"gemini-transcribe-1",
 "antigravity-preview-05-2026",
 "antigravity-preview-09-2026",
 "antigravity-preview-latest",
 "deep-research-max-preview-04-2026",
 "deep-research-preview-04-2026"
 ],
-"checked": 1796833291.2896721,
+"checked": 1796919694.575256,
 "dead": {
 "gemini-2.5-flash": 1796586256.2946634,
 "gemini-2.5-flash-lite": 1796658098.731304
@@ -6071,7 +6126,7 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -6092,20 +6147,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796227905.1909997,
-"ko": "엔화 하락에 시험대 오른 일본의 인내심, 일시적 달러당 161엔대 진입 및 미일 재무장관 회담 보도",
-"gist": "엔/달러 환율이 161엔대로 하락하며 외환당국의 개입 경계감이 고조되는 가운데 일·미 재무장관 회담 가능성이 보도되었다.",
-"b": [
-"엔/달러 환율이 일시적으로 161엔대까지 상승하며 엔화 가치가 하락세를 지속함.",
-"일본 당국의 외환시장 개입 가능성이 고조되는 가운데, 미일 재무장관이 관련 논의를 위해 회담을 가졌다는 보도가 나옴."
-],
-"ins": "(추정) 엔저 심화에 따른 수입 물가 상승 압력이 일본 내수 소비 위축을 초래할 수 있으나, 수출 기업들의 실적 개선 기대감은 여전히 유효함. 다만 미일 금리차 축소 지연 시 추가적인 환율 변동성 확대 리스크가 존재함.",
-"cos": "",
-"url": "https://www.bloomberg.com/jp/news/articles/2026-12-02/TPFC1SKK3NY800?srnd=jp-homepage",
-"src": "블룸버그",
-"score": 5
-},
 {
 "ts": 1796233960.596967,
 "ko": "기간노련, 베이스업 '월 1만 5,000엔 이상' 요구 방침... 전년 수준 유지하며 상향 여지 부여",
@@ -15906,7 +15947,8 @@
 "nosum": 1
 },
 "20261211": {
-"sent": 1
+"sent": 1,
+"tri_fail": 1
 }
 },
 "ideas_v": 2

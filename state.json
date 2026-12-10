@@ -1,9 +1,5 @@
 {
 "seen": {
-"couldthefeddeliveradoubleratehikemarkettalk": 1796656294.4491186,
-"ロイタービデオ": 1796656294.4523125,
-"米国株式市場序盤ナスダック1％超安ａｉ成長懸念で合併協議打ち切りでテスラが安い": 1796656294.457998,
-"中国外相相互依存はリスクでなく強み対話で相違解決へ独外相と会談": 1796656294.4630735,
 "日本多地方议会力挺无核三原则": 1796656914.8943892,
 "maggieotte": 1796656914.897739,
 "powfstockprice&latestnews": 1796656914.8978107,
@@ -6093,7 +6089,7 @@
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
-"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
+"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 1,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
@@ -6101,20 +6097,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796223811.9502072,
-"ko": "일본과 미국 재무 당국자, 목요일 저녁 온라인 회의 개최 예정",
-"gist": "일본 재무대신과 미국 재무장관이 목요일 심야에 화상 회의를 개최할 예정이다.",
-"b": [
-"일본과 미국의 재무 담당 관료들이 이번 주 목요일 저녁에 온라인 회의를 가질 예정임.",
-"최근 엔화 약세 및 환율 변동성 확대에 따른 공동 대응 방안이나 시장 모니터링 강화가 논의될 것으로 보임."
-],
-"ins": "(추정) 미일 간 통화 정책 공조 확인을 통해 엔화 환율의 급격한 변동성을 억제하려는 시도로 풀이되며, 외환 시장의 경계감이 높아질 전망임. 그러나 구체적인 개입 합의가 도출되지 않을 경우 엔저 압력이 재차 강화될 수 있는 리스크가 존재함.",
-"cos": "",
-"url": "https://finance.sina.com.cn/7x24/?id=5254208",
-"src": "신랑재경",
-"score": 5
-},
 {
 "ts": 1796226189.3496127,
 "ko": "SMBC닛코증권 요시오카 슈지 사장, 일본 주식 사업에서 노무라 초과 목표",

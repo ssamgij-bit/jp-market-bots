@@ -1,7 +1,5 @@
 {
 "seen": {
-"1721jsfxstockprice&latestnews": 1796661691.3993409,
-"エヌビディアのフアン氏半導体の中国流出巡り説明にずれ販売後の監視が新たな焦点に": 1796661691.4050364,
 "flxfbo": 1796663494.487891,
 "ｎｙタイムズ映画ｓｎｓを現金33億ドルで買収ライフスタイル事業拡充へ": 1796663494.493158,
 "米ｃｉａ長官の戦況認識に疑問情報の質を問題視ロシア大統領報道官": 1796663494.498337,
@@ -2732,7 +2730,9 @@
 "2027年世界は観測史上最も暑い年に英気象庁が予測": 1796920288.7904978,
 "楽天証券karte不正アクセスで156万件余の情報漏えいの可能性": 1796920288.7949705,
 "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资": 1796920288.7988799,
-"観測史上最大級のエルニーニョ現象2カ月以内にピークへ米当局": 1796920288.8031328
+"観測史上最大級のエルニーニョ現象2カ月以内にピークへ米当局": 1796920288.8031328,
+"そ※合憲三さんにノーベル賞のメダル授与": 1796920886.2298663,
+"ノーベル平和賞のピレイ氏ｉｃｃ加盟国に支援要請米制裁で活動に支障": 1796920886.234129
 },
 "recent": [
 {
@@ -6003,7 +6003,7 @@
 "link": "https://www.nikkei.com/article/DGXZQOGR03CTS0T01C26A2000000/",
 "ts": 1796917505,
 "key": "ノーベル化学賞硤合憲三氏らに授与生命の起源に迫る研究評価",
-"id": "n920288_0",
+"id": "n920886_0",
 "first_try": 1796919730.875482
 },
 {
@@ -6015,7 +6015,7 @@
 "link": "https://www.nikkei.com/article/DGXZQOFL10CML0Q6A211C2000000/",
 "ts": 1796917642,
 "key": "nyダウ一時1000ドル安データセンター投資懸念キャタピラー7%安",
-"id": "n920288_1",
+"id": "n920886_1",
 "first_try": 1796919730.8754878
 },
 {
@@ -6027,7 +6027,7 @@
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40eGJxSEUwRXFPUUtZYW8waGN2LUdPSE9JR0Y5RTlsOUowSERHQnYzM2hhb2ZmcGhvSHEzOVhGY3E0OGtlZ3RJYV9pV1RSaTR6RkdGVnZkQnNkcFhfN2xFd2MyNENOOGtndDR4cTQ5am93cU1yWWN4dm5VNmMwUTQ?oc=5",
 "ts": 1796918737,
 "key": "中国商務省ｅｕの多様化策を批判貿易秩序乱すと警告",
-"id": "n920288_2",
+"id": "n920886_2",
 "first_try": 1796919730.8754892
 },
 {
@@ -6039,7 +6039,7 @@
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDVxbXA5UFdWR0RHTDMwQk1zdE9KRWM3dVFydEJmWUJlLXYwckNJQnltMlMyRnkteEhicnlrRkFjcGNnenBwR0U0SjB6VDNVU09teDJIQzFxck9rRTRHQkVRUXhpanZyX3d5dXhINkQ0SVF1ODNOdGxVYjFHaWlCX01tcENNQjRFTjd0Vnl2Nnc?oc=5",
 "ts": 1796918912,
 "key": "米国株式市場午前ダウ一時1000ドル超下落ハイテクａｉ株に売り",
-"id": "n920288_3",
+"id": "n920886_3",
 "first_try": 1796919730.87549
 },
 {
@@ -6051,7 +6051,7 @@
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdm5yaTUzUldib1NBNDh6cWVNNkZpTkY3c25fTWg1Vzh4V21WZmZIUzJwNkg0UWxMLVJrTjdEX2lsd1JTRmQ5R3A0dkRoVUl3UHNfY0xJT3pJMzBrNVVkZVNZUDI5Rm9DbmQ5XzlaYTJURWVMWE05RVdtaDNSajd3RnhyOUR5c2JRR2NIaDZ3?oc=5",
 "ts": 1796919390,
 "key": "米大手銀行株が弱気相場入り目前利上げ観測とサイバー脅威の逆風",
-"id": "n920288_4",
+"id": "n920886_4",
 "first_try": 1796919730.8754907
 },
 {
@@ -6063,7 +6063,7 @@
 "link": "https://www.nikkei.com/article/DGXZQOGR10CC40Q6A211C2000000/",
 "ts": 1796919469,
 "key": "2027年世界は観測史上最も暑い年に英気象庁が予測",
-"id": "n920288_5",
+"id": "n920886_5",
 "first_try": 1796920388.917332
 },
 {
@@ -6075,7 +6075,7 @@
 "link": "https://news.web.nhk/newsweb/na/nd-20261210de89902",
 "ts": 1796919683,
 "key": "楽天証券karte不正アクセスで156万件余の情報漏えいの可能性",
-"id": "n920290_6",
+"id": "n920886_6",
 "first_try": 1796920388.9173326
 },
 {
@@ -6087,7 +6087,7 @@
 "link": "https://finance.sina.com.cn/7x24/?id=5271088",
 "ts": 1796919839.0,
 "key": "印度阿萨姆邦在塔塔芯片厂投产前邀请日本供应链投资",
-"id": "n920290_7",
+"id": "n920886_7",
 "first_try": 1796920388.9173336
 },
 {
@@ -6099,8 +6099,32 @@
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGk4TGhDX2E4RnN1SVpudVJIcVZRWmtqSjNIZ0JtQVBqTG5kLWdseDY3VDdGb2RGZzhkaWFGT3lDRzh0RjVESWJ5YkE1MEZnRmtTT3ZMR2I5TkxSMTRnNzVCTFIwcVBINjhRYXZveTN2T1FDX1JqRndJTGdPbHotN3NWYTk0VFg0N1FuOURn?oc=5",
 "ts": 1796919697,
 "key": "観測史上最大級のエルニーニョ現象2カ月以内にピークへ米当局",
-"id": "n920290_8",
+"id": "n920886_8",
 "first_try": 1796920388.917334
+},
+{
+"source": "nhk",
+"label": "NHK",
+"gn": false,
+"title": "そ※合憲三さんにノーベル賞のメダル授与",
+"lead": "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三さんがスウェーデン国王から記念のメダルと賞状を受け取りました。 ※「そ」は石へんに夾",
+"link": "https://news.web.nhk/newsweb/na/nd-20261208de88371",
+"ts": 1796920509,
+"key": "そ※合憲三さんにノーベル賞のメダル授与",
+"id": "n920886_9",
+"first_try": 1796920918.336966
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "ノーベル平和賞のピレイ氏、ＩＣＣ加盟国に支援要請 米制裁で活動に支障",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLXhiWXBET01MQllFWUZhTGY0MjZBVTRKYnhIS2d1TmJPRkF6aXl2VVBqQzhYZDdUWmVOdi1LRWdyNFpjZ0JLZGRTTlVDTTMxb1dpTmIyU1IwZ2Z4Sk9qMUY2Um84a1VrWjZGbUlzSk1UbEdDQmo3ZC1SUkdEd0lIN1pST1A?oc=5",
+"ts": 1796919965,
+"key": "ノーベル平和賞のピレイ氏ｉｃｃ加盟国に支援要請米制裁で活動に支障",
+"id": "n920886_10",
+"first_try": 1796920918.3369672
 }
 ],
 "daily": {
@@ -6174,14 +6198,14 @@
 },
 "version": 3,
 "health": {
-"llm": 2,
+"llm": 3,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
@@ -6192,7 +6216,9 @@
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },
-"alerted": []
+"alerted": [
+"llm"
+]
 },
 "week": [
 {
@@ -15996,7 +16022,7 @@
 },
 "20261211": {
 "sent": 1,
-"tri_fail": 2
+"tri_fail": 3
 }
 },
 "ideas_v": 2

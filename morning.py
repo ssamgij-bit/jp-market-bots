@@ -484,6 +484,84 @@ def watch_calendar(t, days=7):
     return sorted(by.items())
 
 
+# ───────────────────────── 관심 종목 IR 일정(설명회 등) ─────────────────────────
+# 2026-12-10 사용자 요청: 관심 종목의 개인투자자 설명회·IR 세미나 같은 일정을 아침 브리핑에서 알려 줌
+#  ① 직접 적어 둔 일정 data/ir_events.csv (code,date,time,title,url) — 회사 메일·IR note로만 공지돼 자동으로 못 찾는 것
+#  ② 로그미 파이낸스 IR 이벤트 목록(예정분, 종목코드가 적혀 있음). 하루 한 번, 앞쪽 몇 쪽만 읽음
+IR_EVENTS_CSV = os.path.join(DIR, "data", "ir_events.csv")
+LOGMI_EVENTS = "https://finance.logmi.jp/ir_event/search"
+_IR_KIND = {"決算解説": "결산 설명", "会社説明": "회사 설명", "複数社登壇": "합동 IR 세미나", "事業説明": "사업 설명", "個人投資家向け": "개인투자자 대상"}
+
+
+def logmi_events(lo, hi, pages=4):
+    """로그미 파이낸스 IR 이벤트(lo~hi, YYYY-MM-DD) → [{d, time, kind, codes: [코드], url}] (목록은 최신 날짜부터)"""
+    out = []
+    for pg in range(1, pages + 1):
+        h = requests.get(LOGMI_EVENTS, params={"page": pg} if pg > 1 else None, headers=bot.UA, timeout=30).text
+        items = re.findall(r'<section class="ir-seminar-list__item">(.*?)</section>', h, re.S)
+        if not items:
+            break
+        oldest, d = None, None
+        for it in items:
+            y = re.search(r'article-group__year">\s*(\d{4})', it)
+            m = re.search(r'article-group__month">\s*(\d{1,2})', it)
+            dd = re.search(r'article-group__day-of-month">\s*(\d{1,2})', it)
+            if y and m and dd:
+                d = f"{y.group(1)}-{int(m.group(1)):02d}-{int(dd.group(1)):02d}"
+            elif d is None:   # 같은 날 둘째 행사부터는 날짜 칸이 비어 있음 → 바로 앞 행사의 날짜
+                continue
+            oldest = d if oldest is None or d < oldest else oldest
+            if not lo <= d <= hi:
+                continue
+            href = re.search(r'href="(/ir_(?:live|event)/\d+)"', it)
+            tm = re.search(r'item--time">\s*([\d:]+)\s*-\s*([\d:]+)', it)
+            kind = re.search(r'ir_seminar-label-tag-item[^"]*">\s*([^<]+?)\s*<', it)
+            codes = re.findall(r"[(（](\d{3}[0-9A-Z])[)）]", re.sub(r"<[^>]+>", " ", it))
+            out.append({"d": d, "time": f"{tm.group(1)}~{tm.group(2)}" if tm else "", "kind": kind.group(1) if kind else "",
+                        "codes": list(dict.fromkeys(codes)), "url": "https://finance.logmi.jp" + href.group(1) if href else LOGMI_EVENTS})
+        if oldest and oldest < lo:
+            break
+        time.sleep(1)
+    return out
+
+
+def watch_ir_events(t, days=14):
+    """관심 종목 IR 일정(오늘부터 days일) → [(날짜, [(코드, 이름, 시각, 내용, 링크, 출처)])] 날짜순"""
+    import csv
+    lo, hi = t.strftime("%Y-%m-%d"), (t + timedelta(days=days - 1)).strftime("%Y-%m-%d")
+    watch = set(watch_codes())
+    names = jp_names()
+    nm = lambda c: (names.get(c) or {}).get("ko") or c
+    by, seen = {}, set()
+
+    def add(d, c, tm, title, url, src):
+        if (d, c, tm[:5]) in seen:
+            return
+        seen.add((d, c, tm[:5]))
+        by.setdefault(d, []).append((c, nm(c), tm, title, url, src))
+    try:   # ① 직접 적어 둔 일정(관심 종목이 아니어도 적어 둔 것은 보여 줌)
+        with open(IR_EVENTS_CSV, encoding="utf-8") as f:
+            for r in csv.DictReader(x for x in f if x.strip() and not x.startswith("#")):
+                d = (r.get("date") or "").strip()
+                if lo <= d <= hi and (r.get("code") or "").strip():
+                    add(d, r["code"].strip().upper(), (r.get("time") or "").strip(), (r.get("title") or "").strip(), (r.get("url") or "").strip(), "직접 등록")
+    except FileNotFoundError:
+        pass
+    except Exception as ex:
+        print(f"[warn] IR 일정 파일 읽기 실패: {ex}", file=sys.stderr)
+    try:   # ② 로그미 파이낸스
+        for e in logmi_events(lo, hi):
+            for c in e["codes"]:
+                if c in watch:
+                    kind = _IR_KIND.get(e["kind"], "IR 행사") + (" (여러 회사 합동)" if len(e["codes"]) > 1 else "")
+                    add(e["d"], c, e["time"], kind + " · 로그미 온라인", e["url"], "로그미 파이낸스")
+    except Exception as ex:
+        print(f"[warn] 로그미 IR 일정 실패: {ex}", file=sys.stderr)
+    for d in by:
+        by[d].sort(key=lambda x: (x[2] or "99", x[1]))
+    return sorted(by.items())
+
+
 _JSEC = {}
 def jp_sector_of():
     """종목코드 → 33업종(한국어) (JPX 상장 종목 목록 전체)"""
@@ -1807,6 +1885,11 @@ def build_pdf(state, since_ts):
         wcal = watch_calendar(t)
     except Exception as ex:
         print(f"[warn] 관심 종목 실적 캘린더 실패: {ex}", file=sys.stderr); wcal = []
+    try:
+        wir = watch_ir_events(t)
+        print(f"[info] 관심 종목 IR 일정: {sum(len(v) for _, v in wir)}건(앞으로 14일)")
+    except Exception as ex:
+        print(f"[warn] 관심 종목 IR 일정 실패: {ex}", file=sys.stderr); wir = []
     react, react_d = earnings_reaction(jp_day)
     if react_d and react_d == state.get("react_last"):  # 일본 휴장일 다음 날: 같은 실적 반응을 다시 싣지 않음
         react = []
@@ -2054,6 +2137,16 @@ def build_pdf(state, since_ts):
             parts.append("<h3>관심 종목 실적 발표 (앞으로 7일)</h3><table class='cal'>" + "".join(
                 f"<tr><td class='cd0'>{d[5:].replace('-', '/')}({'월화수목금토일'[datetime.strptime(d, '%Y-%m-%d').weekday()]})</td><td>"
                 + " · ".join(f"<b>{esc(n)}</b> {vdl(c)}" for c, n in rows) + "</td></tr>" for d, rows in wcal) + "</table>")
+        if wir:
+            def irow(c, n, tm, title, url, src):
+                body = esc(title or "IR 행사")
+                if url:
+                    body = f"<a href='{esc(url)}'>{body}</a>"
+                return f"<b>{esc(n)}</b> {vdl(c)} — {esc(tm) + ' ' if tm else ''}{body} <span class='note'>{esc(src)}</span>"
+            parts.append("<h3>관심 종목 IR 일정 (앞으로 14일 · 일본 시각)</h3><table class='cal'>" + "".join(
+                f"<tr><td class='cd0'>{d[5:].replace('-', '/')}({'월화수목금토일'[datetime.strptime(d, '%Y-%m-%d').weekday()]})</td><td>"
+                + "<br>".join(irow(*x) for x in rows) + "</td></tr>" for d, rows in wir)
+                + "</table><div class='note'>직접 등록한 일정과 로그미 파이낸스 IR 이벤트 목록 기준. 회사 메일·홈페이지로만 공지되는 행사는 자동으로 잡히지 않음</div>")
         if watch:
             def wrow(r):
                 px = f"{r['px']:,.0f}" if r["px"] else "-"

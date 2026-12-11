@@ -2735,17 +2735,12 @@
 "日本超长期国债收益率走低": 1796962896.4218266,
 "日立的目标是网络安全相关业务销售额达到5000亿日元": 1796962896.4265234,
 "カルビー欧州でスナック菓子の販売網拡大アジア食品卸と契約": 1796962896.431486,
-"高市首相来週g20サミット出席で経済成長など取り組み訴え": 1796962896.4364977
+"高市首相来週g20サミット出席で経済成長など取り組み訴え": 1796962896.4364977,
+"香港株前引け続落リスク回避の売り優勢レノボは大幅安": 1796963506.068674,
+"日立与sakanaai在网络安全领域结成战略联盟目标是网络安全相关业务销售额达到5000亿日元": 1796963506.0748172,
+"マクロスコープ消費減税へ備える外食業界対応に温度差新業態模索の動きも": 1796963506.080178
 },
 "recent": [
-{
-"id": "n859096_3",
-"ko": "일본 시장, FOMC 종료 후 주가·채권 상승 전망…엔비디아 보고서 제출로 AI주 매수",
-"gist": "FOMC 불확실성 해소와 엔비디아 관련 재료에 힘입어 일본 주식 및 채권 시장이 상승세로 출발할 것으로 전망된다.",
-"ts": 1796859098.932096,
-"mid": 6067,
-"sent": true
-},
 {
 "id": "n859689_0",
 "ko": "싱가포르 거래소 닛케이 지수 선물, 1085포인트 상승한 6만 450포인트로 개장",
@@ -6067,6 +6062,12 @@
 "ts": 1796962907.4548495,
 "mid": 6237,
 "sent": true
+},
+{
+"id": "n963506_1",
+"ko": "매크로스코프: 소비세 감세 대비하는 외식 업계, 대응에 온도차 및 신업태 모색 움직임도",
+"gist": "일본 외식 업계가 식료품 소비세 감세 논의에 대응해 브랜드별로 차별화된 전략과 신업태를 모색하고 있다.",
+"ts": 1796963508.1257546
 }
 ],
 "digest": [],
@@ -6154,10 +6155,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

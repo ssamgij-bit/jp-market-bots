@@ -2763,7 +2763,8 @@
 "イラン公共機関や学校閉鎖燃料不足やインフル感染拡大で": 1797014495.649681,
 "ナスダック100指数が反発ai関連銘柄が持ち直す原油急落も支え": 1797014495.6548352,
 "テキサス州でのデータセンター建設計画7割近くで顧客まだ決まらず": 1797015692.052132,
-"ウクライナ軍幹部ら4人死亡キーウで自動車爆発当局はテロと断定": 1797015692.0578253
+"ウクライナ軍幹部ら4人死亡キーウで自動車爆発当局はテロと断定": 1797015692.0578253,
+"米2地区連銀総裁インフレ懸念強調追加利上げに含み": 1797016288.8926651
 },
 "recent": [
 {
@@ -6187,10 +6188,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

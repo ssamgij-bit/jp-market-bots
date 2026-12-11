@@ -1,7 +1,5 @@
 {
 "seen": {
-"10月家計調査消費支出14％減メリハリ消費傾向続く": 1796724690.8659673,
-"経団連euが導入目指す優遇措置幅広い日本産業へ影響懸念": 1796724690.8726919,
 "消費に回る所得の割合10年で10ポイント下落賃上げでも家計防衛": 1796725290.445495,
 "先行給付の支援金年収112万円でも25万円年収壁対応で加算": 1796725290.4522069,
 "シンガポール株8日小幅に3日続落reit売られる午後は下げ幅縮小": 1796725290.4592264,
@@ -2749,7 +2747,12 @@
 "高市首相安保3文書改定作業を加速有識者会議の報告受けて": 1796983304.2958777,
 "ことし7月以来の円安水準片山財務相と三村財務官がけん制": 1796983304.3029501,
 "力盛体育回购股份比例达122%累计耗资216647万元": 1796983304.3099952,
-"iea来年の石油供給見通しを下方修正中東やウクライナ情勢受け": 1796983304.3175368
+"iea来年の石油供給見通しを下方修正中東やウクライナ情勢受け": 1796983304.3175368,
+"日本烟草将向帝国品牌发出收购要约": 1796983893.275376,
+"据了解日本央行认为在下一次加息行动之后具备进一步加息的条件": 1796983893.2795815,
+"美元兑日元短线下跌约20点报道称日本央行认为下次加息后仍有条件继续加息": 1796983893.2843063,
+"mhpsypk": 1796983893.287187,
+"オープンａｉ中国本土に初の子会社端末参入で供給網支援": 1796983893.2912185
 },
 "recent": [
 {
@@ -6072,7 +6075,68 @@
 }
 ],
 "digest": [],
-"pending": [],
+"pending": [
+{
+"source": "sina",
+"label": "신랑재경",
+"gn": false,
+"title": "日本烟草将向帝国品牌发出收购要约。",
+"lead": "日本烟草将向帝国品牌发出收购要约。",
+"link": "https://finance.sina.com.cn/7x24/?id=5274452",
+"ts": 1796983414.0,
+"key": "日本烟草将向帝国品牌发出收购要约",
+"id": "n983893_0",
+"first_try": 1796983925.8503602
+},
+{
+"source": "sina",
+"label": "신랑재경",
+"gn": false,
+"title": "据了解，日本央行认为在下一次加息行动之后具备进一步加息的条件。",
+"lead": "据了解，日本央行认为在下一次加息行动之后具备进一步加息的条件。",
+"link": "https://finance.sina.com.cn/7x24/?id=5274460",
+"ts": 1796983512.0,
+"key": "据了解日本央行认为在下一次加息行动之后具备进一步加息的条件",
+"id": "n983893_1",
+"first_try": 1796983925.8503642
+},
+{
+"source": "wscn",
+"label": "월스트리트견문",
+"gn": false,
+"title": "美元兑日元短线下跌约20点，报道称日本央行认为下次加息后仍有条件继续加息",
+"lead": "美元兑日元短线下跌约20点，报161.00。据报道，日本央行认为下次加息后仍有条件继续加息。",
+"link": "https://wallstreetcn.com/livenews/3214017",
+"ts": 1796983568,
+"key": "美元兑日元短线下跌约20点报道称日本央行认为下次加息后仍有条件继续加息",
+"id": "n983893_2",
+"first_try": 1796983925.8503654
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "MHPSY.PK",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1va1c3ZHNRZE9yTTRycTJjaTFuZzJIYTlwVGlaOU1pOFpiVUcwZkRmR3ViN0hNcTJWa0lXZ19sWGdBcXFINEJQVzNuMFk1MnNqNFVRa0hmMVhQNmRfeU14US1ITVRDbEZvN0E0aldFNGlDa21f?oc=5",
+"ts": 1796978837,
+"key": "mhpsypk",
+"id": "n983893_3",
+"first_try": 1796983925.8503664
+},
+{
+"source": "reuters",
+"label": "로이터",
+"gn": true,
+"title": "オープンＡＩ、中国本土に初の子会社 端末参入で供給網支援",
+"lead": "",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LS3BycDcxNk4wc1dXdmhwbng3d2RtNmdITVhZRHY2UnBTZjFOTVhPS21NbkdnQ2lBN1pVTmRTTy15TEswc1hZOTY2ZEUtN0h0MUlzanMwU3duNG9WM3ZZVEt3ZnJjUk5Kc29pVDhoR21OeTUzaWk4MjIwSTdVQlU?oc=5",
+"ts": 1796983543,
+"key": "オープンａｉ中国本土に初の子会社端末参入で供給網支援",
+"id": "n983893_4",
+"first_try": 1796983925.8503673
+}
+],
 "daily": {
 "date": "2026-12-11",
 "count": 102
@@ -6150,7 +6214,7 @@
 },
 "version": 3,
 "health": {
-"llm": 0,
+"llm": 1,
 "src": {
 "니케이|://assets.wor.jp/rss/rdf/nikkei/news.rdf": 0,
 "니케이|assets.wor.jp/rss/rdf/nikkei/markets.rdf": 0,
@@ -6171,20 +6235,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796292180.3570755,
-"ko": "다카이치 총리, 정부 경제 전망의 분기별 공표 지시",
-"gist": "다카이치 사나에 총리가 정부의 경제 전망을 분기별로 공표할 것을 지시했다.",
-"b": [
-"다카이치 사나에 일본 총리가 정부의 경제 전망치를 기존 연 2회에서 분기별(연 4회)로 공표하도록 지시함",
-"민간 예측과의 격차를 해소하고 적시성 있는 정책 판단을 지원하여 경제 운영의 정밀도를 높이려는 취지임"
-],
-"ins": "(추정) 정부의 경제 데이터 업데이트 주기가 단축됨에 따라 거시 경제 정책의 유연성이 확보될 것으로 기대되나, 빈번한 전망 수정이 시장의 불확실성을 증폭시키거나 정책 신뢰도를 떨어뜨릴 위험이 존재함",
-"cos": "",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFFSbnRaMWJHOGZOcHBRT2t2VTVKZ0tzcE10WEdQYXhuYTFxWUxaVEFTbkFlUFJyTjZGRjVGV1hKeFNvdnh3UFBtam1BTXBIUU90RER1R18yUXRyWmk2RHI1dEtCNkkxaVVya1Bqc1ZkVXNqeGhMa283Mnd6T3VPcmx5bm5aelU?oc=5",
-"src": "로이터",
-"score": 4
-},
 {
 "ts": 1796293534.0930614,
 "ko": "인테그랄, 카도야제유 TOB 가격 인상... 미쓰이물산 대항 제안 지지",
@@ -16155,7 +16205,7 @@
 },
 "20261211": {
 "sent": 102,
-"tri_fail": 3
+"tri_fail": 4
 }
 },
 "ideas_v": 2

@@ -5538,8 +5538,8 @@
 "digest": [],
 "pending": [],
 "daily": {
-"date": "2026-12-12",
-"count": 34
+"date": "2026-12-13",
+"count": 0
 },
 "last_digest": "2026-10-06 1545",
 "model": {
@@ -5617,8 +5617,8 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 1,
+"로이터|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,

@@ -2670,7 +2670,9 @@
 "ノルディックスキーｗ杯ジャンプ団体日本は2位": 1797034303.9884434,
 "死亡の陸自3尉袋かぶせられた私的訓練の参加者が証言": 1797034887.7138839,
 "イスラエル西岸ユダヤ人入植者への拘禁復活深刻な暴力に対策": 1797034887.719232,
-"フィギュアマリニンが4連覇三浦は5位ｇｐファイナル": 1797034887.7243044
+"フィギュアマリニンが4連覇三浦は5位ｇｐファイナル": 1797034887.7243044,
+"サッカー元フランス代表主将ロリス現役引退を表明": 1797036087.4840422,
+"openai1012月の法人向け製品売上高は社内目標を42%下回るwsj": 1797036087.4916573
 },
 "recent": [
 {
@@ -6099,34 +6101,19 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
-"월스트리트견문|awtmt.com/apiv1/content/information-flow": 1,
+"월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0
 },
 "alerted": []
 },
 "week": [
-{
-"ts": 1796344508.3552134,
-"ko": "일본 반도체 관련 주가 큰 폭 상승, 키오시아 7.3% 오름",
-"gist": "미국 반도체주 강세에 힘입어 일본 증시에서 키옥시아, 어드반테스트, 르네사스 등 반도체 관련 종목의 주가가 큰 폭으로 상승했다.",
-"b": [
-"1) 일본 반도체 관련 주가가 큰 폭으로 상승함.",
-"2) 키오시아 주가는 7.3% 상승했으며, 어드반테스트는 4.3% 상승함.",
-"3) 르네사스 에렉트로닉스는 3.7% 상승함."
-],
-"ins": "(추정) 반도체 섹터 전반의 투자 심리가 개선되며 단기적인 주가 상승세가 나타난 것으로 보이나, 글로벌 수요 둔화 등 잠재적 리스크에 유의할 필요가 있다.",
-"cos": "",
-"url": "https://finance.sina.com.cn/7x24/?id=5258045",
-"src": "신랑재경",
-"score": 4
-},
 {
 "ts": 1796345511.9135737,
 "ko": "일본 경제산업대신 아카자와 료세이, Rapidus 양산 목표 순조롭게 추진 중",

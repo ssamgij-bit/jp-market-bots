@@ -1,7 +1,5 @@
 {
 "seen": {
-"日本航空全日空でシステム障害チェックインなどに影響": 1796796093.1897342,
-"日本11月机床订单初值同比增长462%": 1796796093.1937513,
 "报道日本要求美国撤回两个项目的出资要求": 1796796695.494803,
 "日本航空称系统问题可能导致航班延误全日空据报登机系统也出现问题": 1796796695.4997225,
 "速報中日本航空全日空システム障害チェックインなど影響": 1796796695.5043395,
@@ -2482,7 +2480,8 @@
 "米イスラム施設銃撃で1人死亡ヘイトクライムの可能性も": 1797052285.0532503,
 "米量子関連技術の輸出を許可制に暗号解読を懸念": 1797052285.059018,
 "愛媛沖の小型機墜落運輸安全委が調査へ搭乗者3人不明で捜索続く": 1797053496.3580406,
-"karolinamiziolek": 1797054710.8448858
+"karolinamiziolek": 1797054710.8448858,
+"子ザルパンチ突然の死に別れ惜しむ海外でも相次ぎ報道": 1797055332.3977244
 },
 "recent": [
 {
@@ -5908,13 +5907,13 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 0,
+"로이터|https://news.google.com/rss/search": 1,
+"블룸버그|https://news.google.com/rss/search": 1,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
 "NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
-"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
+"월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 1,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
 "제일재경|https://www.yicai.com/api/ajax/getlatest": 0

@@ -2,6 +2,11 @@ name: trends-test
 # 주간 관심사 시험 발송(관리자 개인 대화로만, 기록 안 남김) — 커뮤니티봇 이어 달리기를 기다리지 않도록 따로 둠(2026-11-22)
 on:
   workflow_dispatch:
+    inputs:
+      to_channel:
+        description: "채널로 다시 보내기(이번 주 기록은 남기지 않음, 2026-12-12)"
+        type: boolean
+        default: false
 concurrency:
   group: trends-test
   cancel-in-progress: true
@@ -26,9 +31,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           TRENDS_GEMINI_KEY: ${{ secrets.TRENDS_GEMINI_KEY }}
-          TRENDS_TEST: "1"
+          TRENDS_TEST: ${{ inputs.to_channel && '0' || '1' }}
+          TRENDS_NOW: ${{ inputs.to_channel && '1' || '0' }}
           RELAY: "0"
         run: |
           bash state.sh pull   # 앱 순위 기록·X·note 화제를 쓰기 위해 최신 상태만 가져옴(저장은 안 함)
-          if [ -z "$TELEGRAM_ADMIN_CHAT_ID" ]; then echo "관리자 대화 없음 → 시험 발송 중단"; exit 1; fi
+          if [ "$TRENDS_TEST" = "1" ] && [ -z "$TELEGRAM_ADMIN_CHAT_ID" ]; then echo "관리자 대화 없음 → 시험 발송 중단"; exit 1; fi
           python trends.py

@@ -1,12 +1,5 @@
 {
 "seen": {
-"北海道新聞記者拘束高市首相政府として解決に全力尽くす考え": 1796806900.9339373,
-"パキスタンとアフガニスタンが攻撃の応酬対立の激化懸念": 1796806900.9382265,
-"速報中日本航空全日空のシステム障害復旧運航影響は続く": 1796806900.942445,
-"片山財務相支援金の先行導入時約1400万人に最大支給額": 1796806900.9467208,
-"9418jpyjpx": 1796806900.949791,
-"日経平均は反落ｆｏｍｃの結果発表控え模様眺め": 1796806900.9534078,
-"アジア株式市場サマリー引け9日": 1796806900.9568028,
 "サウジアラビア首都の高層ビルにフーシ派攻撃か13人けが": 1796807503.734423,
 "挑战台积电日本芯片巨头联手英伟达剑指全球最快芯片制造": 1796807503.7390945,
 "谷歌与东京电力和住友达成水电协议用于日本数据中心": 1796807503.743523,
@@ -2337,15 +2330,11 @@
 "v6cgeurxbostockprice&latestnews": 1797064291.336952,
 "愛媛佐田岬沖で行方不明の小型機とみられる機体見つかる": 1797064910.077052,
 "princeharrymeghanmeetteamuksquadforinvictusgames2027": 1797064910.0830953,
-"データセンターに節水のジレンマ電力消費は増加へ米テキサス州": 1797064910.087917
+"データセンターに節水のジレンマ電力消費は増加へ米テキサス州": 1797064910.087917,
+"東京足立区アパートで女性が刺され死亡殺人事件として捜査": 1797066689.94723,
+"newbaywatchrebootpremieresinlosangelesaheadofjanuaryrelease": 1797066689.954448
 },
 "recent": [
-{
-"id": "n908902_1",
-"ko": "기쿠치 유세이 등 가교 야구 진흥 위해 의견 교환... 오 사다하루 대표의 구심회",
-"gist": "야구 진흥 단체 '구심회'가 도쿄에서 포럼을 열고 지도자와 현역 선수들이 모여 경기 보급 활동 등에 대해 의견을 나누었다.",
-"ts": 1796908947.7912982
-},
 {
 "id": "n908902_2",
 "ko": "J1 후쿠오카 전 감독 김명휘 씨 라이센스 실효, 컴플라이언스 저촉으로 무거운 처분",
@@ -5683,6 +5672,12 @@
 "ko": "에히메현 사다미사키 앞바다서 실종 소형기로 추락 추정 기체 발견",
 "gist": "해상보안청이 에히메현 사다미사키 앞바다 해저에서 실종된 훈련용 소형기로 추정되는 기체를 발견했다.",
 "ts": 1797064912.0583413
+},
+{
+"id": "n66689_0",
+"ko": "도쿄 아다치구 아파트에서 여성 흉기 찔려 사망, 살인 사건으로 수사",
+"gist": "도쿄도 아다치구의 한 아파트에서 20대 여성으로 추정되는 인물이 흉기에 찔려 숨진 채 발견되어 경시청이 수사에 나섰다.",
+"ts": 1797066691.2988026
 }
 ],
 "digest": [],
@@ -5768,11 +5763,11 @@
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
-"블룸버그|https://news.google.com/rss/search": 2,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 2,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 2,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 2,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 2,
+"블룸버그|https://news.google.com/rss/search": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,

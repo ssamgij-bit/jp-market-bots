@@ -5767,12 +5767,12 @@
 "니케이|assets.wor.jp/rss/rdf/nikkei/economy.rdf": 0,
 "니케이|ssets.wor.jp/rss/rdf/nikkei/business.rdf": 0,
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
-"로이터|https://news.google.com/rss/search": 1,
-"블룸버그|https://news.google.com/rss/search": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
+"로이터|https://news.google.com/rss/search": 0,
+"블룸버그|https://news.google.com/rss/search": 2,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 2,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 2,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 2,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 2,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
@@ -5781,48 +5781,6 @@
 "alerted": []
 },
 "week": [
-{
-"ts": 1796374307.0826693,
-"ko": "오사카·간사이 만박 국가 부담 비용 1565억 엔 도달…회계검사원 조사",
-"gist": "회계검사원 조사 결과, 오사카 간사이 엑스포 건설 등에 투입된 국가 부담 비용이 1565억 엔에 달하는 것으로 밝혀졌다.",
-"b": [
-"오사카·간사이 만박 행사장 건설 등에 일본 정부가 부담한 비용이 지금까지 1565억 엔에 달하는 것으로 회계검사원 조사 결과 확인됨.",
-"행사장 건설비가 당초 추정액보다 대폭 증가함에 따라 회계검사원이 정밀 조사를 진행하고 있음."
-],
-"ins": "(추정) 국책 사업의 예산 초과로 인한 정부 재정 부담 증가는 향후 인프라 및 공공 건설 사업 전반의 예산 심범 강화를 유발할 수 있으며, 신규 사업 발주 지연이나 예산 삭감 리스크가 상존함.",
-"cos": "",
-"url": "https://news.web.nhk/newsweb/na/nd-20261204de86406",
-"src": "NHK",
-"score": 4
-},
-{
-"ts": 1796374308.707598,
-"ko": "러시아 군 정보기관원 미사일 부품 조달 의혹 속 일본 비밀 재입국…영국 제재 부과",
-"gist": "미사일 부품 조달 의혹을 받는 러시아 정보기관원이 일본에 재입국한 사실이 드러나 영국이 제재를 가했다.",
-"b": [
-"미사일 부품 조달 의혹을 받는 러시아 군 정보기관원이 비밀리에 일본에 재입국한 것으로 파악됨.",
-"해당 인물 및 부품 조달 의혹과 관련해 영국 정부가 제재를 부과했음."
-],
-"ins": "(추정) 대러 전략물자 및 전자·부품 수출 통제와 정밀 안보 조사가 강화되면서 관련 제조·무역 업종의 컴플라이언스 비용과 규제 리스크가 확대될 수 있음.",
-"cos": "",
-"url": "https://www.bloomberg.com/jp/news/articles/2026-12-04/TPIIB5T96OSH00?srnd=jp-homepage",
-"src": "블룸버그",
-"score": 4
-},
-{
-"ts": 1796374310.3491545,
-"ko": "후쿠오카 공항 신관제탑 건설 현장에 JIS 규격 미달 레미콘 사용 확인",
-"gist": "아소 콘크리트 공업이 제조한 JIS 규격 미달 레미콘이 후쿠오카 공항 관제탑 건설 현장에 사용된 사실이 확인되었다.",
-"b": [
-"후쿠오카현 소재 아소 콘크리트 공업이 제조·출하한 JIS(일본산업규격) 불적합 레미콘이 후쿠오카 공항 신관제탑 등 건설 현장에 사용된 사실이 국토교통성 조사로 확인됨.",
-"국토교통성 및 관계 당국은 해당 제조업체에 경위 조사와 대책 마련을 요구함."
-],
-"ins": "(추정) 주요 인프라 건설 현장의 자재 품질 신뢰성 손상으로 건설·건자재 업황 전체에 대한 안전 점검 강화 및 공기 지연 리스크가 부각될 수 있으나, 재시공 및 대체 자재 교체 수요가 일부 발생할 수 있음.",
-"cos": "",
-"url": "https://news.web.nhk/newsweb/na/nd-20261204de86386",
-"src": "NHK",
-"score": 4
-},
 {
 "ts": 1796376194.0056794,
 "ko": "미쓰비시자동차, 필리핀을 HV 수출 거점화…태국 판매 감소 대안으로 육성",

@@ -1,6 +1,5 @@
 {
 "seen": {
-"松下投资人形机器人开发商noblemachines": 1796825494.1659539,
 "東京機械の賠償請求を棄却コンサル会社の不法行為認めず東京地裁": 1796826098.9727876,
 "横浜の強盗致死実行役の男に懲役30年判決横浜地裁": 1796826098.9772673,
 "前回王者の町田ゼルビア青息吐息で東京v下すサッカー天皇杯8強": 1796826098.9822044,
@@ -5623,10 +5622,10 @@
 "니케이|.wor.jp/rss/rdf/nikkei/international.rdf": 0,
 "로이터|https://news.google.com/rss/search": 0,
 "블룸버그|https://news.google.com/rss/search": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 0,
-"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 0,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat5.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat4.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat6.xml": 1,
+"NHK|news.web.nhk/n-data/conf/na/rss/cat1.xml": 1,
 "월스트리트견문|i-one-wscn.awtmt.com/apiv1/content/lives": 0,
 "월스트리트견문|awtmt.com/apiv1/content/information-flow": 0,
 "신랑재경|https://zhibo.sina.com.cn/api/zhibo/feed": 0,
